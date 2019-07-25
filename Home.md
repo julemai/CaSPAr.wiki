@@ -1,4 +1,4 @@
-# Welcome to CaSPAr: The CAnadian Surface Prediction ARchive 
+# Welcome to CaSPAr: <br>The CAnadian Surface Prediction ARchive 
 
 ## Introduction
 This documentation is designed to be a living technical document with relation to the development of the CaSPAr archive and web-portal. This documentation will grow over time and include methods to download access and make use of CaSPAr Data sets.
