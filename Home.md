@@ -12,8 +12,9 @@ We encourage all users to fork and share their codes.
 Helpful pages:
 * [[ How to get started and download your first data ]]
 * [[ Available products ]]
+* [[ CaSPAr file naming convention and variables ]]
 * [[ Introduction of Reading and Writing NetCDF files ]]
-* [[ Pre- and Postprocessing scripts ]]
+* [Pre- and Postprocessing scripts](https://github.com/julemai/CaSPAr/tree/master/utility_scripts)
 
 ## Citation
 Mai et al. (2019).<br>
