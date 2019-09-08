@@ -6,6 +6,7 @@ Funded under the Floodnet program.
 </p>
 
 Table of Contents:
+* [[ Home ]]
 * [How to get started and download your first data](https://github.com/julemai/CaSPAr/wiki/Download-data)
 * [Available products](https://github.com/julemai/CaSPAr/wiki/Products)
 * [Introduction of Reading and Writing NetCDF files](https://github.com/julemai/CaSPAr/wiki/Reading-and-Writing-of-NetCDF-files)
