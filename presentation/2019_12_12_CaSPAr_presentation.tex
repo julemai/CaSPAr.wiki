@@ -1,0 +1,1189 @@
+\documentclass[beamer,xcolor=table,aspectratio=169]{beamer}                  % use beamer class
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Beamer class source. (original from:  Sascha Frank)   %%
+%%           Author:    Christoph L. Schneider           %%
+%%             Date:    Apr 2008                         %%
+%%          Compile:    pdflatex                         %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% use style file 'Leipzig' for colors, fonts and layout %%
+%% leave those options empty, you do NOT wish            %%
+%%                                                       %%
+%% OPTIONS                                               %%
+%% (a) turn on page numbers at the bottom line: numbers  %%
+%% (b) turn on flowchart bar at the top line: flowchart  %%
+%% (c) turn on navigation bar at the bottom line: nav    %%
+%%                                                       %%
+\usetheme[numbers]{Floodnet}                   %%
+%%                                                       %%
+%% e.g. set all options                                  %%
+%% \usetheme[numbers,flowchart,nav]{Leipzig}             %%
+%% or only numbers                                       %%
+%% \usetheme[numbers]{Leipzig}                           %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ----------------------------------------------
+% import some additional packages
+% ----------------------------------------------
+\usepackage{graphicx}                   % to include figures
+\usepackage{tikz}
+\usetikzlibrary{arrows,snakes,backgrounds}
+\usetikzlibrary{calc}
+\usetikzlibrary{scopes}
+\usetikzlibrary{shapes,arrows}
+\usetikzlibrary{decorations.pathmorphing,patterns}
+
+%\usepackage[german,ngerman]{babel}      % special GERMAN hyphenation, quotes, characters, 
+%%                                       % dates and labeling like 'Abb.', 'Tabelle', etc.
+%\usepackage[utf8]{inputenc}             % translation of GERMAN umlauts in editor to document
+\usepackage[english]{babel}             % ENGLISH hyphenation, quotes, dates and labeling like 'Figures', 'Table', etc.
+\usepackage{amsmath}                    % mathematical typesetting
+\usepackage{amssymb}                    % special symbols for math mode
+\usepackage{wasysym}                    % some more special characters
+\usepackage{tikz}
+\usetikzlibrary{patterns}               % to use paterns for TikZ drawings
+\usetikzlibrary{shapes,arrows}          % to use arrows and shapes in TikZ drawings
+\usetikzlibrary{arrows.meta}
+\usepackage{pgfplots}
+\usepackage[absolute,overlay]{textpos}  % to position textblocks at arbitary places - must be after color
+\usepackage{hhline}
+\usepackage{hyperref}
+
+% ----------------------------------------------
+% define UFZ standard colors
+% ----------------------------------------------
+\definecolor{ufzdarkblue}{RGB}{0,62,110}
+\definecolor{ufzblue}{RGB}{0,88,156}
+\definecolor{ufzlightblue}{RGB}{0,162,224}
+\definecolor{ufzred}{RGB}{212,45,18}
+\definecolor{ufzorange}{RGB}{207,104,0}
+\definecolor{ufzyellow}{RGB}{230,175,17}
+\definecolor{ufzdarkgreen}{RGB}{20,77,40}
+\definecolor{ufzgreen}{RGB}{169,181,9}
+\definecolor{ufzgray1}{RGB}{81,81,81}
+\definecolor{ufzgray2}{RGB}{156,156,156}
+\definecolor{ufzgray3}{RGB}{185,185,185}
+\definecolor{ufzblack}{RGB}{0,0,0}
+\definecolor{ufzwhite}{RGB}{255,255,255}
+
+\definecolor{uwred}{RGB}{183,18,52}
+\definecolor{uwyellow}{RGB}{255,215,79}
+
+\definecolor{fnblue}{RGB}{31,91,171}
+\definecolor{fngreen}{RGB}{145,199,51}
+\definecolor{fnlightgreen}{RGB}{95,162,117}
+
+% ----------------------------------------------
+% width and height units for positioning textblocks
+% ----------------------------------------------
+\setlength{\TPHorizModule}{1cm} 
+\setlength{\TPVertModule}{1cm}
+
+% ----------------------------------------------
+% spaces in lists
+% ----------------------------------------------
+\addtolength{\partopsep}{-5pt} % lists: extra space added to \topsep when environment starts a new paragraph.
+\addtolength{\topsep}{-3pt}    % lists: space between first item and preceding paragraph.
+\addtolength{\itemsep}{-5pt}   % lists: space between successive items.
+\addtolength{\floatsep}{-20pt} % space left between floats, i.e. tables and figures
+
+% ----------------------------------------------
+% define own commands:
+% (a) \UFZ{xxx}        to change textcolor of xxx to blue
+% (b) \rmlogo          to remove logo of UFZ on a slide
+% (c) \UWtitle{xxx}   to set caption of a slide centered and in blue color
+% (d) \fillframe       to fill a slide with vertical space such that text do not get centered
+% ----------------------------------------------
+%
+% (a) Blue text
+\newcommand{\UFZ}[1]{\textcolor{ufzblue}{#1}}
+\newcommand{\UW}[1]{\textcolor{uwred}{#1}}
+\newcommand{\FN}[1]{\textcolor{fnblue}{#1}}
+%
+% (b) Overlay UFZ logo with white box
+\newcommand{\rmlogo}{
+    \begin{textblock}{2.7}(9.95,8.65)
+        {\color{white}\rule{2.45cm}{0.6cm}}
+    \end{textblock}
+    }
+    
+% colored cell in table
+\newcommand{\cG}{{\cellcolor{ufzgreen!25}}}
+\newcommand{\cR}{\cellcolor{uwred!25}}
+
+\newcommand{\rmemblem}{
+%% without flowchart
+%	\begin{textblock}{2.7}(9.3,0.0)
+%		{\color{white}\rule{3.6cm}{7.4cm}}
+%	\end{textblock}
+% with flowchart
+		\textblockcolour{}
+		\begin{textblock}{2.7}(9.3,0.43)
+			{\color{white}\rule{3.6cm}{7.4cm}}
+		\end{textblock}
+}
+%
+% (c) Slide title
+\newcommand{\FNtitle}[1]{
+	\textblockcolour{}
+	\begin{textblock}{16.0}(0.0,0.6)
+		\begin{center} 
+			\textcolor{white}{\Large{#1}}
+		\end{center}
+	\end{textblock}
+}
+%
+% (d) Fill up the rest of slide so that text does not get centered
+\newcommand{\fillframe}{\vspace*{10cm}}
+%
+% (e) Footer with email
+\newcommand{\FNfoot}{
+	\textblockcolour{}
+	\begin{textblock}{4.0}(11.5,8.1)
+		\begin{flushright}
+			{\footnotesize \textcolor{white}{
+					www.caspar-data.ca \\[-3pt]
+					caspar.data@uwaterloo.ca}}
+		\end{flushright}
+	\end{textblock}
+}
+
+\begin{document}
+\usebackgroundtemplate{\includegraphics[width=\paperwidth,height=\paperheight]{Figures/Floodnet_slide.pdf}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}
+	\only<1>{
+		\begin{textblock}{16.0}(0.0,0.0)
+			\includegraphics[width=\linewidth]{Figures/Floodnet_cover.pdf}
+		\end{textblock}
+%		\begin{textblock}{9.0}(0.5,2.9)
+%			{\footnotesize A Platform to Enhance Environmental Modeling \\[-0pt]
+%				in Canada and Globally \\[-0pt]}
+%		\end{textblock}
+		\begin{textblock}{11.3}(0.5,2.9)
+			\centering
+			\includegraphics[width=0.75\linewidth]{Figures/CaSPAR_Logo.png}
+		\end{textblock}
+	
+		\begin{textblock}{11.3}(11.5,3.2)
+			\includegraphics[height=0.1\linewidth]{Figures/UW_logo_colored.png}
+		\end{textblock}
+		\begin{textblock}{11.3}(13.5,3.2)
+			\includegraphics[height=0.1\linewidth]{Figures/McMaster_logo_colored.png}
+		\end{textblock}
+		\begin{textblock}{11.3}(11.5,4.5)
+			\includegraphics[height=0.07\linewidth]{Figures/Laval_logo_colored.png}
+		\end{textblock}
+		\begin{textblock}{11.3}(13.8,4.2)
+			\includegraphics[height=0.1\linewidth]{Figures/ComputeCanada_logo.png}
+		\end{textblock}
+		\begin{textblock}{11.3}(10.6,5.5)
+			\includegraphics[height=0.08\linewidth]{Figures/ECCC_logo.png}
+		\end{textblock}
+		\begin{textblock}{11.3}(14.1,5.5)
+			\includegraphics[height=0.08\linewidth]{Figures/UFZ_logo.png}
+		\end{textblock}
+		\begin{textblock}{11.3}(11.5,6.6)
+			\includegraphics[height=0.06\linewidth]{Figures/Esri_logo_colored.png}
+		\end{textblock}
+		\begin{textblock}{11.3}(13.9,6.6)
+			\includegraphics[height=0.06\linewidth]{Figures/Nserc_logo.png}
+		\end{textblock}
+		\begin{textblock}{11.0}(0.2,6.1)
+	{\footnotesize \textbf{Juliane Mai}, \textbf{Bryan A Tolson}, Kurt C Kornelsen, \\[-0pt]
+		David Sch\"{a}fer, Vincent Fortin, Nicolas Gasset, Djamel \\[-0pt]
+		Bouhemhem, Michael Leahy, Paulin Coulibaly, Fran\c{c}ois Anctil, Brent Hall \\[-0pt]}
+\end{textblock}
+	
+		\begin{textblock}{11.8}(0.5,1.1)
+			{\LARGE \textcolor{white}{
+					Five reasons why you should know ...}}
+		\end{textblock}
+%		\begin{textblock}{11.8}(0.5,8.1)
+%			{\footnotesize \textcolor{white}{
+%					Hydro-Qu\'{e}bec - IREQ \\[-3pt]
+%					Varennes, QC -- October 11, 2018}}
+%		\end{textblock}
+	}
+	\fillframe
+\end{frame}
+
+% 5 reasons:
+%   OK  (1) the ability to drastically reduce the amount of data to download 
+%   OK  (2) personalized user requests to 
+%   OK  (3) standardized file formats that allows 
+%   OK  (4) for easy comparison of NWP products or 
+%     (5) downloaded data already formatted to immediately 
+%         enable either forecast or hindcast model runs.
+
+\begin{frame}
+\FNtitle{Motivation}
+\FNfoot
+
+\only<1->{
+	\begin{textblock}{3.8}(0.4,3.0)
+		\centering
+		Environmental\\ Models\\[0.3cm]
+		\includegraphics[height=0.34\linewidth]{Figures/floods.png}\hspace{0.3cm}
+		\includegraphics[height=0.34\linewidth]{Figures/droughts.png}\\[0.3cm]
+		\includegraphics[height=0.34\linewidth]{Figures/carbon_storage_release.png}\hspace{0.3cm}
+		\includegraphics[height=0.34\linewidth]{Figures/hydropower.png}
+	\end{textblock}
+}
+\only<1->{
+	\begin{textblock}{3.8}(4.3,3.0)
+		\centering
+		Differences:\\ Processes\\[0.81cm]
+		\includegraphics[height=0.58\linewidth]{Figures/processes.png}
+	\end{textblock}
+}
+\only<1->{
+	\begin{textblock}{3.8}(7.9,3.0)
+		\centering
+		Similarity:\\ Input Data\\[0.81cm]
+		\includegraphics[height=0.58\linewidth]{Figures/measurements.png}
+	\end{textblock}
+}
+\only<1->{
+	\begin{textblock}{3.8}(11.8,2.51)
+		\centering
+		Forecast Mode:\\ Numerical Weather Predictions\\[0.3cm]
+		\includegraphics[height=0.78\linewidth]{Figures/forecast.png}
+	\end{textblock}
+}
+
+\end{frame}
+
+\begin{frame}
+\FNtitle{Aim of CaSPAr}
+\FNfoot
+
+\only<1>{
+\begin{textblock}{5.33}(0.0,3.0)
+	\centering
+	\textbf{archive}\\
+	forecasts \& analyses\\
+	produced by\\[4pt]
+	\includegraphics[height=0.18\linewidth]{Figures/ECCC_logo.png}
+\end{textblock}
+
+\begin{textblock}{5.33}(5.33,3.0)
+	\centering
+	\textbf{convert}\\
+	raw FST data to \\
+	standardized NetCDF\\[8pt]
+	\includegraphics[height=0.6\linewidth]{Figures/Example_netcdf.png}
+\end{textblock}
+
+\begin{textblock}{5.33}(10.66,3.0)
+	\centering
+	\textbf{provide}\\
+	gis-based web interface\\
+	to make data available\\[4pt]
+	%\includegraphics[height=0.6\linewidth]{Figures/website_map.png}
+	\includegraphics[height=0.5\linewidth]{Figures/Portal/1_caspar-data.png}
+\end{textblock}
+\begin{textblock}{11.3}(0.5,7.0)
+	
+\end{textblock}
+}
+
+\end{frame}
+
+\begin{frame}
+\FNtitle{Architecture}
+\FNfoot
+
+\only<1->{
+\begin{textblock}{4.0}(0.5,2.7)
+\begin{minipage}{0.5\linewidth}
+	\begin{tikzpicture}[font=\large]	    
+	\node[fill=gray!10,minimum width=3.5cm,minimum height=2.8cm,rounded corners=1ex,draw,align=center,rotate=0] at (0,1) (A) {};
+	\node at (0,0) (B) {
+		\textbf{Community}}; 
+	\node at (0,1.3) (C) {
+		\includegraphics[height=0.8\linewidth]{Figures/user.png}};				
+	\end{tikzpicture}
+\end{minipage}
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{4.0}(4.25,2.7)
+\begin{minipage}{0.5\linewidth}
+	\begin{tikzpicture}[font=\large]	 
+	\node[fill=gray!10,minimum width=4.5cm, minimum height=2.8cm,rounded corners=1ex,draw,align=center,rotate=0] at (0,1) (A) {}; 
+	\node at (0,0) (B) {
+		\textbf{Front End Portal}};  
+	\node at (0,1.3)  (C) {
+		\includegraphics[height=0.8\linewidth]{Figures/frontend.png}};	
+	%				\node at (0,2) (C) {
+	%					\includegraphics[height=0.3\linewidth]{Figures/Esri_logo_colored.png}}; 
+	%				\node at (-1.5,1.4) (D) {
+	%					\includegraphics[height=0.6\linewidth]{Figures/figures_architecture/postgresql.png}}; 
+	%				\node at (0.0,1) (E) {
+	%					\includegraphics[height=0.6\linewidth]{Figures/figures_architecture/python.png}}; 
+	%				\node at (1.5,1.4) (F) {
+	%					\includegraphics[height=0.6\linewidth]{Figures/figures_architecture/openstack.png}}; 
+	\draw [->] (-3.25,1) -- (-2.5,1); 
+	\end{tikzpicture}
+\end{minipage}
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{4.0}(10.0,2.7)
+\begin{minipage}{0.5\linewidth}
+	\begin{tikzpicture}[font=\large]	  
+	\node[fill=gray!10,minimum width=4.5cm, minimum height=2.8cm,rounded corners=1ex,draw,align=center,rotate=0] at (0,1) (A) {}; 
+	\node at (0,0) (B) {
+		\textbf{Back End Portal}};   
+	\node at (0,1.3)  (C) {
+		\includegraphics[height=0.8\linewidth]{Figures/backend.png}};	
+	%			\node at (-0.0,0.8) (D) {
+	%				\includegraphics[height=0.25\linewidth]{Figures/figures_architecture/fortran.png}}; 
+	%			\node at (-1.5,1.7) (D) {
+	%				\includegraphics[height=0.5\linewidth]{Figures/figures_architecture/gdal.png}}; 
+	%			\node at (0.0,1.7) (E) {
+	%				\includegraphics[height=0.5\linewidth]{Figures/figures_architecture/python.png}}; 
+	%			\node at (1.5,1.7) (F) {
+	%				\includegraphics[height=0.5\linewidth]{Figures/figures_architecture/netcdf.png}}; 
+	\draw [->] (-3.25,1) -- (-2.5,1); 
+	\end{tikzpicture}
+\end{minipage}
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{4.0}(4.0,4.25)
+\begin{minipage}{0.5\linewidth}
+	\begin{tikzpicture}[font=\large]	    
+	\node at (1.5,-4.0) (D) {
+		\includegraphics[height=0.5\linewidth]{Figures/figures_architecture/globus_black.png}}; 
+	\draw [->] ( 4.75,-1.0) -- ( 4.0,-1.0); 	
+	\draw [->] ( 1.50,-2.5) -- ( 1.5,-3.5); 	
+	\draw [->] ( 0.00,-3.5) -- (-2.0,-2.5); 		
+	\end{tikzpicture}
+\end{minipage}
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{4.0}(0.25,5.8)
+\begin{minipage}{0.5\linewidth}
+	\begin{tikzpicture}[font=\large]	    
+	\node at (1.5,-4.0) (D) {
+		\includegraphics[height=0.7\linewidth]{Figures/figures_architecture/github.png}}; 		
+	\draw [->] (1.5,-2.5) -- (1.5,-3.5); 	
+	\end{tikzpicture}
+\end{minipage}
+\end{textblock}
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{Frontend\\\small{--~Interface~--}}
+\FNfoot
+\only<1->{
+\begin{textblock}{3.75}(0.5,3.2)
+\centering 
+\includegraphics[height=0.4\linewidth]{Figures/user.png}\\
+User Login \\ and \\ Data Management
+\end{textblock}	
+}
+\only<1->{
+\begin{textblock}{3.75}(4.25,3.2)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/Example_netcdf.png}\\
+\textbf{ArcGIS Toolbox}:\\
+Visualization and GUI \\
+Interactive  Request \\  Submission
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{3.75}(8.0,3.2)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/api.png}\\
+RESTful  API 
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{3.75}(11.75,3.2)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/document.png}\\
+Live \\ Documentation
+\end{textblock}
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{Frontend\\\small{--~Control~--}}
+\FNfoot
+\only<1->{
+\begin{textblock}{4}(1.5,3.2)
+\centering 
+\includegraphics[height=0.4\linewidth]{Figures/Checker.png}\\
+\textbf{ArcGIS Toolbox}:\\
+Validate User \\ Requests
+\end{textblock}	
+}
+\only<1->{
+\begin{textblock}{4}(5.5,3.2)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/queue.png}\\
+\textbf{PostgreSQL}:\\
+Maintain Queue \\ Request Status \\
+\textbf{submit\_job.py}:\\
+Send to Backend
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{4}(9.5,3.2)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/Example_netcdf.png}\\
+\textbf{PostgreSQL}: \\
+Maintain Product \\ Records
+\end{textblock}
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{Backend\\\small{--~Conversion and archiving~--}}
+\FNfoot
+\only<1->{
+\begin{textblock}{4}(0.5,2.2)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/Pegasus.png}\\
+02:00 am UTC\\[4pt]
+Rsynch cron-job \\ running on Pegasus \\ pushes data to Graham
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{4}(4.5,2.2)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/Timer.png}\\
+every hour\\[4pt]
+Cron-job on Graham \\ checking for \\ 
+new rsynch report 
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{7}(8.5,2.2)
+\centering
+\includegraphics[height=1.6cm]{Figures/Converter.png}\\
+triggered\\[4pt]
+\textbf{converter.py}:\\
+jobs converting FST files to NetCDF\\[4pt]
+\textbf{merger.py}: \\
+jobs reducing files by merging timesteps \\[4pt]
+%jobs merging multiple NetCDFs into one file per product, issue date, \& ens. member\\[4pt]
+\textbf{checker.py}: \\
+job checking results and e-mails report
+\end{textblock}
+}	
+\end{frame}
+
+\begin{frame}
+\FNtitle{Backend\\\small{--~User requests~--}}
+\FNfoot
+\only<1->{
+\begin{textblock}{4}(0.0,3.2)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/request.png}\\
+user request\\[4pt]
+JSON string from frontend
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{4}(4.0,2.4)
+\centering
+%\includegraphics[height=0.6\linewidth]{Figures/select_region.png}\\
+\includegraphics[height=0.6\linewidth]{Figures/Hudson_bay.png}\\
+create mask\\
+for chosen \\
+spatial domain 
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{4}(8.0,3.2)
+\centering
+\includegraphics[height=1.6cm]{Figures/select.png}\\
+select forecast \\
+horizons and \\
+variables
+\end{textblock}
+}	
+\only<1->{
+\begin{textblock}{4}(12.0,3.2)
+\centering
+\includegraphics[height=1.6cm]{Figures/request.png}\\
+move to outbox\\[4pt]
+JSON string to\\
+frontend
+\end{textblock}
+}		
+\end{frame}
+
+\begin{frame}
+\FNtitle{Frontend\\\small{--~Transfers~--}}
+\FNfoot
+\only<1->{
+\begin{textblock}{4}(0.5,4.8)
+\centering
+\includegraphics[height=0.4\linewidth]{Figures/Converter.png}\\[4pt]
+update Globus ACL \&\\
+email user
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{6}(4.5,2.2)
+\centering
+\includegraphics[height=0.7\linewidth]{Figures/globus_scheme.png}\\[4pt]
+Globus handles\\
+user interaction
+
+\end{textblock}
+}
+\only<1->{
+\begin{textblock}{6}(10.0,2.2)
+\centering
+\includegraphics[height=0.7\linewidth]{Figures/globus_transfer.png}\\[4pt]
+user GUI or \\
+API transfer
+\end{textblock}
+}	
+\end{frame}
+
+\begin{frame}
+\FNtitle{}
+\FNfoot
+\only<1->{
+\begin{textblock}{16.0}(0.0,4.2)
+\centering
+{\LARGE \FN{\textbf{\#1}}} \\[10pt]
+{\LARGE \textcolor{ufzgray1}{Individual Subsetting of Data}}
+\end{textblock}	
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{Frontend\\\small{--~Submit Your Request~--}}
+\FNfoot
+\only<1>{
+\begin{textblock}{16.0}(1.0,2.2)
+\centering 
+\includegraphics[height=0.38\linewidth]{Figures/Portal/1_caspar-data_new.png}\\
+\end{textblock}	
+}
+\only<2>{
+\begin{textblock}{16.0}(1.0,2.2)
+\centering 
+\includegraphics[height=0.38\linewidth]{Figures/Portal/Request_0.png}\\
+\end{textblock}	
+}
+\only<1->{
+\begin{textblock}{5.0}(0.0,3.2)
+\begin{itemize}
+\setlength\itemsep{-0pt}
+\only<1-1>{\item[\textcolor{ufzgray3}{$\Square$}]   \textcolor{ufzgray3}{Select product}}
+\only<2->{\item[$\checkmark$] Select product}
+\only<1-2>{\item[\textcolor{ufzgray3}{$\Square$}]   \textcolor{ufzgray3}{Credentials}}
+\only<3->{\item[$\checkmark$] Credentials}
+\only<1-3>{\item[\textcolor{ufzgray3}{$\Square$}]   \textcolor{ufzgray3}{Domain}}
+\only<4->{\item[$\checkmark$] Domain}
+\only<1-4>{\item[\textcolor{ufzgray3}{$\Square$}]   \textcolor{ufzgray3}{Variables}}
+\only<5->{\item[$\checkmark$] Variables}
+\only<1-5>{\item[\textcolor{ufzgray3}{$\Square$}]   \textcolor{ufzgray3}{Horizons}}
+\only<6->{\item[$\checkmark$] Horizons}
+\only<1-6>{\item[\textcolor{ufzgray3}{$\Square$}]   \textcolor{ufzgray3}{Issues}}
+\only<7->{\item[$\checkmark$] Issues}
+\only<1-7>{\item[\textcolor{ufzgray3}{$\Square$}]   \textcolor{ufzgray3}{Time period}}
+\only<8->{\item[$\checkmark$] Time period}
+\only<1-8>{\item[\textcolor{ufzgray3}{$\Square$}]   \textcolor{ufzgray3}{Submitted!}}
+\only<9->{\item[$\checkmark$] Submitted!}
+\end{itemize}
+\end{textblock}	
+}
+\only<3>{
+\begin{textblock}{16.0}(1.0,2.2)
+\centering 
+\includegraphics[height=0.38\linewidth]{Figures/Portal/Request_1.png}\\
+\end{textblock}	
+}
+\only<4-5>{
+\begin{textblock}{16.0}(1.0,2.2)
+\centering 
+\includegraphics[height=0.38\linewidth]{Figures/Portal/Request_2.png}\\
+\end{textblock}	
+}
+\only<6>{
+\begin{textblock}{16.0}(1.0,2.2)
+\centering 
+\includegraphics[height=0.38\linewidth]{Figures/Portal/Request_3.png}\\
+\end{textblock}	
+}
+\only<7-8>{
+\begin{textblock}{16.0}(1.0,2.2)
+\centering 
+\includegraphics[height=0.38\linewidth]{Figures/Portal/Request_4.png}\\
+\end{textblock}	
+}
+\only<9>{
+\begin{textblock}{16.0}(1.0,2.2)
+\centering 
+\includegraphics[height=0.38\linewidth]{Figures/Portal/Request_5.png}\\
+\end{textblock}	
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{}
+\FNfoot
+\only<1->{
+\begin{textblock}{16.0}(0.0,4.2)
+\centering
+{\LARGE \FN{\textbf{\#2}}} \\[10pt]
+{\LARGE \textcolor{ufzgray1}{Easy Comparison of NWP Products}}
+\end{textblock}	
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{Products Available\\\small{--~Status Quo~--}}
+\FNfoot
+
+\only<1-8>{
+\begin{textblock}{3.5}(0.0,3.2)
+\begin{enumerate}
+\only<1->{\item GEPS}
+\only<2->{\item GDPS}
+\only<3->{\item REPS}
+\only<4->{\item RDPS}
+\only<5->{\item HRDPS}
+\only<6->{\item CaPA\_coarse}
+\only<7->{\item CaPA\_fine}
+\only<8->{\item CaLDAS}
+\end{enumerate}
+\end{textblock}
+}
+\only<1>{
+\begin{textblock}{7.0}(2.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_geps_domain_ECCC.png}
+\end{textblock}
+\begin{textblock}{6.0}(10.0,3.2)
+\begin{tabbing}
+\hspace{3.7cm}       \= \kill
+Forecasted time      \> 1,2,..., 72,\\
+steps [h]:           \> 96,..., 384\\
+Issues:              \> 2/day\\
+Ensemble size:       \> 21\\
+Number of variables: \> 55\\
+Resolution:          \> 50km\\
+Memory [GB/month]:   \> 4662
+\end{tabbing}
+\end{textblock}
+}	
+\only<2>{
+\begin{textblock}{7.0}(2.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_gdps_domain_ECCC.png}
+\end{textblock}
+\begin{textblock}{6.0}(10.0,3.2)
+\begin{tabbing}
+\hspace{3.7cm}       \= \kill
+Forecasted time      \> 1,2,..., 144,\\
+steps [h]:           \> 147,..., 240\\
+Issues:              \> 2/day\\
+Ensemble size:       \> 1\\
+Number of variables: \> 55\\
+Resolution:          \> 25km\\
+Memory [GB/month]:   \> 426
+\end{tabbing}
+\end{textblock}
+}
+\only<3>{
+\begin{textblock}{7.0}(2.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_reps_domain_ECCC.png}
+\end{textblock}
+\begin{textblock}{6.0}(10.0,3.2)
+\begin{tabbing}
+\hspace{3.7cm}       \= \kill
+Forecasted time      \> \\
+steps [h]:           \> 1,2,..., 72\\
+Issues:              \> 2/day\\
+Ensemble size:       \> 21\\
+Number of variables: \> 52\\
+Resolution:          \> 15km\\
+Memory [GB/month]:   \> 1638
+\end{tabbing}
+\end{textblock}
+}	
+\only<4>{
+\begin{textblock}{7.0}(2.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_rdps_domain_ECCC.png}
+\end{textblock}
+\begin{textblock}{6.0}(10.0,3.2)
+\begin{tabbing}
+\hspace{3.7cm}       \= \kill
+Forecasted time      \> \\
+steps [h]:           \> 1,2,..., 84\\
+Issues:              \> 4/day\\
+Ensemble size:       \> 1\\
+Number of variables: \> 55\\
+Resolution:          \> 10km\\
+Memory [GB/month]:   \> 684
+\end{tabbing}
+\end{textblock}
+}	
+\only<5>{
+\begin{textblock}{7.0}(2.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_hrdps_domain_ECCC.png}
+\end{textblock}
+\begin{textblock}{6.0}(10.0,3.2)
+\begin{tabbing}
+\hspace{3.7cm}        \= \kill
+Forecasted time       \> \\
+steps [h]:            \> 1,2,..., 48\\
+Issues:               \> 4/day\\
+Ensemble size:        \> 1\\
+Number of variables:  \> 50\\
+Resolution:           \> 2.5km\\
+Memory [GB/month]:    \> 840
+\end{tabbing}
+\end{textblock}
+}	
+\only<6>{
+\begin{textblock}{7.0}(2.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_capacoarse_domain_ECCC.png}
+\end{textblock}
+\begin{textblock}{6.0}(10.0,3.2)
+\begin{tabbing}
+\hspace{3.7cm}        \= \kill
+Forecasted time       \> \\
+steps [h]:            \> N/A\\
+Issues:               \> 4/day\\
+Ensemble size:        \> 1\\
+Number of variables:  \> 2\\
+Resolution:           \> 10.0km\\
+Memory [GB/month]:    \> 1
+\end{tabbing}
+\end{textblock}
+}	
+\only<7>{
+\begin{textblock}{7.0}(2.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_capafine_domain_ECCC.png}
+\end{textblock}
+\begin{textblock}{6.0}(10.0,3.2)
+\begin{tabbing}
+\hspace{3.7cm}        \= \kill
+Forecasted time       \> \\
+steps [h]:            \> N/A\\
+Issues:               \> 4/day\\
+Ensemble size:        \> 1\\
+Number of variables:  \> 2\\
+Resolution:           \> 2.5km\\
+Memory [GB/month]:    \> 2
+\end{tabbing}
+\end{textblock}
+}	
+\only<8>{
+\begin{textblock}{7.0}(2.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_caldas_domain_ECCC.png}
+\end{textblock}
+\begin{textblock}{6.0}(10.0,3.2)
+\begin{tabbing}
+\hspace{3.7cm}        \= \kill
+Forecasted time       \> \\
+steps [h]:            \> N/A\\
+Issues:               \> 8/day\\
+Ensemble size:        \> 25\\
+Number of variables:  \> 14\\
+Resolution:           \> 2.5km\\
+Memory [GB/month]:    \> 281
+\end{tabbing}
+\end{textblock}
+}	
+\only<9->{
+\begin{textblock}{16.0}(0.0,3.7)
+\centering
+\LARGE{11+ TB \\ new data\\ per month}\\[20pt]
+\normalsize{(archived since summer 2017)}
+\end{textblock}
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{}
+\FNfoot
+\only<1->{
+\begin{textblock}{16.0}(0.0,4.2)
+\centering
+{\LARGE \FN{\textbf{\#3}}} \\[10pt]
+{\LARGE \textcolor{ufzgray1}{Drastic Reduction of Data Amount to Download }}
+\end{textblock}	
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{User Requests\\\small{--~GEPS~--}}
+\FNfoot
+\only<1>{
+\begin{textblock}{7.0}(0.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_geps_domain_ECCC.png}
+\end{textblock}
+}
+\only<1>{
+\begin{textblock}{6.0}(8.0,3.2)
+Request:\\
+\begin{itemize}
+\item Hudson Bay % 3761 cells x 50 x 50 km
+\item 1 month forecasts
+\item 13 of 85 forecast horizons
+\item 4 of 55 variables	
+\item 21 ensemble members		
+\end{itemize}
+\end{textblock}
+}
+\end{frame}
+
+%\begin{frame}
+%\FNtitle{Backend\\\small{--~Processing User Requests~--}}
+%\FNfoot
+%
+%\only<1->{
+%	\begin{textblock}{4}(0.0,3.2)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/request.png}\\
+%		user request\\[4pt]
+%		JSON string from frontend
+%	\end{textblock}
+%}
+%\only<2->{
+%	\begin{textblock}{4}(4.0,2.4)
+%		\centering
+%		%\includegraphics[height=0.6\linewidth]{Figures/select_region.png}\\
+%		\includegraphics[height=0.6\linewidth]{Figures/Hudson_bay.png}\\
+%		create mask\\
+%		for chosen \\
+%		spatial domain 
+%	\end{textblock}
+%}
+%\only<3->{
+%	\begin{textblock}{4}(8.0,3.2)
+%		\centering
+%		\includegraphics[height=1.6cm]{Figures/select.png}\\
+%		select forecast \\
+%		horizons and \\
+%		variables
+%	\end{textblock}
+%}	
+%\only<4->{
+%	\begin{textblock}{4}(12.0,3.2)
+%		\centering
+%		\includegraphics[height=1.6cm]{Figures/request.png}\\
+%		move to outbox\\[4pt]
+%		JSON string to\\
+%		frontend
+%	\end{textblock}
+%}		
+%\end{frame}
+
+\begin{frame}
+\FNtitle{User Requests\\\small{--~GEPS~--}}
+\FNfoot
+
+\only<1>{
+\begin{textblock}{7.0}(0.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/test_geps_domain_hudson.png}
+\end{textblock}
+}
+\only<1>{
+\begin{textblock}{8.0}(8.0,3.2)
+Result:\\
+\begin{itemize}
+\item 330 MB of 4662 GB (0.007\%)
+\item 22.5 min processing time
+\item 30 (days) x 2 (issues/day) x 21 (ens. members) NetCDF files	
+\end{itemize}
+\end{textblock}
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{}
+\FNfoot
+\only<1->{
+\begin{textblock}{16.0}(0.0,4.2)
+\centering
+{\LARGE \FN{\textbf{\#4}}} \\[10pt]
+{\LARGE \textcolor{ufzgray1}{Standardized File Format}}
+\end{textblock}	
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{User Requests\\\small{--~GEPS~--}}
+\FNfoot
+
+\only<1>{
+\begin{textblock}{15.0}(0.5,2.2)
+\centering
+\includegraphics[height=6cm]{Figures/ncview_GEPS_hudson_bay.png}
+\end{textblock}
+}
+\only<1>{
+\begin{textblock}{7.5}(8.5,6.6)
+\begin{itemize}
+\setlength\itemsep{-0pt}
+\item[$\checkmark$] CF-1.6 compliant NetCDF files
+\item[$\checkmark$] projection information included
+%\item[$\checkmark$] direct use as input data for models
+\end{itemize}
+\end{textblock}
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{}
+\FNfoot
+\only<1->{
+\begin{textblock}{16.0}(0.0,4.2)
+\centering
+{\LARGE \FN{\textbf{\#5}}} \\[10pt]
+{\LARGE \textcolor{ufzgray1}{Seamless Utilization of Input Data}}
+\end{textblock}	
+}
+\end{frame}
+
+\begin{frame}
+\FNtitle{Models running with NetCDF inputs directly}
+\FNfoot
+\only<1->{
+\begin{textblock}{12.0}(1.0,2.7)
+\begin{itemize}
+\item Hydrologic Modeling Framework RAVEN
+\item Hydrologic Modeling Framework SUMMA
+\item Variable Infiltration Capacity Model VIC v5.0
+\item Mesoscale Hydrologic Model -- mHM
+\item MEC-Surface \& Hydrology model -- MESH
+\item Weather Research and Forecasting Model -- WRF-Hydro
+\item Community Land Model -- CLM
+\item Multi-parametrization Land Surface Model -- Noah-MP
+\end{itemize}
+\end{textblock}	
+}
+\end{frame}
+
+%\begin{frame}
+%\FNtitle{Some statistics on users and requests\\\small{--~Affiliations~--}}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/user-stats/user-affiliations}
+%	\end{textblock}	
+%}
+%\end{frame}
+%
+%\begin{frame}
+%\FNtitle{Some statistics on users and requests\\\small{--~Subjects of Interest~--}}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/user-stats/user-subjects}
+%	\end{textblock}	
+%}
+%\end{frame}
+
+%\begin{frame}
+%\FNtitle{Some statistics on users and requests\\\small{--~Requested products~--}}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/user-stats/request-product}
+%	\end{textblock}	
+%}
+%\end{frame}
+
+%\begin{frame}
+%\FNtitle{Some statistics on users and requests\\\small{--~Requested variables~--}}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/user-stats/request-variable}
+%	\end{textblock}	
+%}
+%\end{frame}
+
+%\begin{frame}
+%\FNtitle{Some statistics on users and requests\\\small{--~Number of users~--}}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/user-stats/plot_request_stats_report2}
+%	\end{textblock}	
+%}
+%\end{frame}
+%
+%\begin{frame}
+%\FNtitle{Some statistics on users and requests\\\small{--~Number of requests~--}}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/user-stats/plot_request_stats_report1}
+%	\end{textblock}	
+%}
+%\end{frame}
+%
+%\begin{frame}
+%\FNtitle{Some statistics on users and requests\\\small{--~Number of processed files~--}}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/user-stats/plot_request_stats_report3}
+%	\end{textblock}	
+%}
+%\end{frame}
+%
+%\begin{frame}
+%\FNtitle{Some statistics on users and requests\\\small{--~Data volume processed~--}}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\centering
+%		\includegraphics[height=0.4\linewidth]{Figures/user-stats/plot_request_stats_report4}
+%	\end{textblock}	
+%}
+%\end{frame}
+%
+%\begin{frame}
+%\FNtitle{Issues with Compute Canada's cluster Graham}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{14.0}(1.0,2.5)
+%		\begin{itemize}
+%			\item	issues with I/O intense jobs
+%			\item 	issues with large number of files
+%			\item 	system not operational
+%			\item 	unstable file system
+%			\item   unstable scheduler performance and reporting
+%			\item 	network connection not enabled on compute nodes
+%			\item   unreliable network connection on login nodes (ssh and emailing)
+%			\item 	non-supported cron-tabs 
+%		\end{itemize}
+%		\begin{center}
+%			\FN{ 
+%				\textbf{
+%					365 emails in 30 closed and 3 open tickets\\ 
+%					since Oct 6, 2017
+%				}
+%			}
+%		\end{center}
+%	\end{textblock}
+%}
+%\end{frame}
+%
+%\begin{frame}
+%\FNtitle{Current daily communication and ongoing developments}
+%\FNfoot
+%\only<1->{
+%	\begin{textblock}{12.0}(0.5,2.7)
+%		\FN{\textbf{Daily communication:}}
+%		\begin{itemize}
+%			\item 	daily checking of incoming data and it's consistency
+%			\item 	communication with Djamel Bouhemhem in case of
+%					missing/inconsistent data (104 emails since Jun 30, 2018);\\
+%					before June 2018 communication with Vincent Fortin
+%		\end{itemize}
+%	\end{textblock}
+%	}
+%	\only<2->{
+%	\begin{textblock}{12.0}(0.5,5.5)
+%		\FN{\textbf{Ongoing and future developments:}}
+%		\begin{itemize}
+%			\item 	ongoing implementations of Yin-Yang grid support 
+%					(Nicolas Gasset)
+%			\item 	idea of adding re-gridding functionality to CaSPAr
+%		\end{itemize}
+%	\end{textblock}
+%}
+%\end{frame}
+
+\begin{frame}
+\FNtitle{Summary of CaSPAr highlights\\}
+\FNfoot
+
+\only<1->{
+\begin{textblock}{12.0}(1.0,2.7)
+
+\begin{enumerate}
+\only<1->{
+\item \textbf{Individual subsetting} of data via web-interface and (soon) API %1
+\item \textbf{Easy comparison} of NWP products %2
+\item \textbf{Drastic reduction} of data amount to download %3
+\item \textbf{Standardized} NetCDF file format (CF-1.6 compliant) %4
+\item \textbf{Seamless utilization} of input data for model runs %5
+}
+\only<1->{
+\item \textbf{Fast} data download via Globus
+\item \textbf{GitHub} library of data processing scripts
+\item Modular and decoupled \textbf{Frontend and Backend}
+}
+\end{enumerate}		
+\end{textblock}
+
+\begin{textblock}{4.0}(11.5,3.3)
+\includegraphics[width=\linewidth]{Figures/CaSPAR_Logo.png}
+\end{textblock}
+
+\begin{textblock}{4.0}(12.0,5.0)
+\includegraphics[width=0.2\linewidth]{Figures/twitter.png}
+\end{textblock}
+\begin{textblock}{4.0}(11.5,5.1)
+\begin{flushright}
+\textbf{@CaSPArData}
+\end{flushright}
+\end{textblock}
+}
+\end{frame}
+
+%\begin{frame}
+%\FNtitle{Vision}
+%\FNfoot
+%\only<1->{
+%\begin{textblock}{14.0}(0.5,2.7)
+%\FN{\textbf{Short-term:}}
+%\begin{itemize}
+%\item Currently, \textbf{1 PDF/Research Scientist part-time}\\
+%(e.g. at least 1 day per week) on CaSPAr is required
+%\item \textbf{CaSPAr supported} as above until Jan 2019
+%\end{itemize}
+%\end{textblock}
+%}
+%\only<2->{
+%\begin{textblock}{14.0}(0.5,5.2)
+%\FN{\textbf{Long-term:}}
+%\begin{itemize}
+%\item Plan is that \textbf{CaSPAr will be supported} under FloodNet2 (2020-2024)
+%\item Eventually, we hope ECCC has interest in adopting the CaSPAr system
+%\item \textbf{Porting to ECCC} should occur sometime between 2019 and 2024
+%\item We want to help with porting and further developments
+%\end{itemize}
+%\end{textblock}
+%}
+%\end{frame}
+
+\end{document}
+
