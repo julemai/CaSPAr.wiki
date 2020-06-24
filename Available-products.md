@@ -14,9 +14,9 @@ REPS                                 | RDPS
 :----------------------------------: | :-----------------------------------:
 [[images/test_reps_domain_ECCC.png]] | [[images/test_rdps_domain_ECCC.png]]
 
-5. Regional Deterministic Reforecast System (RDPS; hourly dataset from 01/2010 to 12/2014)
+5. Regional Deterministic Reanalysis System (RDRS_v1; hourly dataset from 01/2010 to 12/2014)
 
-RDRS                                      | RDRS (not released yet; only precipitation)
+RDRS_v1                                   | RDRS_v1 (not released yet; only precipitation)
 :---------------------------------------: | :---------------------------------------:
 [[images/test_rdrs_prec_domain_ECCC.png]] | [[images/test_rdrs_temp_domain_ECCC.png]]
 
