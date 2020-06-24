@@ -14,9 +14,9 @@ REPS                                 | RDPS
 :----------------------------------: | :-----------------------------------:
 [[images/test_reps_domain_ECCC.png]] | [[images/test_rdps_domain_ECCC.png]]
 
-5. Regional Deterministic Reforecast System (RDPS; hourly dataset from 01/2010 to 12/2014)
+5. Regional Deterministic Reanalysis System (RDRS_v1; hourly dataset from 01/2010 to 12/2014)
 
-RDRS                                      | RDRS (not released yet; only precipitation)
+RDRS_v1                                   | RDRS_v1 (not released yet; only precipitation)
 :---------------------------------------: | :---------------------------------------:
 [[images/test_rdrs_prec_domain_ECCC.png]] | [[images/test_rdrs_temp_domain_ECCC.png]]
 
@@ -44,9 +44,10 @@ The details of the archived products are given in the table below. Please be awa
    | GDPS        | <a href="https://github.com/julemai/CaSPAr/wiki/literature/tech_specifications_GDPS_6.1.0_e.pdf" download="tech_specifications_GDPS_6.1.0_e.pdf">pdf</a> | 2017-05-22 | today | 1,2,..., 144, 147,..., 240 | 2/day  | 1             | 55                  | ~25.0km    | 426               | 
    | REPS        | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_reps-240_20180918_e.pdf" download="technote_reps-240_20180918_e.pdf">pdf</a> | 2017-05-23 | today | 1,2,..., 72                | 2/day  | 21            | 52                  | ~15.0km    | 1638              |
    | RDPS        | <a href="https://github.com/julemai/CaSPAr/wiki/literature/tech_specifications_RDPS_6.0.0_e.pdf" download="tech_specifications_RDPS_6.0.0_e.pdf">pdf</a> | 2015-01-01 | today | 1,2,..., 84                | 4/day  | 1             | 55                  | ~10.0km    | 684 
-   | RDRS        | | 2010-01-01 | 2014-12-31 | 1,2,..., 24           | 1/day  | 1             | 12                  | ~15.0km    | 5               | 
+   | RDRS_v1        | | 2010-01-01 | 2014-12-31 | 1,2,..., 24           | 1/day  | 1             | 12                  | ~15.0km    | 5               | 
    | HRDPS       | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_hrdps-500_20180918_e.pdf" download="technote_hrdps-500_20180918_e.pdf">pdf</a> | 2017-05-22 | today | 1,2,..., 48                | 4/day  | 1             | 50                  | ~2.5km     | 840               |
    | CaLDAS      | | 2017-05-22 | today | N/A                        | 8/day  | 25            | 14                  | ~2.5km     | 281               | 
+   | CaPA_coarse_exp<br>(CaPA-RDPA) | <a href="https://github.com/julemai/CaSPAr/wiki/literature/docu_CaPA_coarse_exp.pdf" download="docu_CaPA_coarse_exp.pdf">pdf</a> | 2002-01-01 | 2012-06-30 | N/A                        | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
    | CaPA_coarse<br>(CaPA-RDPA) | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_capa_rdpa-450_e.pdf" download="technote_capa_rdpa-450_e.pdf">pdf</a> | 2012-09-17 | today | N/A                        | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
    | CaPA_fine_exp<br>(CaPA-HRDPA) | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_capa_hrdpa-450_e.pdf" download="technote_capa_hrdpa-450_e.pdf">pdf</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
    | CaPA_fine<br>(CaPA-HRDPA)     | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_capa_hrdpa-450_e.pdf" download="technote_capa_hrdpa-450_e.pdf">pdf</a>  | 2018-03-03 | today | N/A                    | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
