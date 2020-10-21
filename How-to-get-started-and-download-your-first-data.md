@@ -9,7 +9,7 @@ The details can be found below. If you face any problems please contact the <a h
 
 ## Create an account
 
-Before you can request CaSPAr data, you need to get registered. Go to the [CaSPAr webpage](https://caspar-data.ca) and click the `REGISTER` link you can find in the top of the webpage.
+Before you can request CaSPAr data, you need to get registered. It's a very simple process to do that. Go to the [CaSPAr webpage](https://caspar-data.ca) and click the `REGISTER` or `DATA PORTAL` link you can find in the top of the webpage. Both links lead to the same website.
 
 <figure>
     <p align="center">
@@ -17,15 +17,25 @@ Before you can request CaSPAr data, you need to get registered. Go to the [CaSPA
     </p>
 </figure>
 
-Then scroll down and read the licences. You automatically agree to those licence statements when you submit requests. The next step is to get registered for Globus. 
+The linked website now has a `REGISTER` button in the top right corner. 
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/CaSPAr/wiki/images/register/2_register_at_globus.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/CaSPAr/wiki/images/register/2a_register_new_frontend.png" width="70%" height="70%" />
     </p>
 </figure>
 
-Globus is the system we use to make the data download more efficient. If you already have a Globus ID you can directly proceed to the next step. CaSPAr and your Globus ID need to be connected otherwise we won't be able to share the processed data with you. If you don't have a Globus ID yet, you can register [here](https://www.globusid.org/create) using a personal ID ...
+If you click that one, you will need to fill out some information. Most importantly, the email address you specify needs to be valid. Otherwise you will not be able to receive any download links and you will not be able to access any data we process for you.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/CaSPAr/wiki/images/register/2b_register_new_frontend.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+The registration requires the specification of your Globus ID. Globus is the system we use to make the data download more efficient. If you already have a Globus ID you can directly enter it there. The Globus ID needs to look like an email address... CaSPAr and your Globus ID need to be connected otherwise we won't be able to share the processed data with you. 
+
+If you don't have a Globus ID yet, you can register [here](https://www.globusid.org/create) using a personal ID ...
 
 <figure>
     <p align="center">
@@ -43,39 +53,7 @@ Globus is the system we use to make the data download more efficient. If you alr
 
 After that you will need to download and install the app Globus Connect Personal on your machine. You can find the installation package [here](https://www.globus.org/globus-connect-personal).
 
-Go back to the CaSPAr [registration page](https://caspar-data.ca/portal/apps/Cascade/index.html?appid=33b8244932fd4d97bf51a193564bcbd6). Then continue scrolling to the end to create your CaSPAr profile. Click the button most to the right in the bottom (the black person with the small "+").
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/CaSPAr/wiki/images/register/3_create_CaSPAr_profile.png" width="70%" height="70%" />
-    </p>
-</figure>
-
-Then you have to fill in all the requested information such as your preferred username, your first and last name, a password...
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/CaSPAr/wiki/images/register/4_username_name_pwd.png" width="70%" height="70%" />
-    </p>
-</figure>
-
-... your email address, **your** Globus ID (from the steps above), your area of interest, ...
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/CaSPAr/wiki/images/register/5_email_globusID.png" width="70%" height="70%" />
-    </p>
-</figure>
-
-... and a short description of how you intent to use the data you will potentially request. 
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/CaSPAr/wiki/images/register/6_aim_usage.png" width="70%" height="70%" />
-    </p>
-</figure>
-
-Then you can click the `Execute` button. It will be checked if your email address and your Globus ID are valid and if your username is already in use. If all is fine, you will receive an email in your inbox that your profile was created successfully. 
+Going back to the CaSPAr registration, you will now be able to enter your Globus ID and finish the registration by clicking `REGISTER`. You can now `LOGIN`.
 
 ## Identify product of interest
 
