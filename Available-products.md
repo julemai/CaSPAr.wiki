@@ -50,4 +50,6 @@ The details of the archived products are given in the table below. Please be awa
    | CaPA_coarse     | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_capa_rdpa-450_e.pdf" download="technote_capa_rdpa-450_e.pdf">pdf</a> | 2012-09-17 | today      | N/A               | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
    | CaPA_fine_exp   | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_capa_hrdpa-450_e.pdf" download="technote_capa_hrdpa-450_e.pdf">pdf</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
    | CaPA_fine       | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_capa_hrdpa-450_e.pdf" download="technote_capa_hrdpa-450_e.pdf">pdf</a>  | 2018-03-03 | today      | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
+
+More information might be available on this [ECCC website](https://eccc-msc.github.io/open-data/msc-data/readme_en/).
    
