@@ -30,7 +30,7 @@ In a weather prediction model wind is treated as a two component vector. People 
 
 ## Specific conventions
 
-Some variables are specified to be at surface level in the variable names (i.e., showing SFC; ECCC `IP1=12000`) even though the variables are indeed at higher levels. Those variables are:
-* variables related with wind (UU, VV, UV, WD, UUC, VVC, UVC, WDC) are at 10m
-* variable temperature (TT) is at 1.5m
-* variable dew point (TD) is at 1.5m 
+Some variables are specified to be at surface level in the variable names (i.e., showing `SFC`; ECCC `IP1=12000`) even though the variables are indeed at higher levels. Those variables are:
+* variables related with wind (`UU`, `VV`, `UV`, `WD`, `UUC`, `VVC`, `UVC`, `WDC`) are at 10m rather than `SFC`
+* variable temperature (`TT`) is at 1.5m rather than `SFC`
+* variable dew point (`TD`) is at 1.5m rather than `SFC`
