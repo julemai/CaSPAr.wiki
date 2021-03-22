@@ -60,31 +60,31 @@ The publication describing and evaluating this product is available [here](https
 
 The data have an hourly temporal resolution and a spatial resolution of about 10 km. It is available for the 18 years of 2000 to 2017. The dataset covers North and Central America. The variables available in the dataset are:
 
-Variable | Variable long name                                         | Unit             | Level 
-:------- | :--------------------------------------------------------- | :--------------- | :---  
-PR0 | Quantity of precipitation (model)				      |[m]               | SFC	
-PR0 | Quantity of precipitation (CaPA)				      |[m]               | SFC			
-TT  | Air temperature						      |[°C]              | 1.5m 			
-TT  | Air temperature						      |[°C]              | ~40m  	
-FB  | Downward solar flux					      |[W/m<sup>2</sup>] | SFC				
-FI  | Surface incoming infrared flux		  		      |[W/m<sup>2</sup>] | SFC			
-HR  | Relative humidity (fraction)                       	      |[-]               | 1.5m  			
-HR  | Relative humidity (fraction)				      |[-]               | ~40m  			
-HU  | Specific humidity                                               |[kg/kg]           | 1.5m  			
-HU  | Specific humidity                                               |[kg/kg]           | ~40m 		
-P0  | Surface pressure						      |[mb]              | SFC 	
-PN  | Sea level pressure        			              |[mb]              | SFC 	 				
-TD  | Dew point temperature       			              |[°C]              | 1.5m  				
-TD  | Dew point temperature			                      |[°C]              | ~40m  	
-UU  | U-component of the wind (along the grid X axis)		      |kts               | 10m				
-VV  | V-component of the wind (along the grid Y axis)		      |kts               | 10m				
-UUC | corrected U-component of the wind (along West-East direction)   |kts               | 10m	 			
-VVC | corrected V-component of the wind (along South-North direction) |kts               | 10m	 	
-UVC | Wind Modulus (derived using UU and VV)			      |kts               | 10m			
-WDC | Meteorological wind direction (derived using UU and VV)	      |[degree]          | 10m	
-UU  | U-component of the wind (along the grid X axis)		      |kts               | ~40m  	
-VV  | V-component of the wind (along the grid Y axis)		      |kts               | ~40m  	
-UUC | corrected U-component of the wind (along West-East direction)   |kts               | ~40m  	
-VVC | corrected V-component of the wind (along South-North direction) |kts               | ~40m  	
-UVC | Wind Modulus (derived using UU and VV)			      |kts               | ~40m  	
-WDC | Meteorological wind direction (derived using UU and VV)	      |[degree]          | ~40m  
+Variable            | Variable long name                                              | Unit              | Level 
+:------------------ | :-------------------------------------------------------------- | :---------------- | :---  
+RDRS_v2_P_PR0_SFC   | Quantity of precipitation (model)                               | [m]               | SFC  
+RDRS_v2_A_PR0_SFC   | Quantity of precipitation (CaPA)                                | [m]               | SFC                  
+RDRS_v2_P_TT_1.5m   | Air temperature                                                 | [°C]              | 1.5m                         
+RDRS_v2_P_TT_09944  | Air temperature                                                 | [°C]              | ~40m         
+RDRS_v2_P_FB_SFC    | Downward solar flux                                             | [W/m<sup>2</sup>] | SFC                          
+RDRS_v2_P_FI_SFC    | Surface incoming infrared flux                                  | [W/m<sup>2</sup>] | SFC                  
+RDRS_v2_P_HR_1.5m   | Relative humidity (fraction)                                    | [-]               | 1.5m                         
+RDRS_v2_P_HR_09944  | Relative humidity (fraction)                                    | [-]               | ~40m                         
+RDRS_v2_P_HU_1.5m   | Specific humidity                                               | [kg/kg]           | 1.5m                       
+RDRS_v2_P_HU_09944  | Specific humidity                                               | [kg/kg]           | ~40m               
+RDRS_v2_P_P0_SFC    | Surface pressure                                                | [mb]              | SFC  
+RDRS_v2_P_PN_SFC    | Sea level pressure                                              | [mb]              | SFC                                  
+RDRS_v2_P_TD_1.5m   | Dew point temperature                                           | [°C]              | 1.5m                                 
+RDRS_v2_P_TD_09944  | Dew point temperature                                           | [°C]              | ~40m         
+RDRS_v2_P_UU_10m    | U-component of the wind (along the grid X axis)                 | kts               | 10m                          
+RDRS_v2_P_VV_10m    | V-component of the wind (along the grid Y axis)                 | kts               | 10m                          
+RDRS_v2_P_UUC_10m   | corrected U-component of the wind (along West-East direction)   | kts               | 10m                                
+RDRS_v2_P_VVC_10m   | corrected V-component of the wind (along South-North direction) | kts               | 10m                
+RDRS_v2_P_UVC_10m   | Wind Modulus (derived using UU and VV)                          | kts               | 10m                  
+RDRS_v2_P_WDC_10m   | Meteorological wind direction (derived using UU and VV)         | [degree]          | 10m  
+RDRS_v2_P_UU_09944  | U-component of the wind (along the grid X axis)                 | kts               | ~40m         
+RDRS_v2_P_VV_09944  | V-component of the wind (along the grid Y axis)                 | kts               | ~40m         
+RDRS_v2_P_UUC_09944 | corrected U-component of the wind (along West-East direction)   | kts               | ~40m       
+RDRS_v2_P_VVC_09944 | corrected V-component of the wind (along South-North direction) | kts               | ~40m       
+RDRS_v2_P_UVC_09944 | Wind Modulus (derived using UU and VV)                          | kts               | ~40m         
+RDRS_v2_P_WDC_09944 | Meteorological wind direction (derived using UU and VV)         | [degree]          | ~40m  	
