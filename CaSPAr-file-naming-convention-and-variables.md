@@ -27,3 +27,10 @@ The product level indicator `LLLLL` can actually have several meanings. For atmo
 
 ### Wind speed and direction
 In a weather prediction model wind is treated as a two component vector. People are used to hearing reported wind by direction on a compass rose (0-360 degrees) and by its speed. Output from the NWP model is based on the u-component vector which runs parallel to the x-axis and the v-component vector which runs parallel to the y-axis. In both cases the vectors and angles are measured from meridians of longitude. Just like in map projections, a climate model grid must be 'wrapped' around a geoid Earth which leads to distortion. In order to minimize the distortion it is common for the lat-lon grid of a climate model to be rotated and warped to minimize the distortion over the area of interest. [The WRF model uses this approach](https://www.atmos.washington.edu/~ovens/wrfwinds.html). In CaSPAr when you request the `UU` and `VV` components these are the raw output from the climate model which follows the CaSPAr philosophy of not modifying data provided to users. This allows the user to have the ultimate control over the types of transformation that are applied. However, in the case of the u and v wind components CaSPAr also provides corrected values based on an unrotated grid. These are the variables `UUC` and `VVC`, which should be selected unless you as a user wishes to do the correction. CaSPAr also converted the u- and v-components into wind speed (`UVC`) and wind direction (`WDC`).
+
+## Specific conventions
+
+Some variables are specified to be at surface level in the variable names (i.e., showing SFC; ECCC `IP1=12000`) even though the variables are indeed at higher levels. Those variables are:
+* variables related with wind (UU, VV, UV, WD, UUC, VVC, UVC, WDC) are at 10m
+* variable temperature (TT) is at 1.5m
+* variable dew point (TD) is at 1.5m 
