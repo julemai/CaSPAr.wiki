@@ -53,3 +53,38 @@ The details of the archived products are given in the table below. Please be awa
 
 More information might be available on this [ECCC website](https://eccc-msc.github.io/open-data/msc-data/readme_en/).
    
+
+## Variables available in the Regional Deterministic Reanalysis System (RDRS-v2)
+
+The publication describing and evaluating this product is available [here](https://hess.copernicus.org/preprints/hess-2021-41/).
+
+The data have an hourly temporal resolution and a spatial resolution of about 10 km. It is available for the 18 years of 2000 to 2017. The dataset covers North and Central America. The variables available in the dataset are:
+
+Variable | Variable long name                                         | Unit             | Level 
+:------- | :--------------------------------------------------------- | :--------------- | :---  
+PR0 | Quantity of precipitation (model)				      |[m]               | SFC	
+PR0 | Quantity of precipitation (CaPA)				      |[m]               | SFC			
+TT  | Air temperature						      |[°C]              | 1.5m 			
+TT  | Air temperature						      |[°C]              | ~40m  	
+FB  | Downward solar flux					      |[W/m<sup>2</sup>] | SFC				
+FI  | Surface incoming infrared flux		  		      |[W/m<sup>2</sup>] | SFC			
+HR  | Relative humidity (fraction)                       	      |[-]               | 1.5m  			
+HR  | Relative humidity (fraction)				      |[-]               | ~40m  			
+HU  | Specific humidity                                               |[kg/kg]           | 1.5m  			
+HU  | Specific humidity                                               |[kg/kg]           | ~40m 		
+P0  | Surface pressure						      |[mb]              | SFC 	
+PN  | Sea level pressure        			              |[mb]              | SFC 	 				
+TD  | Dew point temperature       			              |[°C]              | 1.5m  				
+TD  | Dew point temperature			                      |[°C]              | ~40m  	
+UU  | U-component of the wind (along the grid X axis)		      |kts               | 10m				
+VV  | V-component of the wind (along the grid Y axis)		      |kts               | 10m				
+UUC | corrected U-component of the wind (along West-East direction)   |kts               | 10m	 			
+VVC | corrected V-component of the wind (along South-North direction) |kts               | 10m	 	
+UVC | Wind Modulus (derived using UU and VV)			      |kts               | 10m			
+WDC | Meteorological wind direction (derived using UU and VV)	      |[degree]          | 10m	
+UU  | U-component of the wind (along the grid X axis)		      |kts               | ~40m  	
+VV  | V-component of the wind (along the grid Y axis)		      |kts               | ~40m  	
+UUC | corrected U-component of the wind (along West-East direction)   |kts               | ~40m  	
+VVC | corrected V-component of the wind (along South-North direction) |kts               | ~40m  	
+UVC | Wind Modulus (derived using UU and VV)			      |kts               | ~40m  	
+WDC | Meteorological wind direction (derived using UU and VV)	      |[degree]          | ~40m  
