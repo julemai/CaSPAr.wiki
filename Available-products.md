@@ -58,7 +58,34 @@ More information might be available on this [ECCC website](https://eccc-msc.gith
 
 The publication describing and evaluating this product is available [here](https://hess.copernicus.org/preprints/hess-2021-41/).
 
-The data have an hourly temporal resolution and a spatial resolution of about 10 km. It is available for the 18 years of 2000 to 2017. The dataset covers North and Central America. The variables available in the dataset are:
+The data have an hourly temporal resolution and a spatial resolution of about 10 km. It is available for the 18 years of 2000 to 2017. The dataset covers North and Central America. 
+
+### About precipitation fields 
+
+The RDRS-v2 product contains two precipitation variables:
+
+* `RDRS_v2_P_PR0_SFC`: Model forecasted precipitation (background field used by CaPA to produce the analysis) labelled with etiquette `RDRS02PROD` in the original FST files provided by ECCC and called as `RDRS_v2_P_PR0_SFC` in the NetCDF files provided through CaSPAr
+* `RDRS_v2_A_PR0_SFC`: Analyzed precipitation labelled with etiquette `MODEL+CaPA24h` in the original FST files provided by ECCC and called as `RDRS_v2_A_PR0_SFC` in the NetCDF files provided through CaSPAr
+
+Procedures to calculate final off-line hourly precipitation:
+1.	CaPA-6h is disaggregated to an hourly time step by linearly rescaling the atmospheric model’s hourly precipitation rates in order to match the 6-h accumulations estimated by CaPA-6h.
+2.	The same procedure is applied to the CaPA-24h precipitation analysis, but using the disaggregated CaPA-6h product as the reference.
+
+In cases where the model precipitation was negligible, but precipitation was observed, a constant precipitation rate was assumed for that time period. 
+
+### How the forcing files provided in CaSPAr are constructed
+
+The reanalysis is originally executed twice per day at 00Z and 12Z UTC (internally as `fst` files). Each of these two run performs 24 h forecasts.
+For example, the reanalysis issued for Dec 2, 2004 at 12Z UTC (namely `2004120212.nc`) is covering the period from Dec 2, 2004 13h to Dec 3, 2004 12h. It is built by stitching together the following forecasts:
+* 13-18 h UTC forecast from 00Z run (`2004120200_013.fst` to `2004120200_018.fst`) gives hours 13-18 UTC in the final file `2004120212.nc` distributed through CaSPAr.
+* 7-18 h UTC forecast from 12Z run (`2004120212_007.fst` to `2004120212_018.fst`) gives hours 19-24 UTC in the final file `2004120212.nc` and 1-6 UTC in the final file `2004120312.nc`.
+* 7-12 h UTC forecast from the next day 00Z run (`2004120300_007.fst` to `2004120300_012.fst`) gives hours 7-12 UTC in the final file `2004120312.nc`.
+
+
+
+### List of available variables in RDRS-v2
+
+The variables available in the dataset are:
 
 Variable            | Variable long name                                              | Unit              | Level 
 :------------------ | :-------------------------------------------------------------- | :---------------- | :---  
