@@ -87,13 +87,38 @@ Then you have to decide whether you want to draw the domain of interest yourself
     </p>
 </figure>
 
-When uploading a shape file, it needs to be in a *.zip file containing the single files such as *.shp, *.sbx, *.prj etc.
+When uploading a shape file, it needs to be in a *.zip file containing the single files such as *.shp, *.sbx, *.prj etc. (example file).
 
 <figure>
     <p align="center">
     <img src="https://github.com/julemai/CaSPAr/wiki/images/download/5_select_shapefile.png" width="70%" height="70%" />
     </p>
 </figure>
+
+Instead of a shapefile, you can also upload a file containing a GeoJSON describing your domain of interest. It needs to contain one feature within a `FeatureCollection`. Please see below for an example (line breaks are not required; example file):
+```
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [-72.489613, 45.963127],
+            [-72.236013, 45.822985],
+            [-72.374656,  45.709168],
+            [-72.693627,45.863138],
+            [-72.489613,  45.963127]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {},
+      "type": "Feature"
+    }
+  ]
+}
+```
 
 Once it is successfully uploaded you will see the domain highlighted.
 
