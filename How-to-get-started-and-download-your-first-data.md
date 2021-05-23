@@ -95,7 +95,7 @@ When uploading a shape file, it needs to be in a *.zip file containing the singl
     </p>
 </figure>
 
-Instead of a shapefile, you can also upload a file containing a GeoJSON describing your domain of interest. It needs to contain one feature within a `FeatureCollection`. Please see below for an example (line breaks are not required). Download an example geojson-file [here](https://github.com/julemai/CaSPAr/wiki/images/download/example.geojson).
+Instead of a shapefile, you can also upload a file containing a GeoJSON describing your domain of interest. It needs to contain one feature within a `FeatureCollection`. Please see below for an example (line breaks are not required). Download an example geojson-file [here](https://github.com/julemai/CaSPAr/wiki/images/download/example.geojson). You can use online editors like (https://geojson.io)[https://geojson.io], (https://vector.rocks)[https://vector.rocks], or (https://geoman.io/geojson-editor)[https://geoman.io/geojson-editor] to create valid GeoJSON files.
 ```
 {
   "type": "FeatureCollection",
