@@ -87,7 +87,7 @@ Then you have to decide whether you want to draw the domain of interest yourself
     </p>
 </figure>
 
-When uploading a shape file, it needs to be in a *.zip file containing the single files such as *.shp, *.sbx, *.prj etc. (example file).
+When uploading a shape file, it needs to be in a *.zip file containing the single files such as *.shp, *.sbx, *.prj etc. Please see this [script](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_shapefile/coords2shapefile.py) here in case you want to create a shapefile with a domain of your interest. Download an example shapefile [here](https://github.com/julemai/CaSPAr/wiki/images/download/example_shapefile.zip).
 
 <figure>
     <p align="center">
@@ -95,7 +95,7 @@ When uploading a shape file, it needs to be in a *.zip file containing the singl
     </p>
 </figure>
 
-Instead of a shapefile, you can also upload a file containing a GeoJSON describing your domain of interest. It needs to contain one feature within a `FeatureCollection`. Please see below for an example (line breaks are not required; example file):
+Instead of a shapefile, you can also upload a file containing a GeoJSON describing your domain of interest. It needs to contain one feature within a `FeatureCollection`. Please see below for an example (line breaks are not required). Download an example geojson-file [here](https://github.com/julemai/CaSPAr/wiki/images/download/example.geojson).
 ```
 {
   "type": "FeatureCollection",
@@ -104,11 +104,11 @@ Instead of a shapefile, you can also upload a file containing a GeoJSON describi
       "geometry": {
         "coordinates": [
           [
-            [-72.489613, 45.963127],
-            [-72.236013, 45.822985],
-            [-72.374656,  45.709168],
-            [-72.693627,45.863138],
-            [-72.489613,  45.963127]
+            [-130.078125, 25.799891],
+	    [-130.078125, 53.330873],
+	    [-61.171875,  53.330873],
+	    [-61.171875,  25.799891],
+	    [-130.078125, 25.799891]
           ]
         ],
         "type": "Polygon"
