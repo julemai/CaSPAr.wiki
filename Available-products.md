@@ -3,7 +3,7 @@ The available CaSPAr products are:
 1. Global Ensemble Prediction System (GEPS; archived since 06/2017)
 2. Global Deterministic Prediction System (GDPS; archived since 06/2017)
 3. Regional Ensemble Prediction System (REPS; archived since 06/2017)
-4. Regional Deterministic Prediction System (RDPS; archived since 06/2017)
+4. Regional Deterministic Prediction System (RDPS; archived since 01/2015)
 
 GEPS                                 | GDPS                                  | REPS                                 | RDPS
 :----------------------------------: | :-----------------------------------: | :----------------------------------: | :-----------------------------------:
