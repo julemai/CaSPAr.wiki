@@ -6,7 +6,7 @@ Below a mapping of variables available on Datamart and CaSPAr can be found. Plea
 
 The Regional Deterministic Prediction System (RDPS) is also known as `regeta`. It is available on Datamart ([here](https://dd.weather.gc.ca)) as `model_gem_regional`.
 
-Description					| DataMart Name             | CaSPAr Name
+Description					| Datamart Name             | CaSPAr Name
 :---------------------------------------------  | :-----------------------  | :--------------------------- 
 Surface Pressure (Pa)				| PRES_SFC_0                | RDPS_P_P0_SFC
 Precipitation Rate at the Surface (kg/m2/sec)	| PRATE_SFC_0<sup>2</sup>  | not available in CaSPAr
