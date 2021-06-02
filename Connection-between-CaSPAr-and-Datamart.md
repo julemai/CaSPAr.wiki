@@ -39,6 +39,6 @@ Geopotential Height (at 2m)			| HGT_SFC_0                 | RDPS_P_GZ_10000 (GZ
 Geopotential Height (at ~40m)			| not available on Datamart | RDPS_P_GZ_0995 (GZ at ~40m)
 
 **Legend:** <br>
-<sup>1</sup> Discrepancy between dictionary : dictionary says it is a SFC variable <br>
+<sup>1</sup> Discrepancy with ECCC dictionary: dictionary says it is a SFC variable <br>
 <sup>2</sup> Not a zero-hour forecast variable <br>
-<sup>3</sup> Discrepancy between dictionary: dictionary says it is a 2m variable <br>
+<sup>3</sup> Discrepancy with ECCC dictionary: dictionary says it is a 2m variable <br>
