@@ -1,6 +1,6 @@
 While CaSPAr archives forecasts issued 7 days or longer ago, the operational forecasts are distributed through [Datamart](https://eccc-msc.github.io/open-data/msc-datamart/readme_en/) as flat files (no temporal or spatial cropping).
 
-Below a mapping of variables available on Datamart and CaSPAr can be found. Please be aware that there are derived variables that are available in Datamart but not in CaSPAr and variables that are archived in CaSPAr but too much to be distributed through Datamart on a real-time basis.
+Unfortunately, Datamart and CaSPAr follow different naming conventions for their variables provided. Below you can find a mapping of variables available on Datamart and their corresponding counterpart on CaSPAr. Please be aware that there are (a) derived variables that are available in Datamart but not in CaSPAr and (b) variables that are archived in CaSPAr but are too much to be distributed through Datamart on a real-time basis.
 
 ### Variables of RDPS 
 
