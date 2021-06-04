@@ -6,7 +6,7 @@ Unfortunately, MSC Datamart and CaSPAr follow different naming conventions for t
 
 ### Variables of RDPS 
 
-The Regional Deterministic Prediction System (RDPS) is available on Datamart ([here](https://dd.weather.gc.ca)) as `model_gem_regional`.
+The Regional Deterministic Prediction System (RDPS) is available on Datamart [here](https://dd.meteo.gc.ca/model_gem_regional/10km/grib2/) in GRIB2 format.
 
 Description					| Datamart Name             | CaSPAr Name
 :---------------------------------------------  | :-----------------------  | :--------------------------- 
