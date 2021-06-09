@@ -128,7 +128,7 @@ Once it is successfully uploaded you will see the domain highlighted.
     </p>
 </figure>
 
-The next step is to select the variables, forecast horizons, and forecast issues you wish to retrieve. Please note that all times are given in Coordinated Universal Time (UTC). You also have to specify the time period (Date Range) you wish to download.
+The next step is to select the variables, forecast horizons, and forecast issues you wish to retrieve. Please note that all times are given in Coordinated Universal Time (UTC). You also have to specify the time period (`Date Range`) you wish to download. Please be aware that those dates are assumed to be midnight (00:00). Means if you want to retrieve data for day `X` you will need to set the start date to `X` and the end date to `X+1` to receive data in between those two dates.
 
 <figure>
     <p align="center">
