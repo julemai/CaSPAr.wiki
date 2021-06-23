@@ -51,7 +51,7 @@ The details of the archived products are given in the table below. Please be awa
    | CaPA_fine_exp   | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_capa_hrdpa-450_e.pdf" download="technote_capa_hrdpa-450_e.pdf">pdf</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
    | CaPA_fine       | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_capa_hrdpa-450_e.pdf" download="technote_capa_hrdpa-450_e.pdf">pdf</a>  | 2018-02-02 | today      | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
 
-More information might be available on this [ECCC website](https://eccc-msc.github.io/open-data/msc-data/readme_en/).
+More information might be available on this [ECCC website](https://eccc-msc.github.io/open-data/msc-data/readme_en/). You can find some more information about file naming conventions and some variables on another CaSPAr wiki page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
    
 
 ## Variables available in the Regional Deterministic Reanalysis System (RDRS-v2)
