@@ -85,7 +85,7 @@ For example, the reanalysis issued for Dec 2, 2004 at 12Z UTC (namely `200412021
 
 ### List of available variables in RDRS-v2
 
-The variables available in the dataset are:
+The variables available in the dataset are listed in the following table. You can find some more useful information about specific variables on another CaSPAr wiki page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
 
 Variable            | Variable long name                                              | Unit              | Level 
 :------------------ | :-------------------------------------------------------------- | :---------------- | :---  
