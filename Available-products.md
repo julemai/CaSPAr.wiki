@@ -71,7 +71,7 @@ Procedures to calculate final off-line hourly precipitation:
 1.	CaPA-6h is disaggregated to an hourly time step by linearly rescaling the atmospheric model’s hourly precipitation rates in order to match the 6-h accumulations estimated by CaPA-6h.
 2.	The same procedure is applied to the CaPA-24h precipitation analysis, but using the disaggregated CaPA-6h product as the reference.
 
-In cases where the model precipitation was negligible, but precipitation was observed, a constant precipitation rate was assumed for that time period. 
+In cases where the model precipitation was negligible, but precipitation was observed, a constant precipitation rate was assumed for that time period. You can find some more information about file naming conventions and some variables on another CaSPAr wiki page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
 
 ### How the forcing files provided in CaSPAr are constructed
 
