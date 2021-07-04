@@ -162,4 +162,12 @@ You will receive an email with a Globus link once your request is processed.
     </p>
 </figure>
 
+To download your data you need to have the [Globus ConnectPersonal](https://www.globus.org/globus-connect-personal) app installed and running on your machine. Please login with your Globus ID when starting the app. Once you click the CaSPAr download link you received via email, it will open the data in your Globus app. You can then select the files you want to download and transfer them to your machine. You might need to add your machine first within the Globus app.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/CaSPAr/wiki/images/download/12_globus_donwload.png" width="70%" height="70%" />
+    </p>
+</figure>
+
 The processing time depends on the load of the backend and the complexity of your request. If you haven't heard back 24h after you submitted your request, you may want to contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a> specifying your request ID.
