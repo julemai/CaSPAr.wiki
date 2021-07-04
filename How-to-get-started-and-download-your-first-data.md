@@ -162,11 +162,19 @@ You will receive an email with a Globus link once your request is processed.
     </p>
 </figure>
 
-To download your data you need to have the [Globus Connect Personal app](https://www.globus.org/globus-connect-personal) installed and running on your machine. Please login with your Globus ID when starting the app. Once you click the CaSPAr download link you received via email, it will open the data in your Globus app. You can then select the files you want to download and transfer them to your machine. You might need to add your machine first within the Globus app.
+To download your data you need to have the [Globus Connect Personal app](https://www.globus.org/globus-connect-personal) installed and running on your machine. Please login with your Globus ID when starting the app. Once you click the CaSPAr download link you received via email, it will open the data in your Globus app. You can then select the files you want to download and transfer them to your machine. 
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/CaSPAr/wiki/images/download/12_globus_donwload.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/CaSPAr/wiki/images/download/12_transfer_data.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+You might need to add your machine first within the Globus app:
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/CaSPAr/wiki/images/download/13_select_your_machine.png" width="70%" height="70%" />
     </p>
 </figure>
 
