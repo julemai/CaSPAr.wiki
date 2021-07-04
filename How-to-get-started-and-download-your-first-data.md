@@ -170,7 +170,7 @@ To download your data you need to have the [Globus Connect Personal app](https:/
     </p>
 </figure>
 
-You might need to add your machine first within the Globus app:
+The field `2. Your download destination` might only contain `Search` when you use the app for the first time or on a new machine. You can click on `Search` and select the local or remote machine you want to transfer to:
 
 <figure>
     <p align="center">
