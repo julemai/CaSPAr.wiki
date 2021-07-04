@@ -3,7 +3,8 @@ These are the steps to download data:
 1. [Create an account](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data#create-an-account)
 2. [Identify product of interest](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data#identify-product-of-interest)
 3. [Check the Catalogue](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data#data-catalogue)
-3. [Submit request](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data#submit-request)
+4. [Submit request](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data#submit-request)
+5. [Download request](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data#download-request)
 
 The details can be found below. If you face any problems please contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a>.
 
@@ -153,6 +154,8 @@ Last, you click the `PROCESS` button. The processing might take a while dependin
 </figure>
 
 The green banner that pops up in the bottom of the webpage after you submitted your request will contain the request ID. In the example below it is `Juliane.mai@uwaterloo.ca_1603297897`. You might want to record this ID in case you have problems retrieving the data. Please always specify this request ID when you contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a>.
+
+## Download request
 
 You will receive an email with a Globus link once your request is processed. 
 
