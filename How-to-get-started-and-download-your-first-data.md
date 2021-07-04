@@ -155,6 +155,8 @@ Last, you click the `PROCESS` button. The processing might take a while dependin
 
 The green banner that pops up in the bottom of the webpage after you submitted your request will contain the request ID. In the example below it is `Juliane.mai@uwaterloo.ca_1603297897`. You might want to record this ID in case you have problems retrieving the data. Please always specify this request ID when you contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a>.
 
+The processing time depends on the load of the backend and the complexity of your request. If you haven't heard back 24h after you submitted your request, you may want to contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a> specifying your request ID.
+
 ## Download request
 
 You will receive an email with a Globus link once your request is processed. 
@@ -180,5 +182,3 @@ The field `2. Your download destination` might only contain `Search` when you us
     <img src="https://github.com/julemai/CaSPAr/wiki/images/download/13_select_your_machine.png" width="70%" height="70%" />
     </p>
 </figure>
-
-The processing time depends on the load of the backend and the complexity of your request. If you haven't heard back 24h after you submitted your request, you may want to contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a> specifying your request ID.
