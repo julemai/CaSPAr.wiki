@@ -116,4 +116,8 @@ RDRS_v2_P_VV_09944  | V-component of the wind (along the grid Y axis)           
 RDRS_v2_P_UUC_09944 | corrected U-component of the wind (along West-East direction)   | kts               | ~40m       
 RDRS_v2_P_VVC_09944 | corrected V-component of the wind (along South-North direction) | kts               | ~40m       
 RDRS_v2_P_UVC_09944 | Wind Modulus (derived using UU and VV)                          | kts               | ~40m         
-RDRS_v2_P_WDC_09944 | Meteorological wind direction (derived using UU and VV)         | [degree]          | ~40m  	
+RDRS_v2_P_WDC_09944 | Meteorological wind direction (derived using UU and VV)         | [degree]          | ~40m  
+RDRS_v2_P_GZ_10000  | Geopotential height                                             | dam               | SFC        
+RDRS_v2_P_GZ_09944  | Geopotential height                                             | dam               | ~40m 	
+
+**Remarks:** Variable names are following the convention `<Product>_<Type:A=Analysis,P=Prediction>_<ECCC name>_<Level/Tile/Category>`. Variables with level `10000` are at surface level. The height [m] of variables with level `0XXXX` needs to be inferred using the corresponding fields of geopotential height (GZ_0XXXX-GZ_10000). The variables UUC, VVC, UVC, and WDC are not modelled but inferred from UU and VV for convenience of the users. 
