@@ -11,23 +11,24 @@ GEPS                                 | GDPS                                  | R
 
 
 5. Regional Deterministic Reforecast System (RDRS_v1; hourly dataset from 01/2010 to 12/2014)
-6. Regional Deterministic Reforecast System (RDRS_v2; hourly dataset from 01/2000 to 12/2017; 01/1980 to 12/1999 pending)
+6. Regional Deterministic Reforecast System (RDRS_v2; hourly dataset from 01/2000 to 12/2017)
+7. Regional Deterministic Reforecast System (RDRS_v2.1; hourly dataset from 01/1980 to 12/2018)
 
-RDRS_v1                                   | RDRS_v2 
-:---------------------------------------: | :---------------------------------------:
-[[images/test_rdrs_prec_domain_ECCC.png]] | [[images/test_rdrsv2_domain_ECCC.png]]
+RDRS_v1                                   | RDRS_v2                                   | RDRS_v2.1
+:---------------------------------------: | :---------------------------------------: | :---------------------------------------:
+[[images/test_rdrs_prec_domain_ECCC.png]] | [[images/test_rdrsv2_domain_ECCC.png]]    | [[images/test_rdrsv2_domain_ECCC.png]]
 
-7. High-Resolution Deterministic Prediction System (HRDPS; archived since 06/2017)
-8. Canadian Land Data Assimilation System (CaLDAS; archived since 06/2017)
+8. High-Resolution Deterministic Prediction System (HRDPS; archived since 06/2017)
+9. Canadian Land Data Assimilation System (CaLDAS; archived since 06/2017)
 
 HRDPS                                 | CaLDAS
 :-----------------------------------: | :-----------------------------------:
 [[images/test_hrdps_domain_ECCC.png]] | [[images/test_caldas_domain_ECCC.png]]
 
-9.  Canadian Precipitation Analysis- coarse resolution experimental (CaPA_coarse_exp; archived Jan 1, 2002 to Jun 30, 2012)
-10. Canadian Precipitation Analysis- coarse resolution operational (CaPA_coarse; archived since 09/2012)
-11. Canadian Precipitation Analysis- fine resolution experimental (CaPA_fine_exp; archived June 1, 2017 to March 2, 2018)
-12. Canadian Precipitation Analysis- fine resolution operational (CaPA_fine; archived since March 3, 2018)
+10.  Canadian Precipitation Analysis- coarse resolution experimental (CaPA_coarse_exp; archived Jan 1, 2002 to Jun 30, 2012)
+11. Canadian Precipitation Analysis- coarse resolution operational (CaPA_coarse; archived since 09/2012)
+12. Canadian Precipitation Analysis- fine resolution experimental (CaPA_fine_exp; archived June 1, 2017 to March 2, 2018)
+13. Canadian Precipitation Analysis- fine resolution operational (CaPA_fine; archived since March 3, 2018)
 
 CaPA_coarse_exp                            | CaPA_coarse                                | CaPA_fine_exp                              | CaPA_fine
 :----------------------------------------: | :----------------------------------------: | :----------------------------------------: | :-----------------------------------:
@@ -44,6 +45,7 @@ The details of the archived products are given in the table below. Please be awa
    | RDPS        |  <a href="https://github.com/julemai/CaSPAr/wiki/literature/tech_specifications_RDPS_6.0.0_e.pdf" download="tech_specifications_RDPS_6.0.0_e.pdf">pdf</a> |2015-01-01 | today | 1,2,..., 84                | 4/day  | 1             | 55                  | ~10.0km    | 723               |
    | RDRS_v1     | <a href="https://collaboration.cmc.ec.gc.ca/science/outgoing/capa.grib/hindcast/capa_hindcast_rdrs_v1/Evaluation_CaPA_Reanalysis_North_America_2010-2014.pdf">pdf</a> | 2010-01-01 | 2014-12-31 | 1,2,..., 24           | 1/day  | 1             | 12                  | ~15.0km    | 5                 | 
    | RDRS_v2     | <a href="https://hess.copernicus.org/articles/25/4917/2021/hess-25-4917-2021.pdf">pdf</a> | 2000-01-01 | 2017-12-31 | 1,2,..., 24           | 1/day  | 1             | 28 <br> ([list](https://github.com/julemai/CaSPAr/wiki/Available-products#variables-available-in-the-regional-deterministic-reanalysis-system-rdrs-v2))                 | ~10.0km    | 21                | 
+   | RDRS_v2.1   | <a href="https://hess.copernicus.org/articles/25/4917/2021/hess-25-4917-2021.pdf">pdf</a> | 1980-01-01 | 2018-12-31 | 1,2,..., 24           | 1/day  | 1             | 28 <br> ([list](https://github.com/julemai/CaSPAr/wiki/Available-products#variables-available-in-the-regional-deterministic-reanalysis-system-rdrs-v2))                 | ~10.0km    | 21                | 
    | HRDPS       | <a href="https://github.com/julemai/CaSPAr/wiki/literature/technote_hrdps-500_20180918_e.pdf" download="technote_hrdps-500_20180918_e.pdf">pdf</a> | 2017-05-22 | today | 1,2,..., 48                | 4/day  | 1             | 50                  | ~2.5km     | 910               |
    | CaLDAS      | | 2017-05-22 | today | N/A                        | 8/day  | 25            | 14                  | ~2.5km     | 281               | 
    | CaPA_coarse_exp<sup>1)</sup> | <a href="https://github.com/julemai/CaSPAr/wiki/literature/docu_CaPA_coarse_exp.pdf" download="docu_CaPA_coarse_exp.pdf">pdf</a> | 2002-01-01 | 2012-06-30 | N/A               | 4/day  | 1             | 2                   | ~10.0km    | 1                 | 
@@ -56,18 +58,18 @@ The details of the archived products are given in the table below. Please be awa
 More information might be available on this [ECCC website](https://eccc-msc.github.io/open-data/msc-data/readme_en/). You can find some more information about file naming conventions and some variables on another CaSPAr wiki page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
    
 
-## Variables available in the Regional Deterministic Reanalysis System (RDRS-v2)
+## Variables available in the Regional Deterministic Reanalysis System (RDRS-v2 and RDRS-v2.1)
 
 The publication describing and evaluating this product is available [here](https://hess.copernicus.org/articles/25/4917/2021/hess-25-4917-2021.pdf).
 
-The data have an hourly temporal resolution and a spatial resolution of about 10 km. It is available for the 18 years of 2000 to 2017. The dataset covers North and Central America. 
+The data have an hourly temporal resolution and a spatial resolution of about 10 km. It is available for 18 years (2000 to 2017) for RDRS-v2 and 39 years (1980-2018) for RDRS-v2.1. The dataset covers North and Central America. 
 
 ### About precipitation fields 
 
-The RDRS-v2 product contains two precipitation variables:
+The RDRS-v2 and RDRS-v2.1 product contain two precipitation variables:
 
-* `RDRS_v2_P_PR0_SFC`: Model forecasted precipitation (background field used by CaPA to produce the analysis) labelled with etiquette `RDRS02PROD` in the original FST files provided by ECCC and called as `RDRS_v2_P_PR0_SFC` in the NetCDF files provided through CaSPAr
-* `RDRS_v2_A_PR0_SFC`: Analyzed precipitation labelled with etiquette `MODEL+CaPA24h` in the original FST files provided by ECCC and called as `RDRS_v2_A_PR0_SFC` in the NetCDF files provided through CaSPAr
+* `RDRS_v2_P_PR0_SFC`/`RDRS_v2.1_P_PR0_SFC`: Model forecasted precipitation (background field used by CaPA to produce the analysis) labelled with etiquette `RDRS02PROD` in the original FST files provided by ECCC and called as `RDRS_v2_P_PR0_SFC`/`RDRS_v2.1_P_PR0_SFC` in the NetCDF files provided through CaSPAr
+* `RDRS_v2_A_PR0_SFC`/`RDRS_v2.1_A_PR0_SFC`: Analyzed precipitation labelled with etiquette `MODEL+CaPA24h` in the original FST files provided by ECCC and called as `RDRS_v2_A_PR0_SFC`/`RDRS_v2.1_A_PR0_SFC` in the NetCDF files provided through CaSPAr
 
 Procedures to calculate final off-line hourly precipitation:
 1.	CaPA-6h is disaggregated to an hourly time step by linearly rescaling the atmospheric model’s hourly precipitation rates in order to match the 6-h accumulations estimated by CaPA-6h.
@@ -85,39 +87,41 @@ For example, the reanalysis issued for Dec 2, 2004 at 12Z UTC (namely `200412021
 
 
 
-### List of available variables in RDRS-v2
+### List of available variables in RDRS-v2 and RDRS-v2.1
 
 The variables available in the dataset are listed in the following table. You can find some more useful information about specific variables on another CaSPAr wiki page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
 
-Variable            | Variable long name                                              | Unit              | Level 
-:------------------ | :-------------------------------------------------------------- | :---------------- | :---  
-RDRS_v2_P_PR0_SFC   | Quantity of precipitation (model)                               | [m]               | SFC  
-RDRS_v2_A_PR0_SFC   | Quantity of precipitation (CaPA)                                | [m]               | SFC                  
-RDRS_v2_P_TT_1.5m   | Air temperature                                                 | [°C]              | 1.5m                         
-RDRS_v2_P_TT_09944  | Air temperature                                                 | [°C]              | ~40m         
-RDRS_v2_P_FB_SFC    | Downward solar flux                                             | [W/m<sup>2</sup>] | SFC                          
-RDRS_v2_P_FI_SFC    | Surface incoming infrared flux                                  | [W/m<sup>2</sup>] | SFC                  
-RDRS_v2_P_HR_1.5m   | Relative humidity (fraction)                                    | [-]               | 1.5m                         
-RDRS_v2_P_HR_09944  | Relative humidity (fraction)                                    | [-]               | ~40m                         
-RDRS_v2_P_HU_1.5m   | Specific humidity                                               | [kg/kg]           | 1.5m                       
-RDRS_v2_P_HU_09944  | Specific humidity                                               | [kg/kg]           | ~40m               
-RDRS_v2_P_P0_SFC    | Surface pressure                                                | [mb]              | SFC  
-RDRS_v2_P_PN_SFC    | Sea level pressure                                              | [mb]              | SFC                                  
-RDRS_v2_P_TD_1.5m   | Dew point temperature                                           | [°C]              | 1.5m                                 
-RDRS_v2_P_TD_09944  | Dew point temperature                                           | [°C]              | ~40m         
-RDRS_v2_P_UU_10m    | U-component of the wind (along the grid X axis)                 | kts               | 10m                          
-RDRS_v2_P_VV_10m    | V-component of the wind (along the grid Y axis)                 | kts               | 10m                          
-RDRS_v2_P_UUC_10m   | corrected U-component of the wind (along West-East direction)   | kts               | 10m                                
-RDRS_v2_P_VVC_10m   | corrected V-component of the wind (along South-North direction) | kts               | 10m                
-RDRS_v2_P_UVC_10m   | Wind Modulus (derived using UU and VV)                          | kts               | 10m                  
-RDRS_v2_P_WDC_10m   | Meteorological wind direction (derived using UU and VV)         | [degree]          | 10m  
-RDRS_v2_P_UU_09944  | U-component of the wind (along the grid X axis)                 | kts               | ~40m         
-RDRS_v2_P_VV_09944  | V-component of the wind (along the grid Y axis)                 | kts               | ~40m         
-RDRS_v2_P_UUC_09944 | corrected U-component of the wind (along West-East direction)   | kts               | ~40m       
-RDRS_v2_P_VVC_09944 | corrected V-component of the wind (along South-North direction) | kts               | ~40m       
-RDRS_v2_P_UVC_09944 | Wind Modulus (derived using UU and VV)                          | kts               | ~40m         
-RDRS_v2_P_WDC_09944 | Meteorological wind direction (derived using UU and VV)         | [degree]          | ~40m  
-RDRS_v2_P_GZ_10000  | Geopotential height                                             | dam               | SFC        
-RDRS_v2_P_GZ_09944  | Geopotential height                                             | dam               | ~40m 	
+Variable                                      | Variable long name                                              | Unit              | Level 
+:-------------------------------------------- | :-------------------------------------------------------------- | :---------------- | :---  
+RDRS_v2_P_PR0_SFC   <br> RDRS_v2.1_P_PR0_SFC  | Quantity of precipitation (model)                               | [m]               | SFC  
+RDRS_v2_A_PR0_SFC   <br> RDRS_v2.1_A_PR0_SFC  | Quantity of precipitation (CaPA)                                | [m]               | SFC                  
+RDRS_v2_P_TT_1.5m   <br> RDRS_v2.1_P_TT_1.5m  | Air temperature                                                 | [°C]              | 1.5m                         
+RDRS_v2_P_TT_09944  <br> RDRS_v2.1_P_TT_09944 | Air temperature                                                 | [°C]              | ~40m         
+RDRS_v2_P_FB_SFC    <br> RDRS_v2.1_P_FB_SFC   | Downward solar flux                                             | [W/m<sup>2</sup>] | SFC                          
+RDRS_v2_P_FI_SFC    <br> RDRS_v2.1_P_FI_SFC   | Surface incoming infrared flux                                  | [W/m<sup>2</sup>] | SFC                  
+RDRS_v2_P_HR_1.5m   <br> RDRS_v2.1_P_HR_1.5m  | Relative humidity (fraction)                                    | [-]               | 1.5m                         
+RDRS_v2_P_HR_09944  <br> RDRS_v2.1_P_HR_09944 | Relative humidity (fraction)                                    | [-]               | ~40m                         
+RDRS_v2_P_HU_1.5m   <br> RDRS_v2.1_P_HU_1.5m  | Specific humidity                                               | [kg/kg]           | 1.5m                       
+RDRS_v2_P_HU_09944  <br> RDRS_v2.1_P_HU_09944 | Specific humidity                                               | [kg/kg]           | ~40m               
+RDRS_v2_P_P0_SFC    <br> RDRS_v2.1_P_P0_SFC   | Surface pressure                                                | [mb]              | SFC  
+RDRS_v2_P_PN_SFC    <br> RDRS_v2.1_P_PN_SFC   | Sea level pressure                                              | [mb]              | SFC
+RDRS_v2_P_TD_1.5m   <br> RDRS_v2.1_P_TD_1.5m  | Dew point temperature                                           | [°C]              | 1.5m                                 
+RDRS_v2_P_TD_09944  <br> RDRS_v2.1_P_TD_09944 | Dew point temperature                                           | [°C]              | ~40m         
+RDRS_v2_P_UU_10m    <br> RDRS_v2.1_P_UU_10m   | U-component of the wind (along the grid X axis)                 | kts               | 10m                          
+RDRS_v2_P_VV_10m    <br> RDRS_v2.1_P_VV_10m   | V-component of the wind (along the grid Y axis)                 | kts               | 10m                          
+RDRS_v2_P_UUC_10m   <br> RDRS_v2.1_P_UUC_10m  | corrected U-component of the wind (along West-East direction)   | kts               | 10m                                
+RDRS_v2_P_VVC_10m   <br> RDRS_v2.1_P_VVC_10m  | corrected V-component of the wind (along South-North direction) | kts               | 10m                
+RDRS_v2_P_UVC_10m   <br> RDRS_v2.1_P_UVC_10m  | Wind Modulus (derived using UU and VV)                          | kts               | 10m                  
+RDRS_v2_P_WDC_10m   <br> RDRS_v2.1_P_WDC_10m  | Meteorological wind direction (derived using UU and VV)         | [degree]          | 10m  
+RDRS_v2_P_UU_09944  <br> RDRS_v2.1_P_UU_09944 | U-component of the wind (along the grid X axis)                 | kts               | ~40m         
+RDRS_v2_P_VV_09944  <br> RDRS_v2.1_P_VV_09944 | V-component of the wind (along the grid Y axis)                 | kts               | ~40m         
+RDRS_v2_P_UUC_09944 <br> RDRS_v2.1_P_UUC_09944| corrected U-component of the wind (along West-East direction)   | kts               | ~40m       
+RDRS_v2_P_VVC_09944 <br> RDRS_v2.1_P_VVC_09944| corrected V-component of the wind (along South-North direction) | kts               | ~40m       
+RDRS_v2_P_UVC_09944 <br> RDRS_v2.1_P_UVC_09944| Wind Modulus (derived using UU and VV)                          | kts               | ~40m         
+RDRS_v2_P_WDC_09944 <br> RDRS_v2.1_P_WDC_09944| Meteorological wind direction (derived using UU and VV)         | [degree]          | ~40m  
+RDRS_v2_P_GZ_10000  <br> RDRS_v2.1_P_GZ_10000 | Geopotential height                                             | dam               | SFC        
+RDRS_v2_P_GZ_09944  <br> RDRS_v2.1_P_GZ_09944 | Geopotential height                                             | dam               | ~40m 
+
+	
 
 **Remarks:** Variable names are following the convention `<Product>_<Type:A=Analysis,P=Prediction>_<ECCC name>_<Level/Tile/Category>`. Variables with level `10000` are at surface level. The height [m] of variables with level `0XXXX` needs to be inferred using the corresponding fields of geopotential height (`GZ_0XXXX - GZ_10000`). The variables UUC, VVC, UVC, and WDC are not modelled but inferred from UU and VV for convenience of the users. 
