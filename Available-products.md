@@ -1,4 +1,4 @@
-## Available products (spatial coverage)
+## Available products: The spatial coverage and what the abbreviations mean
 
 The available CaSPAr products are:
 
