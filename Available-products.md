@@ -1,10 +1,12 @@
+## Available products (spatial coverage)
+
 The available CaSPAr products are:
 
-1a. Global Ensemble Prediction System (GEPS; archived 06/2017 - 05/2021)
-1b. Global Ensemble Prediction System - North America subset (GEPS_NA; archived since 05/2021)
-2. Global Deterministic Prediction System (GDPS; archived since 06/2017)
-3. Regional Ensemble Prediction System (REPS; archived since 06/2017)
-4. Regional Deterministic Prediction System (RDPS; archived since 01/2015)
+1a. Global Ensemble Prediction System (GEPS; archived 06/2017 - 05/2021)<br>
+1b. Global Ensemble Prediction System - North America subset (GEPS_NA; archived since 05/2021)<br>
+2. Global Deterministic Prediction System (GDPS; archived since 06/2017)<br>
+3. Regional Ensemble Prediction System (REPS; archived since 06/2017)<br>
+4. Regional Deterministic Prediction System (RDPS; archived since 01/2015)<br>
 
 GEPS                                 | GDPS                                  | REPS                                 | RDPS
 :----------------------------------: | :-----------------------------------: | :----------------------------------: | :-----------------------------------:
@@ -35,6 +37,7 @@ CaPA_coarse_exp                            | CaPA_coarse                        
 :----------------------------------------: | :----------------------------------------: | :----------------------------------------: | :-----------------------------------:
 [[images/test_capacoarseexp_domain_ECCC.png]] |  [[images/test_capacoarse_domain_ECCC.png]]  | [[images/test_capafine_domain_ECCC.png]] |  [[images/test_capafine_domain_ECCC.png]]
 
+## Available products: A table with specifics
 
 The details of the archived products are given in the table below. Please be aware that these specifications are subject to changes. The presented details are valid between June 2017 and December 2017.
 
