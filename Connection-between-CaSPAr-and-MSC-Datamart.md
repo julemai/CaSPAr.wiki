@@ -22,14 +22,16 @@ Downward Incident Solar Flux (Joules/m<sup>2</sup>) 	 | DSWRF_SFC_0<sup>2</sup>
 Visible Flux Absorbed at Surface – Accumulated           | NSWRS_SFC_0                   | not available in CaSPAr
 Incoming IR Accumulated Flux			         | DLWRF_SFC_0<sup>2</sup>       | RDPS_P_AD_SFC
 Surface Accumulated Net IR Flux 		         | NLWRS_SFC_0<sup>2</sup>       | not available in CaSPAr
-Upward Surface Sensible Heat Flux 		         | SHTFL_SFC_0 		        | not available in CaSPAr
-Upward Surface Latent Heat Flux 		         | LHTFL_SFC_0 		        | not available in CaSPAr
-U Wind Component 40m above ground		         | UGRD_TGL_40 		        | RDPS_P_UU_09950 (UU at ~40m)
-V Wind Component 40m above ground		         | VGRD_TGL_40 		        | RDPS_P_VV_09950 (VV at ~40m)
-U Wind Component 80m above ground		         | UGRD_TGL_80 		        | not available in CaSPAr
-V Wind Component 80m above ground		         | VGRD_TGL_80 		        | not available in CaSPAr
-U Wind Component 120m above ground		         | UGRD_TGL_120		        | not available in CaSPAr
-V Wind Component 120m above ground		         | VGRD_TGL_120		        | not available in CaSPAr
+Upward Surface Sensible Heat Flux 		         | SHTFL_SFC_0 		         | not available in CaSPAr
+Upward Surface Latent Heat Flux 		         | LHTFL_SFC_0 		         | not available in CaSPAr
+U Wind Component 10m above ground		         | UGRD_TGL_10 		         | RDPS_P_UU_10000 (UU at ~10m)
+V Wind Component 10m above ground		         | VGRD_TGL_10 		         | RDPS_P_VV_10000 (VV at ~10m)
+U Wind Component 40m above ground		         | UGRD_TGL_40 		         | RDPS_P_UU_09950 (UU at ~40m)
+V Wind Component 40m above ground		         | VGRD_TGL_40 		         | RDPS_P_VV_09950 (VV at ~40m)
+U Wind Component 80m above ground		         | UGRD_TGL_80 		         | not available in CaSPAr
+V Wind Component 80m above ground		         | VGRD_TGL_80 		         | not available in CaSPAr
+U Wind Component 120m above ground		         | UGRD_TGL_120		         | not available in CaSPAr
+V Wind Component 120m above ground		         | VGRD_TGL_120		         | not available in CaSPAr
 Specific Humidity at the Surface 		         | SPFH_SFC_0<sup>3</sup>        | RDPS_P_HU_10000 (HU at surface)
 Dew Point Depression 2m above ground		         | DEPR_TGL_2                    | not available in CaSPAr
 Surface Albedo					         | ALBDO_SFC_0                   | not available in CaSPAr
