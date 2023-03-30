@@ -10,14 +10,14 @@ Les outils pour visualiser les fichiers NetCDF sont, par exemple, [Panoply](http
 Pour des scripts plus utiles sur NetCDF et des fichiers de forme, consultez également la bibliothèque [Candex](https://github.com/ShervanGharari/candex) développée par <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari </a> (Université de Saskatchewan).
 
 Structure de cet article :
-1. [Scripts utilisés pour les exemples](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#scripts-used-for-examples)
-2. [Exemple](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#example)
-3. [Écrire des fichiers NetCDF dans Matlab ou Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#write-netcdf-files-in-matlab-or-octave)
-4. [Écrire des fichiers NetCDF en Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#write-netcdf-files-in-python)
-5. [Lire les fichiers NetCDF dans Matlab ou Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#read-netcdf-files-in-matlab-or-octave)
-6. [Lire les fichiers NetCDF en Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#read-netcdf-files-in-python)
-7. [Lire les fichiers NetCDF dans R](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#read-netcdf-files-in-R)
-8. [Vérifiez le fichier NetCDF par rapport à la convention CF](https://github.com/julemai/CaSPAr/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
+1. [Scripts utilisés pour les exemples](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#scripts-utilisés-pour-les-exemples)
+2. [Exemple](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#exemple)
+3. [Écrire des fichiers NetCDF dans Matlab ou Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#écrire-des-fichiers-netcdf-dans-matlab-ou-octave)
+4. [Écrire des fichiers NetCDF en Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#écrire-des-fichiers-netcdf-en-python)
+5. [Lire les fichiers NetCDF dans Matlab ou Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#lire-les-fichiers-netcdf-dans-matlab-ou-octave)
+6. [Lire les fichiers NetCDF en Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#lire-les-fichiers-netcdf-en-python)
+7. [Lire les fichiers NetCDF dans R](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#lire-les-fichiers-netcdf-dans-r)
+8. [Vérifiez le fichier NetCDF par rapport à la convention CF](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#vérifiez-le-fichier-netcdf-par-rapport-à-la-convention-cf)
 
 
 
