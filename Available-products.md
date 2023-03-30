@@ -1,3 +1,6 @@
+Please find the French version of this page [here](Available-products_fr.md). <br>
+Veuillez trouver la version française de cette page [ici](Available-products_fr.md).
+
 ## Available products: The spatial coverage and what the abbreviations mean
 
 The available CaSPAr products are:
@@ -43,35 +46,35 @@ The details of the archived products are given in the table below. Please be awa
 
    | Product | Docu | Archived since | Archived until | Forecasted time steps [h]  | Issues | Ensemble size | Number of variables | Resolution | Memory [GB/month] |
    | :---------- | :--- | :--------- | :---- | :------------------------- | :----- | ------------: | ------------------: | ---------: | ----------------: |
-   | GEPS        | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_geps/changelog_geps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_geps/readme_geps_en/">docu</a> |2017-05-23 | 2021-05-20 | 1,2,..., 72, 96,..., 384   | 2/day  | 21            | 55                  | ~50.0km    | 6700 
+   | GEPS        | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_geps/changelog_geps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_geps/readme_geps_en/">docu</a> |2017-05-23 | 2021-05-20 | 1,2,..., 72, 96,..., 384   | 2/day  | 21            | 55                  | ~50.0km    | 6700
    | GEPS_NA<sup>1)</sup> | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_geps/changelog_geps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_geps/readme_geps_en/">docu</a> |2021-05-07 | today | 1,2,..., 72, 96,..., 384   | 2/day  | 21            | 55                  | ~39.0km    | 895             |
-   | GDPS        | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_gdps/changelog_gdps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_gdps/readme_gdps_en/">docu</a> | 2017-05-22 | today | 1,2,..., 144, 147,..., 240 | 2/day  | 1             | 55                  | ~15.0km    | 506               | 
+   | GDPS        | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_gdps/changelog_gdps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_gdps/readme_gdps_en/">docu</a> | 2017-05-22 | today | 1,2,..., 144, 147,..., 240 | 2/day  | 1             | 55                  | ~15.0km    | 506               |
    | REPS        | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_reps/changelog_reps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_reps/readme_reps_en/">docu</a> | 2017-05-23 | today | 1,2,..., 72                | 2/day  | 21            | 52                  | ~10.0km    | 1902              |
    | RDPS        |  <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdps/changelog_rdps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdps/readme_rdps_en/">docu</a> |2015-01-01 | today | 1,2,..., 84                | 4/day  | 1             | 55                  | ~10.0km    | 723               |
-   | RDRS_v1<sup>2)</sup>     | <a href="https://collaboration.cmc.ec.gc.ca/science/outgoing/capa.grib/hindcast/capa_hindcast_rdrs_v1/Evaluation_CaPA_Reanalysis_North_America_2010-2014.pdf">pdf</a> | 2010-01-01 | 2014-12-31 | 1,2,..., 24           | 1/day  | 1             | 12                  | ~15.0km    | 5                 | 
-   | RDRS_v2<sup>2)</sup>     | <a href="https://hess.copernicus.org/articles/25/4917/2021/hess-25-4917-2021.pdf">pdf</a> | 2000-01-01 | 2017-12-31 | 1,2,..., 24           | 1/day  | 1             | 28 <br> ([list](https://github.com/julemai/CaSPAr/wiki/Available-products#list-of-available-variables-in-rdrs-v2-and-rdrs-v21))                 | ~10.0km    | 21                | 
-   | RDRS_v2.1<sup>2)</sup>   | <a href="https://hess.copernicus.org/articles/25/4917/2021/hess-25-4917-2021.pdf">pdf</a> | 1980-01-01 | 2018-12-31 | 1,2,..., 24           | 1/day  | 1             | 28 <br> ([list](https://github.com/julemai/CaSPAr/wiki/Available-products#list-of-available-variables-in-rdrs-v2-and-rdrs-v21))                 | ~10.0km    | 21                | 
+   | RDRS_v1<sup>2)</sup>     | <a href="https://collaboration.cmc.ec.gc.ca/science/outgoing/capa.grib/hindcast/capa_hindcast_rdrs_v1/Evaluation_CaPA_Reanalysis_North_America_2010-2014.pdf">pdf</a> | 2010-01-01 | 2014-12-31 | 1,2,..., 24           | 1/day  | 1             | 12                  | ~15.0km    | 5                 |
+   | RDRS_v2<sup>2)</sup>     | <a href="https://hess.copernicus.org/articles/25/4917/2021/hess-25-4917-2021.pdf">pdf</a> | 2000-01-01 | 2017-12-31 | 1,2,..., 24           | 1/day  | 1             | 28 <br> ([list](https://github.com/julemai/CaSPAr/wiki/Available-products#list-of-available-variables-in-rdrs-v2-and-rdrs-v21))                 | ~10.0km    | 21                |
+   | RDRS_v2.1<sup>2)</sup>   | <a href="https://hess.copernicus.org/articles/25/4917/2021/hess-25-4917-2021.pdf">pdf</a> | 1980-01-01 | 2018-12-31 | 1,2,..., 24           | 1/day  | 1             | 28 <br> ([list](https://github.com/julemai/CaSPAr/wiki/Available-products#list-of-available-variables-in-rdrs-v2-and-rdrs-v21))                 | ~10.0km    | 21                |
    | HRDPS       | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdps/changelog_hrdps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdps/readme_hrdps_en/">docu</a> | 2017-05-22 | today | 1,2,..., 48                | 4/day  | 1             | 50                  | ~2.5km     | 910               |
-   | CaLDAS      | | 2017-05-22 | today | N/A                        | 8/day  | 25            | 14                  | ~2.5km     | 281               | 
-   | CaPA_coarse_exp<sup>3)</sup> | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdpa/changelog_rdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdpa/readme_rdpa_en/">docu</a> | 2002-01-01 | 2012-06-30 | N/A               | 4/day  | 1             | 2                   | ~10.0km    | 1                 | 
+   | CaLDAS      | | 2017-05-22 | today | N/A                        | 8/day  | 25            | 14                  | ~2.5km     | 281               |
+   | CaPA_coarse_exp<sup>3)</sup> | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdpa/changelog_rdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdpa/readme_rdpa_en/">docu</a> | 2002-01-01 | 2012-06-30 | N/A               | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
    | CaPA_coarse<sup>3)</sup>     | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdpa/changelog_rdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdpa/readme_rdpa_en/">docu</a> | 2012-09-17 | today      | N/A               | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
-   | CaPA_fine_exp<sup>3)</sup>   | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/changelog_hrdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/readme_hrdpa_en/">docu</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
-   | CaPA_fine<sup>3)</sup>       | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/changelog_hrdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/readme_hrdpa_en/">docu</a>  | 2018-02-02 | today      | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
+   | CaPA_fine_exp<sup>3)</sup>   | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/changelog_hrdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/readme_hrdpa_en/">docu</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 |
+   | CaPA_fine<sup>3)</sup>       | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/changelog_hrdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/readme_hrdpa_en/">docu</a>  | 2018-02-02 | today      | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 |
 
 <sup>1)</sup> The <i>GEPS_NA</i> product is exactly the same as GEPS (variables, resolution, horizons, etc); it is only cropped to the domain of North America for the purpose of saving storage. <br>
 <sup>2)</sup> There is a discontinuity at the very south of the domain (see [here](https://github.com/julemai/CaSPAr/wiki/images/RDRS_issue_discontinuity.png)). This is due to differences in the domains of the system components (CaLDAS, RDPS and CaPA ) used to produce RDRS. To avoid this discontinuity, you should disregard the 30-40 most southern rows of grid cells available in the reanalysis products. The problem exists in RDRS_v1, RDRS_v2 and RDRS_v2.1 but will be resolved in later versions. <br>
 <sup>3)</sup> The CaPA products available are the 6h accumulations. There also exists 24h accumulations which might be added to CaSPAr in future.
 
 More information might be available on this [ECCC website](https://eccc-msc.github.io/open-data/msc-data/readme_en/). You can find some more information about file naming conventions and some variables on another CaSPAr wiki page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
-   
+
 
 ## Variables available in the Regional Deterministic Reanalysis System (RDRS-v2 and RDRS-v2.1)
 
 The publication describing and evaluating this product is available [here](https://hess.copernicus.org/articles/25/4917/2021/hess-25-4917-2021.pdf).
 
-The data have an hourly temporal resolution and a spatial resolution of about 10 km. It is available for 18 years (2000 to 2017) for RDRS-v2 and 39 years (1980-2018) for RDRS-v2.1. The dataset covers North and Central America. 
+The data have an hourly temporal resolution and a spatial resolution of about 10 km. It is available for 18 years (2000 to 2017) for RDRS-v2 and 39 years (1980-2018) for RDRS-v2.1. The dataset covers North and Central America.
 
-### About precipitation fields 
+### About precipitation fields
 
 The RDRS-v2 and RDRS-v2.1 product contain two precipitation variables:
 
@@ -98,37 +101,37 @@ For example, the reanalysis issued for Dec 2, 2004 at 12Z UTC (namely `200412021
 
 The variables available in the dataset are listed in the following table. You can find some more useful information about specific variables on another CaSPAr wiki page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
 
-Variable                                      | Variable long name                                              | Unit              | Level 
-:-------------------------------------------- | :-------------------------------------------------------------- | :---------------- | :---  
-RDRS_v2_P_PR0_SFC   <br> RDRS_v2.1_P_PR0_SFC  | Quantity of precipitation (model)                               | [m]               | SFC  
-RDRS_v2_A_PR0_SFC   <br> RDRS_v2.1_A_PR0_SFC  | Quantity of precipitation (CaPA)                                | [m]               | SFC                  
-RDRS_v2_P_TT_1.5m   <br> RDRS_v2.1_P_TT_1.5m  | Air temperature                                                 | [°C]              | 1.5m                         
-RDRS_v2_P_TT_09944  <br> RDRS_v2.1_P_TT_09944 | Air temperature                                                 | [°C]              | ~40m         
-RDRS_v2_P_FB_SFC    <br> RDRS_v2.1_P_FB_SFC   | Downward solar flux                                             | [W/m<sup>2</sup>] | SFC                          
-RDRS_v2_P_FI_SFC    <br> RDRS_v2.1_P_FI_SFC   | Surface incoming infrared flux                                  | [W/m<sup>2</sup>] | SFC                  
-RDRS_v2_P_HR_1.5m   <br> RDRS_v2.1_P_HR_1.5m  | Relative humidity (fraction)                                    | [-]               | 1.5m                         
-RDRS_v2_P_HR_09944  <br> RDRS_v2.1_P_HR_09944 | Relative humidity (fraction)                                    | [-]               | ~40m                         
-RDRS_v2_P_HU_1.5m   <br> RDRS_v2.1_P_HU_1.5m  | Specific humidity                                               | [kg/kg]           | 1.5m                       
-RDRS_v2_P_HU_09944  <br> RDRS_v2.1_P_HU_09944 | Specific humidity                                               | [kg/kg]           | ~40m               
-RDRS_v2_P_P0_SFC    <br> RDRS_v2.1_P_P0_SFC   | Surface pressure                                                | [mb]              | SFC  
+Variable                                      | Variable long name                                              | Unit              | Level
+:-------------------------------------------- | :-------------------------------------------------------------- | :---------------- | :---
+RDRS_v2_P_PR0_SFC   <br> RDRS_v2.1_P_PR0_SFC  | Quantity of precipitation (model)                               | [m]               | SFC
+RDRS_v2_A_PR0_SFC   <br> RDRS_v2.1_A_PR0_SFC  | Quantity of precipitation (CaPA)                                | [m]               | SFC
+RDRS_v2_P_TT_1.5m   <br> RDRS_v2.1_P_TT_1.5m  | Air temperature                                                 | [°C]              | 1.5m
+RDRS_v2_P_TT_09944  <br> RDRS_v2.1_P_TT_09944 | Air temperature                                                 | [°C]              | ~40m
+RDRS_v2_P_FB_SFC    <br> RDRS_v2.1_P_FB_SFC   | Downward solar flux                                             | [W/m<sup>2</sup>] | SFC
+RDRS_v2_P_FI_SFC    <br> RDRS_v2.1_P_FI_SFC   | Surface incoming infrared flux                                  | [W/m<sup>2</sup>] | SFC
+RDRS_v2_P_HR_1.5m   <br> RDRS_v2.1_P_HR_1.5m  | Relative humidity (fraction)                                    | [-]               | 1.5m
+RDRS_v2_P_HR_09944  <br> RDRS_v2.1_P_HR_09944 | Relative humidity (fraction)                                    | [-]               | ~40m
+RDRS_v2_P_HU_1.5m   <br> RDRS_v2.1_P_HU_1.5m  | Specific humidity                                               | [kg/kg]           | 1.5m
+RDRS_v2_P_HU_09944  <br> RDRS_v2.1_P_HU_09944 | Specific humidity                                               | [kg/kg]           | ~40m
+RDRS_v2_P_P0_SFC    <br> RDRS_v2.1_P_P0_SFC   | Surface pressure                                                | [mb]              | SFC
 RDRS_v2_P_PN_SFC    <br> RDRS_v2.1_P_PN_SFC   | Sea level pressure                                              | [mb]              | SFC
-RDRS_v2_P_TD_1.5m   <br> RDRS_v2.1_P_TD_1.5m  | Dew point temperature                                           | [°C]              | 1.5m                                 
-RDRS_v2_P_TD_09944  <br> RDRS_v2.1_P_TD_09944 | Dew point temperature                                           | [°C]              | ~40m         
-RDRS_v2_P_UU_10m    <br> RDRS_v2.1_P_UU_10m   | U-component of the wind (along the grid X axis)                 | kts               | 10m                          
-RDRS_v2_P_VV_10m    <br> RDRS_v2.1_P_VV_10m   | V-component of the wind (along the grid Y axis)                 | kts               | 10m                          
-RDRS_v2_P_UUC_10m   <br> RDRS_v2.1_P_UUC_10m  | corrected U-component of the wind (along West-East direction)   | kts               | 10m                                
-RDRS_v2_P_VVC_10m   <br> RDRS_v2.1_P_VVC_10m  | corrected V-component of the wind (along South-North direction) | kts               | 10m                
-RDRS_v2_P_UVC_10m   <br> RDRS_v2.1_P_UVC_10m  | Wind Modulus (derived using UU and VV)                          | kts               | 10m                  
-RDRS_v2_P_WDC_10m   <br> RDRS_v2.1_P_WDC_10m  | Meteorological wind direction (derived using UU and VV)         | [degree]          | 10m  
-RDRS_v2_P_UU_09944  <br> RDRS_v2.1_P_UU_09944 | U-component of the wind (along the grid X axis)                 | kts               | ~40m         
-RDRS_v2_P_VV_09944  <br> RDRS_v2.1_P_VV_09944 | V-component of the wind (along the grid Y axis)                 | kts               | ~40m         
-RDRS_v2_P_UUC_09944 <br> RDRS_v2.1_P_UUC_09944| corrected U-component of the wind (along West-East direction)   | kts               | ~40m       
-RDRS_v2_P_VVC_09944 <br> RDRS_v2.1_P_VVC_09944| corrected V-component of the wind (along South-North direction) | kts               | ~40m       
-RDRS_v2_P_UVC_09944 <br> RDRS_v2.1_P_UVC_09944| Wind Modulus (derived using UU and VV)                          | kts               | ~40m         
-RDRS_v2_P_WDC_09944 <br> RDRS_v2.1_P_WDC_09944| Meteorological wind direction (derived using UU and VV)         | [degree]          | ~40m  
-RDRS_v2_P_GZ_10000  <br> RDRS_v2.1_P_GZ_10000 | Geopotential height                                             | dam               | SFC        
-RDRS_v2_P_GZ_09944  <br> RDRS_v2.1_P_GZ_09944 | Geopotential height                                             | dam               | ~40m 
+RDRS_v2_P_TD_1.5m   <br> RDRS_v2.1_P_TD_1.5m  | Dew point temperature                                           | [°C]              | 1.5m
+RDRS_v2_P_TD_09944  <br> RDRS_v2.1_P_TD_09944 | Dew point temperature                                           | [°C]              | ~40m
+RDRS_v2_P_UU_10m    <br> RDRS_v2.1_P_UU_10m   | U-component of the wind (along the grid X axis)                 | kts               | 10m
+RDRS_v2_P_VV_10m    <br> RDRS_v2.1_P_VV_10m   | V-component of the wind (along the grid Y axis)                 | kts               | 10m
+RDRS_v2_P_UUC_10m   <br> RDRS_v2.1_P_UUC_10m  | corrected U-component of the wind (along West-East direction)   | kts               | 10m
+RDRS_v2_P_VVC_10m   <br> RDRS_v2.1_P_VVC_10m  | corrected V-component of the wind (along South-North direction) | kts               | 10m
+RDRS_v2_P_UVC_10m   <br> RDRS_v2.1_P_UVC_10m  | Wind Modulus (derived using UU and VV)                          | kts               | 10m
+RDRS_v2_P_WDC_10m   <br> RDRS_v2.1_P_WDC_10m  | Meteorological wind direction (derived using UU and VV)         | [degree]          | 10m
+RDRS_v2_P_UU_09944  <br> RDRS_v2.1_P_UU_09944 | U-component of the wind (along the grid X axis)                 | kts               | ~40m
+RDRS_v2_P_VV_09944  <br> RDRS_v2.1_P_VV_09944 | V-component of the wind (along the grid Y axis)                 | kts               | ~40m
+RDRS_v2_P_UUC_09944 <br> RDRS_v2.1_P_UUC_09944| corrected U-component of the wind (along West-East direction)   | kts               | ~40m
+RDRS_v2_P_VVC_09944 <br> RDRS_v2.1_P_VVC_09944| corrected V-component of the wind (along South-North direction) | kts               | ~40m
+RDRS_v2_P_UVC_09944 <br> RDRS_v2.1_P_UVC_09944| Wind Modulus (derived using UU and VV)                          | kts               | ~40m
+RDRS_v2_P_WDC_09944 <br> RDRS_v2.1_P_WDC_09944| Meteorological wind direction (derived using UU and VV)         | [degree]          | ~40m
+RDRS_v2_P_GZ_10000  <br> RDRS_v2.1_P_GZ_10000 | Geopotential height                                             | dam               | SFC
+RDRS_v2_P_GZ_09944  <br> RDRS_v2.1_P_GZ_09944 | Geopotential height                                             | dam               | ~40m
 
-	
 
-**Remarks:** Variable names are following the convention `<Product>_<Type:A=Analysis,P=Prediction>_<ECCC name>_<Level/Tile/Category>`. Variables with level `10000` are at surface level. The height [m] of variables with level `0XXXX` needs to be inferred using the corresponding fields of geopotential height (`GZ_0XXXX - GZ_10000`). The variables UUC, VVC, UVC, and WDC are not modelled but inferred from UU and VV for convenience of the users. 
+
+**Remarks:** Variable names are following the convention `<Product>_<Type:A=Analysis,P=Prediction>_<ECCC name>_<Level/Tile/Category>`. Variables with level `10000` are at surface level. The height [m] of variables with level `0XXXX` needs to be inferred using the corresponding fields of geopotential height (`GZ_0XXXX - GZ_10000`). The variables UUC, VVC, UVC, and WDC are not modelled but inferred from UU and VV for convenience of the users.

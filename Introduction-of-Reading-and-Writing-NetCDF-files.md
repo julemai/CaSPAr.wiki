@@ -1,3 +1,8 @@
+Please find the French version of this page [here](Introduction-of-Reading-and-Writing-NetCDF-files_fr.md). <br>
+Veuillez trouver la version française de cette page [ici](Introduction-of-Reading-and-Writing-NetCDF-files_fr.md).
+
+
+
 This is an introduction to create NetCDF files with Matlab, Octave, and Python. The emphasize here is on setting dimensions, variables, and attributes such that they fulfil the NetCDF standard called CF convention. Files following this convention are supported by most tools to visualize and perturb NetCDF files.
 
 Tools to visualize NetCDF files are, for example, [Panoply](https://www.giss.nasa.gov/tools/panoply/) (all OS), [NcView](http://meteora.ucsd.edu/~pierce/ncview_home_page.html) (only UNIX), [QGIS](https://www.qgis.org/en/site/) (all OS), ArcGIS (only Windows). Possibilities to read, write and perturb NetCDF files are Matlab, Octave, Python, Fortran, C, etc. There are also helpful command line toolboxes that allow to change NetCDF files such as CDO and NCO.
@@ -61,16 +66,16 @@ Other variable related to cells such as `grid_ID` can be specify in the NetCDF f
 # Write NetCDF files in Matlab or Octave
 Here we provide a simple script for writing a NetCDF with above mentioned examples. Readers can just copy past the scripts part by part into Matlab Workspace and follow the progress.
 
-The commands are all for Matlab but can be used in Octave as well. In Octave you have to replace all `netcdf.<function>` commands to `netcdf_<function>`. 
+The commands are all for Matlab but can be used in Octave as well. In Octave you have to replace all `netcdf.<function>` commands to `netcdf_<function>`.
 
 The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>. We will now go step-by-step through that script.
 
 ## Getting started
-First, we need to load some modules and initialize the variables in Matlab/Octave. 
+First, we need to load some modules and initialize the variables in Matlab/Octave.
 
 ```Matlab
-close all; 
-clear all; 
+close all;
+clear all;
 clc;
 pkg load io;       % only in Octave
 pkg load netcdf;   % only in Octave
@@ -109,12 +114,12 @@ The next step is to create dimensions which specify the number, and the size of 
 ```Matlab
 dimid_X = netcdf.defDim(ncid,'nlon',2);
 dimid_Y = netcdf.defDim(ncid,'nlat',4);
-dimid_T = netcdf.defDim(ncid,'time',3); 
-``` 
+dimid_T = netcdf.defDim(ncid,'time',3);
+```
 Usually the time dimension is set as `unlimited` such that it is easier to append additional data later. An unlimited dimension is created like this (instead of the command above):
 ```Matlab
 dimid_T = netcdf.defDim(ncid,'time', netcdf.getConstant('NC_UNLIMITED'));
-``` 
+```
 
 ## Create time variable and its attributes
 The time variable is expressed as a time steps since a starting point of the time. The reference date is specified in the `units` attribute for time following the standard pattern `[seconds/hours/days] since YYYY-MM-DD HH:MM:SS`. There is zero flexibility in setting the units of the time variable. If you make changes in there or decide not to follow this standard, you will have problems to use this NetCDF file in applications. In our example, the time steps are the following:
@@ -177,10 +182,10 @@ netcdf.putVar(ncid,lon_varid,lon_data)
 ```
 
 ## Create all other variables
-The next step is to form the variables one by one using all the dimensions specified in previous step. Creating variables consists of three steps: 
-1. create the variable structure with dimensions, 
-2. set attributes and metadata for a variable (good practice is to set at least the attributes `long_name` and `units`), and 
-3. set actual variable values. 
+The next step is to form the variables one by one using all the dimensions specified in previous step. Creating variables consists of three steps:
+1. create the variable structure with dimensions,
+2. set attributes and metadata for a variable (good practice is to set at least the attributes `long_name` and `units`), and
+3. set actual variable values.
 
 For our case we have only have the two variable `pre(x,y,t)` and `grid_ID(x,y)`.
 
@@ -258,7 +263,7 @@ ncid = nc4.Dataset("NetCDF_Python.nc", "w", format="NETCDF4")
 ```
 
 ## Create dimensions
-The next step is to create dimensions which specify the number, and the size of the time variables, spatial variables and all the other variables. In our example, the dimensions are `X=2`, `Y=4`, and `T=3`. 
+The next step is to create dimensions which specify the number, and the size of the time variables, spatial variables and all the other variables. In our example, the dimensions are `X=2`, `Y=4`, and `T=3`.
 ```python
 dimid_X = ncid.createDimension('nlon',2)
 dimid_Y = ncid.createDimension('nlat',4)
@@ -311,10 +316,10 @@ lon_varid[:] = lon_data
 ```
 
 ## Create all other variables
-Finally, we can create the other variables (here `grid_ID(x,y)` and `pre(time,x,y)`). Creating variables consists of three steps: 
-1. create the variable structure with dimensions, 
-2. set attributes and metadata for a variable (good practice is to set at least the attributes `long_name` and `units`), and 
-3. set actual variable values. 
+Finally, we can create the other variables (here `grid_ID(x,y)` and `pre(time,x,y)`). Creating variables consists of three steps:
+1. create the variable structure with dimensions,
+2. set attributes and metadata for a variable (good practice is to set at least the attributes `long_name` and `units`), and
+3. set actual variable values.
 
 The `zlib` attribute turns on the NetCDF internal file compression and results in much smaller files than without the attribute. `netcdf.defVarDeflate` is similar to `zlib` in Matlab.
 
@@ -373,7 +378,7 @@ Dimensions:
            nlat = 4
            time = 3
 Variables:
-    time   
+    time
            Size:       3x1
            Dimensions: time
            Datatype:   int32
@@ -383,7 +388,7 @@ Variables:
                        calendar      = 'gregorian'
                        standard_name = 'time'
                        axis          = 'T'
-    lat    
+    lat
            Size:       2x4
            Dimensions: nlon,nlat
            Datatype:   double
@@ -391,7 +396,7 @@ Variables:
                        long_name     = 'latitude'
                        units         = 'degrees_north'
                        standard_name = 'latitude'
-    lon    
+    lon
            Size:       2x4
            Dimensions: nlon,nlat
            Datatype:   double
@@ -399,7 +404,7 @@ Variables:
                        long_name     = 'longitude'
                        units         = 'degrees_east'
                        standard_name = 'longitude'
-    pre    
+    pre
            Size:       2x4x3
            Dimensions: nlon,nlat,time
            Datatype:   double
@@ -504,7 +509,7 @@ root group (NETCDF4 data model, file format HDF5):
     source: Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).
     dimensions(sizes): nlon(2), nlat(4), time(3)
     variables(dimensions): int32 time(time), float64 lat(nlon,nlat), float64 lon(nlon,nlat), float64 pre(time,nlon,nlat), float64 grid_ID(nlon,nlat)
-    groups: 
+    groups:
 ```
 To access the attributes of a variable we can use:
 ```python
@@ -517,7 +522,7 @@ float64 lat(nlon, nlat)
     long_name: latitude
     units: degrees_north
     standard_name: latitude
-unlimited dimensions: 
+unlimited dimensions:
 current shape = (2, 4)
 filling on, default _FillValue of 9.969209968386869e+36 used
 ```

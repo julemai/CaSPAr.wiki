@@ -1,3 +1,8 @@
+Please find the French version of this page [here](How-to-get-started-and-download-your-first-data_fr.md). <br>
+Veuillez trouver la version française de cette page [ici](How-to-get-started-and-download-your-first-data_fr.md).
+
+
+
 These are the steps to download data:
 
 1. [Create an account](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data#create-an-account)
@@ -18,7 +23,7 @@ Before you can request CaSPAr data, you need to get registered. It's a very simp
     </p>
 </figure>
 
-The linked website now has a `REGISTER` button in the top right corner. 
+The linked website now has a `REGISTER` button in the top right corner.
 
 <figure>
     <p align="center">
@@ -34,7 +39,7 @@ If you click that one, you will need to fill out some information. Most importan
     </p>
 </figure>
 
-The registration requires the specification of your Globus ID. Globus is the system we use to make the data download more efficient. If you already have a Globus ID you can directly enter it there. The Globus ID needs to look like an email address... CaSPAr and your Globus ID need to be connected otherwise we won't be able to share the processed data with you. 
+The registration requires the specification of your Globus ID. Globus is the system we use to make the data download more efficient. If you already have a Globus ID you can directly enter it there. The Globus ID needs to look like an email address... CaSPAr and your Globus ID need to be connected otherwise we won't be able to share the processed data with you.
 
 If you don't have a Globus ID yet, you can register [here](https://www.globusid.org/create) using a personal ID ...
 
@@ -44,7 +49,7 @@ If you don't have a Globus ID yet, you can register [here](https://www.globusid.
     </p>
 </figure>
 
-... or you can use this [here](https://auth.globus.org/p/login?redirect_uri=%2Fv2%2Foauth2%2Fauthorize%3Fclient_id%3D89ba3e72-768f-4ddb-952d-e0bb7305e2c7%26scope%3Durn%253Aglobus%253Aauth%253Ascope%253Aauth.globus.org%253Aview_identities%2520urn%253Aglobus%253Aauth%253Ascope%253Anexus.api.globus.org%253Agroups%2520urn%253Aglobus%253Aauth%253Ascope%253Atransfer.api.globus.org%253Aall%26response_type%3Dtoken%26redirect_uri%3Dhttps%253A%252F%252Fapp.globus.org%252Flogin%26redirect_name%3DGlobus%2520Web%2520App%26state%3Dl7gwm2syukq&response_type=token&client_id=89ba3e72-768f-4ddb-952d-e0bb7305e2c7&scope=urn%3Aglobus%3Aauth%3Ascope%3Aauth.globus.org%3Aview_identities+urn%3Aglobus%3Aauth%3Ascope%3Anexus.api.globus.org%3Agroups+urn%3Aglobus%3Aauth%3Ascope%3Atransfer.api.globus.org%3Aall&redirect_name=Globus+Web+App) to use an institutional ID (e.g., ComputeCanada), your ORCiD iD or your Google account to register. 
+... or you can use this [here](https://auth.globus.org/p/login?redirect_uri=%2Fv2%2Foauth2%2Fauthorize%3Fclient_id%3D89ba3e72-768f-4ddb-952d-e0bb7305e2c7%26scope%3Durn%253Aglobus%253Aauth%253Ascope%253Aauth.globus.org%253Aview_identities%2520urn%253Aglobus%253Aauth%253Ascope%253Anexus.api.globus.org%253Agroups%2520urn%253Aglobus%253Aauth%253Ascope%253Atransfer.api.globus.org%253Aall%26response_type%3Dtoken%26redirect_uri%3Dhttps%253A%252F%252Fapp.globus.org%252Flogin%26redirect_name%3DGlobus%2520Web%2520App%26state%3Dl7gwm2syukq&response_type=token&client_id=89ba3e72-768f-4ddb-952d-e0bb7305e2c7&scope=urn%3Aglobus%3Aauth%3Ascope%3Aauth.globus.org%3Aview_identities+urn%3Aglobus%3Aauth%3Ascope%3Anexus.api.globus.org%3Agroups+urn%3Aglobus%3Aauth%3Ascope%3Atransfer.api.globus.org%3Aall&redirect_name=Globus+Web+App) to use an institutional ID (e.g., ComputeCanada), your ORCiD iD or your Google account to register.
 
 <figure>
     <p align="center">
@@ -145,7 +150,7 @@ Before you will be able to submit the request, you will need to log in (button t
     </p>
 </figure>
 
-Last, you click the `PROCESS` button. The processing might take a while depending on the complexity of your request. Your request is checked regarding feasibility. You are only allowed to submit requests of up to 1 TB. If the request is feasible you will receive an email (about a minute after submitting). The attachment will contain the summary of your request. If your request is infeasible or your Globus ID is not valid, you will also receive an email specifying the problem. 
+Last, you click the `PROCESS` button. The processing might take a while depending on the complexity of your request. Your request is checked regarding feasibility. You are only allowed to submit requests of up to 1 TB. If the request is feasible you will receive an email (about a minute after submitting). The attachment will contain the summary of your request. If your request is infeasible or your Globus ID is not valid, you will also receive an email specifying the problem.
 
 <figure>
     <p align="center">
@@ -159,7 +164,7 @@ The processing time depends on the load of the backend and the complexity of you
 
 ## Download request
 
-You will receive an email with a Globus link once your request is processed. 
+You will receive an email with a Globus link once your request is processed.
 
 <figure>
     <p align="center">
@@ -167,7 +172,7 @@ You will receive an email with a Globus link once your request is processed.
     </p>
 </figure>
 
-To download your data you need to have the [Globus Connect Personal app](https://www.globus.org/globus-connect-personal) installed and running on your machine. Please login with your Globus ID when starting the app. Once you click the CaSPAr download link you received via email, it will open the data in your Globus app. You can then select the files you want to download and transfer them to your machine. 
+To download your data you need to have the [Globus Connect Personal app](https://www.globus.org/globus-connect-personal) installed and running on your machine. Please login with your Globus ID when starting the app. Once you click the CaSPAr download link you received via email, it will open the data in your Globus app. You can then select the files you want to download and transfer them to your machine.
 
 <figure>
     <p align="center">

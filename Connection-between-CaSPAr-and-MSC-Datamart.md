@@ -1,15 +1,19 @@
+Please find the French version of this page [here](Connection-between-CaSPAr-and-MSC-Datamart_fr.md). <br>
+Veuillez trouver la version française de cette page [ici](Connection-between-CaSPAr-and-MSC-Datamart_fr.md).
+
+
 While CaSPAr archives forecasts issued 7 days or longer ago, the operational forecasts are distributed through [MSC Datamart](https://eccc-msc.github.io/open-data/msc-datamart/readme_en/) as flat files (no temporal or spatial cropping).
 
 Unfortunately, MSC Datamart and CaSPAr follow different naming conventions for their variables provided. Below you can find a mapping of variables available on Datamart and their corresponding counterpart on CaSPAr. Please be aware that there are:
-1. variables that are available in Datamart but are not archived in CaSPAr and 
+1. variables that are available in Datamart but are not archived in CaSPAr and
 2. variables that are archived in CaSPAr but are too much to be distributed through MSC Datamart on a real-time basis.
 
-### Variables of RDPS 
+### Variables of RDPS
 
 The Regional Deterministic Prediction System (RDPS) is available on MSC Datamart [here](https://dd.meteo.gc.ca/model_gem_regional/10km/grib2/) in GRIB2 format.
 
 Description					         | Datamart Name                 | CaSPAr Name
-:---------------------------------------------           | :---------------------------  | :--------------------------- 
+:---------------------------------------------           | :---------------------------  | :---------------------------
 Surface Pressure (Pa)				         | PRES_SFC_0                    | RDPS_P_P0_SFC
 Precipitation Rate at the Surface (kg/m<sup>2</sup>/sec) | PRATE_SFC_0<sup>2</sup>       | not available in CaSPAr
 Mean Sea Level Pressure (Pa)			         | PRMSL_MSL_0                   | RDPS_P_PN_SFC
