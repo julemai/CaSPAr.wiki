@@ -27,7 +27,7 @@ All the scripts that will be used for the examples below are available in the [u
 
 * write with:
   * Matlab ([link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>)
-  * Python ([link](https://github.com/julemai/CaSPAr/utility_scripts/write_netcdf/write_python.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>)
+  * Python ([link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_netcdf/write_python.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>)
 * read with:
   * Matlab ([link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>)
   * Python ([link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>)

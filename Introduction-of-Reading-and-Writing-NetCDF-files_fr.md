@@ -26,12 +26,12 @@ Structure de cet article :
 Tous les scripts qui seront utilisés pour les exemples ci-dessous sont disponibles dans les [scripts utilitaires](https://github.com/julemai/CaSPAr/tree/master/utility_scripts). Les sections suivantes les expliqueront étape par étape.
 
 * écrire avec:
-  * Matlab ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_netcdf/write_matlab.m) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr /master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">télécharger</a>)
-  * Python ([lien](https://github.com/julemai/CaSPAr/utility_scripts/write_netcdf/write_python.m) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts /write_netcdf/write_python.py" download="write_python.py">télécharger</a>)
+  * Matlab ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_netcdf/write_matlab.m) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">télécharger</a>)
+  * Python ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_netcdf/write_python.m) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">télécharger</a>)
 * lire avec :
-  * Matlab ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_matlab.m) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr /master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">télécharger</a>)
-  * Python ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_python.py) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr /master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">télécharger</a>)
-  * R ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_r.R) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr /master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">télécharger</a>)
+  * Matlab ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_matlab.m) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">télécharger</a>)
+  * Python ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_python.py) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">télécharger</a>)
+  * R ([lien](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_r.R) ou <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">télécharger</a>)
 
 
 # Exemple
