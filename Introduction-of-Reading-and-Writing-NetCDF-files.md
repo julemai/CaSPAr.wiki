@@ -17,21 +17,21 @@ Structure of this article:
 5. [Read NetCDF files in Matlab or Octave](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
 6. [Read NetCDF files in Python](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
 7. [Read NetCDF files in R](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
-8. [Check NetCDF file against CF-Convention](https://github.com/kckornelsen/CaSPAr_Public/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
+8. [Check NetCDF file against CF-Convention](https://github.com/julemai/CaSPAr/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
 
 
 
 # Scripts used for examples
 
-All the scripts that will be used for the examples below are available in the [utility scripts](https://github.com/kckornelsen/CaSPAr_Public/tree/master/utility_scripts). The following sections will explain them step-by-step.
+All the scripts that will be used for the examples below are available in the [utility scripts](https://github.com/julemai/CaSPAr/tree/master/utility_scripts). The following sections will explain them step-by-step.
 
 * write with:
-  * Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>)
-  * Python ([link](https://github.com/kckornelsen/CaSPAr_Public/utility_scripts/write_netcdf/write_python.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>)
+  * Matlab ([link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>)
+  * Python ([link](https://github.com/julemai/CaSPAr/utility_scripts/write_netcdf/write_python.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>)
 * read with:
-  * Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>)
-  * Python ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>)
-  * R ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>)
+  * Matlab ([link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>)
+  * Python ([link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>)
+  * R ([link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>)
 
 # Example
 
@@ -68,7 +68,7 @@ Here we provide a simple script for writing a NetCDF with above mentioned exampl
 
 The commands are all for Matlab but can be used in Octave as well. In Octave you have to replace all `netcdf.<function>` commands to `netcdf_<function>`.
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>. We will now go step-by-step through that script.
+The full script is available as [link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>. We will now go step-by-step through that script.
 
 ## Getting started
 First, we need to load some modules and initialize the variables in Matlab/Octave.
@@ -228,7 +228,7 @@ netcdf.close(ncid)
 
 # Write NetCDF files in Python
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>. We will now go step-by-step through that script.
+The full script is available as [link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/write_netcdf/write_python.py) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>. We will now go step-by-step through that script.
 
 ## Getting started
 Load the needed packages first:
@@ -357,7 +357,7 @@ ncid.close()
 
 # Read NetCDF files in Matlab or Octave
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>. We will now go step-by-step through that script.
+The full script is available as [link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>. We will now go step-by-step through that script.
 
 ## Read variables
 To read a NetCDF file in Matlab or Octave, firstly, we should find out the NetCDF variables and their attribute. To do so we can use the command `ncdisp` for the NetCDF file that we created (it can be any NetCDF file):
@@ -488,7 +488,7 @@ date_all_vec =
 
 # Read NetCDF files in Python
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>. We will now go step-by-step through that script.
+The full script is available as [link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>. We will now go step-by-step through that script.
 
 ## Read variables
 To read a NetCDF file in Python we can use the following commands (we make sure that the necessary packages are loaded):
@@ -553,7 +553,7 @@ The colon `:` in the first dimension of `[:, 0, 2]` indicates that we want to re
 
 # Read NetCDF files in R
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>. We will now go step-by-step through that script.
+The full script is available as [link](https://github.com/julemai/CaSPAr/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/julemai/CaSPAr/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>. We will now go step-by-step through that script.
 
 ## Read variables
 To read a NetCDF file in R we can use the following commands (we make sure that the necessary packages are loaded):
