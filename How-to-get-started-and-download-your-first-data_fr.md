@@ -63,7 +63,7 @@ En revenant à l'enregistrement de CaSPAr, vous pourrez maintenant saisir votre 
 
 ## Identifiez le produit qui vous intéresse
 
-Une liste complète des produits actuellement disponibles dans CaSPAr peut être trouvée [ici](https://github.com/julemai/CaSPAr/wiki/Products) dans ce Wiki. Vous pouvez y trouver la couverture de tous les produits, depuis quand ce produit est archivé, la résolution des produits, et les horizons de prévision.
+Une liste complète des produits actuellement disponibles dans CaSPAr peut être trouvée [ici](https://github.com/julemai/CaSPAr/wiki/Available-products_fr) dans ce Wiki. Vous pouvez y trouver la couverture de tous les produits, depuis quand ce produit est archivé, la résolution des produits, et les horizons de prévision.
 
 Si vous ne trouvez pas votre produit qui vous intéresse dans la liste, n'hésitez pas à nous <a href="mailto:caspar.data@uwaterloo.ca">contacter</a>. Plus les gens demandent un nouveau produit, plus il est probable qu'il sera ajouté à l'avenir.
 

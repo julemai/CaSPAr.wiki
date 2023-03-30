@@ -63,7 +63,7 @@ Going back to the CaSPAr registration, you will now be able to enter your Globus
 
 ## Identify product of interest
 
-A full list of products currently available in CaSPAr can be found [here](https://github.com/julemai/CaSPAr/wiki/Products) in this Wiki. You can find there the coverage of all the products, since when this product is archived, the resolution of the products, and the forecast horizons.
+A full list of products currently available in CaSPAr can be found [here](https://github.com/julemai/CaSPAr/wiki/Available-products) in this Wiki. You can find there the coverage of all the products, since when this product is archived, the resolution of the products, and the forecast horizons.
 
 If you can't find your product of interest in the list, don't hesitate to <a href="mailto:caspar.data@uwaterloo.ca">contact</a> us. The more people request a new product the more likely it is that it will be added in future.
 
