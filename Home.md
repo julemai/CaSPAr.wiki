@@ -1,5 +1,5 @@
-Please find the French version of this page [here](https://github.com/julemai/CaSPAr/wiki/Home_fr.md). <br>
-Veuillez trouver la version française de cette page [ici](https://github.com/julemai/CaSPAr/wiki/Home_fr.md).
+Please find the French version of this page [here](https://github.com/julemai/CaSPAr/wiki/Home_fr). <br>
+Veuillez trouver la version française de cette page [ici](https://github.com/julemai/CaSPAr/wiki/Home_fr).
 
 
 # The Canadian Surface Prediction Archive (CaSPAr): A Platform to Enhance Environmental Modeling in Canada and Globally
