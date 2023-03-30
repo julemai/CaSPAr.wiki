@@ -10,13 +10,13 @@ Les outils pour visualiser les fichiers NetCDF sont, par exemple, [Panoply](http
 Pour des scripts plus utiles sur NetCDF et des fichiers de forme, consultez également la bibliothèque [Candex](https://github.com/ShervanGharari/candex) développée par <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari </a> (Université de Saskatchewan).
 
 Structure de cet article :
-1. [Scripts utilisés pour les exemples](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#scripts-used-for-examples)
-2. [Exemple](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#example)
-3. [Écrire des fichiers NetCDF dans Matlab ou Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
-4. [Écrire des fichiers NetCDF en Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#write-netcdf-files-in-python)
-5. [Lire les fichiers NetCDF dans Matlab ou Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
-6. [Lire les fichiers NetCDF en Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#read-netcdf-files-in-python)
-7. [Lire les fichiers NetCDF dans R](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#read-netcdf-files-in-R)
+1. [Scripts utilisés pour les exemples](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#scripts-used-for-examples)
+2. [Exemple](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#example)
+3. [Écrire des fichiers NetCDF dans Matlab ou Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#write-netcdf-files-in-matlab-or-octave)
+4. [Écrire des fichiers NetCDF en Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#write-netcdf-files-in-python)
+5. [Lire les fichiers NetCDF dans Matlab ou Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#read-netcdf-files-in-matlab-or-octave)
+6. [Lire les fichiers NetCDF en Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#read-netcdf-files-in-python)
+7. [Lire les fichiers NetCDF dans R](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#read-netcdf-files-in-R)
 8. [Vérifiez le fichier NetCDF par rapport à la convention CF](https://github.com/julemai/CaSPAr/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
 
 
@@ -278,7 +278,7 @@ dimid_T = ncid.createDimension('time',None)
 ```
 
 ## Créer une variable de temps et ses attributs
-Quelques détails sur les variables de temps dans NetCDF sont donnés dans la [section Matlab](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#create-time-variable-and-its-attributs).
+Quelques détails sur les variables de temps dans NetCDF sont donnés dans la [section Matlab](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#create-time-variable-and-its-attributs).
 
 Le code pour définir la variable de temps en Python est :
 ```python
@@ -297,7 +297,7 @@ time_varid[:] = T_data
 ```
 
 ## Créer des variables spatiales et leurs attributs
-Des détails sur les variables spatiales peuvent être trouvés dans la [section Matlab](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#create-time-variable-and-its-attributs). Sachez simplement que les modifications apportées à la configuration ci-dessous (même le changement des minuscules aux majuscules) peuvent entraîner la situation dans laquelle vos fichiers NetCDF ne sont plus pris en charge par d'autres applications.
+Des détails sur les variables spatiales peuvent être trouvés dans la [section Matlab](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr#create-time-variable-and-its-attributs). Sachez simplement que les modifications apportées à la configuration ci-dessous (même le changement des minuscules aux majuscules) peuvent entraîner la situation dans laquelle vos fichiers NetCDF ne sont plus pris en charge par d'autres applications.
 ```python
 # variables
 lat_varid = ncid.createVariable('lat','f8',('nlon','nlat',),zlib=True)
