@@ -2,25 +2,26 @@ Please find the English version of this page [here](https://github.com/julemai/C
 Veuillez trouver la version anglaise de cette page [ici](https://github.com/julemai/CaSPAr/wiki/Home).
 
 
+
 # The Canadian Surface Prediction Archive (CaSPAr): A Platform to Enhance Environmental Modeling in Canada and Globally
 *by Juliane Mai, Kurt C. Kornelsen, Bryan A. Tolson, Vincent Fortin, Nicolas Gasset and Djamel Bouhemhem, David Schäfer, Michael Leahy, François Anctil, and Paulin Coulibaly*
 
-## Abstract
-The Canadian Surface Prediction Archive (CaSPAr) is an archive of numerical weather predictions issued by Environment and Climate Change Canada. Amongst the products archived on a daily basis are five operational numerical weather forecasts, three operational analyses, and one reanalysis product. The products have an hourly to daily temporal and 2.5 km to 50 km spatial resolution. To date, September 2019, the archive contains 394 TB of data while 368 GB of new data are added every night (status: Feb 2020). The data is archived in CF-1.6 compliant NetCDF4 format. The archive is available [online](https://caspar-data.ca) since June 2017 and allows users to precisely request data according to their needs, i.e. spatial cropping based on a standard shape or uploaded shapefile of the domain of interest, selection of forecast horizons, variables as well as issue dates. The degree of customization in CaSPAr is a unique feature relative to other publically accessible numerical weather prediction archives and it minimizes user download requirements and local processing time. We benchmark the processing time and required storage of such requests based on 216 test scenarios. We also demonstrate how CaSPAr data can be employed to analyze extreme rainfall events. CaSPAr provides access to data that is fundamental for evaluating numerical weather prediction models and demonstrating the improvement in products such as flood and energy demand forecasting systems.
+## Résumé
+Les Archives canadiennes de prévisions de surface (CaSPAr) sont des archives de prévisions météorologiques numériques publiées par Environnement et Changement climatique Canada. Parmi les produits archivés quotidiennement figurent cinq prévisions météorologiques numériques opérationnelles, trois analyses opérationnelles et un produit de réanalyse. Les produits ont une résolution temporelle horaire à quotidienne et spatiale de 2,5 km à 50 km. À ce jour, septembre 2019, l'archive contient 394 To de données tandis que 368 Go de nouvelles données sont ajoutées chaque nuit (état : février 2020). Les données sont archivées au format NetCDF4 compatible CF-1.6. L'archive est disponible [en ligne](https://caspar-data.ca) depuis juin 2017 et permet aux utilisateurs de demander précisément des données en fonction de leurs besoins, c'est-à-dire un recadrage spatial basé sur une forme standard ou un fichier de formes téléchargé du domaine d'intérêt, sélection des horizons de prévision, des variables ainsi que des dates d'émission. Le degré de personnalisation de CaSPAr est une caractéristique unique par rapport aux autres archives de prévisions météorologiques numériques accessibles au public et il minimise les exigences de téléchargement des utilisateurs et le temps de traitement local. Nous comparons le temps de traitement et le stockage requis de ces demandes sur la base de 216 scénarios de test. Nous démontrons également comment les données CaSPAr peuvent être utilisées pour analyser les événements de précipitations extrêmes. CaSPAr donne accès à des données fondamentales pour évaluer les modèles numériques de prévision météorologique et démontrer l'amélioration de produits tels que les systèmes de prévision des crues et de la demande d'énergie.
 
-## Overview
-This documentation is designed to be a living technical document with relation to the development of the CaSPAr archive and web-portal. This documentation will grow over time and include methods to download access and make use of CaSPAr Data sets. An overview presentation of CaSPAr can be downloaded (<a href="https://github.com/julemai/CaSPAr/wiki/presentation/2019_12_12_CaSPAr_presentation.pdf" download="2019_12_12_CaSPAr_presentation.pdf">here</a>) .
+## Aperçu
+Cette documentation est conçue pour être un document technique vivant en relation avec le développement de l'archive et du portail Web CaSPAr. Cette documentation se développera au fil du temps et comprendra des méthodes pour télécharger l'accès et utiliser les ensembles de données CaSPAr.
 
-We encourage all users to fork and share their codes.
+Nous encourageons tous les utilisateurs à bifurquer et à partager leurs codes.
 
-Helpful pages:
-* [How to get started and download your first data](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data)
-* [Available products](https://github.com/julemai/CaSPAr/wiki/Available-products)
-* [CaSPAr file naming convention and variables](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables)
-* [Introduction of Reading and Writing NetCDF files](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files)
-* [Pre- and Postprocessing scripts](https://github.com/julemai/CaSPAr/tree/master/utility_scripts)
+Pages utiles :
+* [Comment démarrer et télécharger vos premières données](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data)
+* [Produits disponibles](https://github.com/julemai/CaSPAr/wiki/Available-products)
+* [Convention de dénomination des fichiers CaSPAr et variables](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables)
+* [Introduction à la lecture et à l'écriture de fichiers NetCDF](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files)
+* [Scripts de pré- et post-traitement](https://github.com/julemai/CaSPAr/tree/master/utility_scripts)
 
 ## Citation
 Mai et al. (2020).<br>
 The Canadian Surface Prediction Archive (CaSPAr): A Platform to Enhance Environmental Modeling in Canada and Globally.<br>
-*Bulletin of the American Meteorological Society*, https://doi.org/10.1175/BAMS-D-19-0143.1
+*Bulletin of the American Meteorological Society*, https://doi.org/10.1175/BAMS-D-19-0143.1.
