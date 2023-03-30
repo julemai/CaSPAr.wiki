@@ -1,42 +1,41 @@
 Please find the English version of this page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables). <br>
 Veuillez trouver la version anglaise de cette page [ici](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
 
-# File naming convention
-Each file downloaded has a common file naming convention for convenience.
+# Convention de nommage des fichiers
+Chaque fichier téléchargé a une convention de dénomination de fichier commune pour plus de commodité.
 
-### Deterministic products
-For deterministic products the naming convention is `YYYYMMDDHH.nc` (e.g. for RDPS one file is `2017100200.nc`) where `YYYYMMDDHH` specifies the issue date of the forecast. The time axis in the NetCDF file are the forecast horizons (in hours).
+### Produits déterministes
+Pour les produits déterministes, la convention de dénomination est `YYYYMMDDHH.nc` (par exemple, pour le RDPS, un fichier est `2017100200.nc`) où `YYYYMMDDHH` spécifie la date d'émission de la prévision. L'axe du temps dans le fichier NetCDF sont les horizons de prévision (en heures).
 
-### Ensemble products
-The naming convention for ensemble products is the same except all ensembles are in independent files. The convention is `YYYYMMDDHH_EEE.nc` (e.g. one member of CaLDAS is named `2017100200_002.nc`) where the `002` indicates that it is the second ensemble member. The ensemble number `000` is a special member in that it is the reference ensemble member. Again the `YYYYMMDDHH` indicates the issue time of the forecast. If you request an ensemble product in CaSPAR, you will receive all members of the ensemble rather than just being able to request single members. (__If you really think about it why would you want an ensemble if you didn't want all of the members?__)
+### Produits Ensemble
+La convention de dénomination des produits d'ensemble est la même, sauf que tous les ensembles se trouvent dans des fichiers indépendants. La convention est `YYYYMMDDHH_EEE.nc` (par exemple, un membre de CaLDAS est nommé `2017100200_002.nc`) où le `002` indique qu'il s'agit du deuxième membre de l'ensemble. Le numéro d'ensemble « 000 » est un membre spécial en ce sens qu'il s'agit du membre d'ensemble de référence. Encore une fois, le "AAAAMMJJH" indique l'heure d'émission de la prévision. Si vous demandez un produit d'ensemble dans CaSPAR, vous recevrez tous les membres de l'ensemble plutôt que de simplement pouvoir demander des membres individuels. (__Si vous y réfléchissez vraiment, pourquoi voudriez-vous un ensemble si vous ne vouliez pas tous les membres ?__)
 
-# Product variable data
+# Données variables du produit
 
-## General information
+## Informations générales
 
-### Time step availability
-Each CaSPAr data product can have several variables associated with it. Each of these variables are used in the ECCC modelling process and are sometimes only available during specific forecast horizons. Most variables are available at all forecast horizons. Some variables are used to initialize the forecast and are only available at the very first time step, usually `T=0`. In other cases a variable may only be available at specific forecast horizons such as every 4 or every 6 hours.
+### Disponibilité des pas de temps
+Chaque produit de données CaSPAr peut être associé à plusieurs variables. Chacune de ces variables est utilisée dans le processus de modélisation d'ECCC et n'est parfois disponible que pendant des horizons de prévision spécifiques. La plupart des variables sont disponibles à tous les horizons de prévision. Certaines variables sont utilisées pour initialiser la prévision et ne sont disponibles qu'au tout premier pas de temps, généralement `T=0`. Dans d'autres cas, une variable peut n'être disponible qu'à des horizons de prévision spécifiques, par exemple toutes les 4 ou toutes les 6 heures.
 
-A netCDF file will have data stored in a `(lat,lon,time)` array where time is the forecast horizon. Unfortunately, the axis variables in the netCDF file must have consistent dimensions. If a variable is requested that is not available at all horizons a missing value will automatically be inserted. The details are somewhat irrelevant for our purposes here, but the netCDF API efficiently replaces and compresses the missing values so the difference in file size is negligible.
+Un fichier netCDF contiendra des données stockées dans un tableau `(lat, lon, time)` où le temps est l'horizon de prévision. Malheureusement, les variables d'axe dans le fichier netCDF doivent avoir des dimensions cohérentes. Si une variable demandée n'est pas disponible à tous les horizons, une valeur manquante sera automatiquement insérée. Les détails sont quelque peu hors de propos pour nos besoins ici, mais l'API netCDF remplace et compresse efficacement les valeurs manquantes, de sorte que la différence de taille de fichier est négligeable.
 
-### Variable naming convention
-A simple variable naming convention is applied, i.e. `PPPP_T_VV_LLLLL` where:
-* `PPPP` - product name (in case you extract it) but there's also a global netCDF attribute called `product` which you should use since the length of `PPPP` will be variable and may include underscores.
-* `T` - type of product. This will be a `P` for prediction or forecast and `A` for analysis.
-* `VV` - an internal variable name used by ECCC that CaSPAr has kept for consistency. In the netCDF file the `long_name` will also be available for further description of the variable.
-* `LLLLL` - product level indicator.
+### Convention de dénomination des variables
+Une simple convention de nommage des variables est appliquée, c'est-à-dire `PPPP_T_VV_LLLLL` où :
+* `PPPP` - nom du produit (si vous l'extrayez) mais il existe également un attribut netCDF global appelé `product` que vous devez utiliser car la longueur de `PPPP` sera variable et peut inclure des traits de soulignement.
+* `T` - type de produit. Ce sera un "P" pour la prédiction ou la prévision et un "A" pour l'analyse.
+* `VV` - un nom de variable interne utilisé par ECCC que CaSPAr a conservé par souci de cohérence. Dans le fichier netCDF, le `long_name` sera également disponible pour une description plus détaillée de la variable.
+* `LLLLL` - indicateur de niveau de produit.
 
-The product level indicator `LLLLL` can actually have several meanings. For atmospheric variables this is the percentage of the atmosphere based on pressure elevation. Divide the number by 100 to get the percentage value. `10000` is the bottom of the atmosphere, `0` is the top of the atmosphere, `09950` would be 99.5% etc. For CaSPAr, as the name implies, the focus is surface predictions so we only archive atmospheric variables near the surface. The level `0` can also indicate some surface variables. In CaSPAr this has been conveniently replaced with `SFC`. Other variables have integer numbers for levels. We again replace this for users convenience. For soil information this is usually `10cm` meaning a soil layer of a depth from 0-10cm or `Profile` which is 0-[2]m or the full depth of the modelled soil profile. _It is important to note that this overlaps with the 0-10cm data_. In other cases the integers represent other types of land cover. For example, in RDPS `1=Vegetated Land`, `2=Glaciers`, `3=Open Water`. Again the integers have been replaced in the variable names.
+L'indicateur de niveau de produit "LLLLL" peut en fait avoir plusieurs significations. Pour les variables atmosphériques, il s'agit du pourcentage de l'atmosphère basé sur l'élévation de la pression. Divisez le nombre par 100 pour obtenir la valeur en pourcentage. '10000' est le bas de l'atmosphère, '0' est le haut de l'atmosphère, '09950' serait 99,5% etc. surface. Le niveau '0' peut également indiquer certaines variables de surface. Dans CaSPAr, cela a été commodément remplacé par `SFC`. D'autres variables ont des nombres entiers pour les niveaux. Nous le remplaçons à nouveau pour la commodité des utilisateurs. Pour les informations sur le sol, il s'agit généralement de "10 cm", ce qui signifie une couche de sol d'une profondeur de 0 à 10 cm, ou de "Profil", qui est de 0 à [2] m ou de la profondeur totale du profil de sol modélisé. _Il est important de noter que cela chevauche les données 0-10cm_. Dans d'autres cas, les nombres entiers représentent d'autres types de couverture terrestre. Par exemple, dans RDPS `1=Vegeted Land`, `2=Glaciers`, `3=Open Water`. Encore une fois, les entiers ont été remplacés dans les noms de variables.
 
-### Variable levels
-Variable names are following the convention `<Product>_<Type:A=Analysis,P=Prediction>_<ECCC name>_<Level/Tile/Category>`. Variables with level `10000` are at surface level. The height [m] of variables with level `0XXXX` needs to be inferred using the corresponding fields of geopotential height (`GZ_0XXXX - GZ_10000`).
+### Niveaux variables
+Les noms de variables suivent la convention `<Product>_<Type:A=Analysis,P=Prediction>_<ECCC name>_<Level/Tile/Category>`. Les variables de niveau `10000` sont au niveau de la surface. La hauteur [m] des variables de niveau `0XXXX` doit être déduite à l'aide des champs correspondants de hauteur géopotentielle (`GZ_0XXXX - GZ_10000`).
 
-### Wind speed and direction
-In a weather prediction model wind is treated as a two component vector. People are used to hearing reported wind by direction on a compass rose (0-360 degrees) and by its speed. Output from the NWP model is based on the u-component vector which runs parallel to the x-axis and the v-component vector which runs parallel to the y-axis. In both cases the vectors and angles are measured from meridians of longitude. Just like in map projections, a climate model grid must be 'wrapped' around a geoid Earth which leads to distortion. In order to minimize the distortion it is common for the lat-lon grid of a climate model to be rotated and warped to minimize the distortion over the area of interest. [The WRF model uses this approach](https://www.atmos.washington.edu/~ovens/wrfwinds.html). In CaSPAr when you request the `UU` and `VV` components these are the raw output from the climate model which follows the CaSPAr philosophy of not modifying data provided to users. This allows the user to have the ultimate control over the types of transformation that are applied. However, in the case of the u and v wind components CaSPAr also provides corrected values based on an unrotated grid. These are the variables `UUC` and `VVC`, which should be selected unless you as a user wishes to do the correction. CaSPAr also converted the u- and v-components into wind speed (`UVC`) and wind direction (`WDC`).
+### Vitesse et direction du vent
+Dans un modèle de prévision météorologique, le vent est traité comme un vecteur à deux composantes. Les gens sont habitués à entendre le vent rapporté par direction sur une boussole (0-360 degrés) et par sa vitesse. La sortie du modèle NWP est basée sur le vecteur de la composante u qui est parallèle à l'axe des x et le vecteur de la composante v qui est parallèle à l'axe des y. Dans les deux cas, les vecteurs et les angles sont mesurés à partir des méridiens de longitude. Tout comme dans les projections cartographiques, une grille de modèle climatique doit être «enroulée» autour d'un géoïde terrestre, ce qui entraîne une distorsion. Afin de minimiser la distorsion, il est courant que la grille lat-lon d'un modèle climatique soit tournée et déformée pour minimiser la distorsion sur la zone d'intérêt. [Le modèle WRF utilise cette approche](https://www.atmos.washington.edu/~ovens/wrfwinds.html). Dans CaSPAr, lorsque vous demandez les composants `UU` et `VV`, il s'agit de la sortie brute du modèle climatique qui suit la philosophie CaSPAr de ne pas modifier les données fournies aux utilisateurs. Cela permet à l'utilisateur d'avoir le contrôle ultime sur les types de transformation qui sont appliqués. Cependant, dans le cas des composantes de vent u et v, CaSPAr fournit également des valeurs corrigées basées sur une grille non tournée. Ce sont les variables `UUC` et `VVC`, qui doivent être sélectionnées sauf si vous, en tant qu'utilisateur, souhaitez effectuer la correction. CaSPAr a également converti les composantes u et v en vitesse du vent (`UVC`) et en direction du vent (`WDC`).
 
-## Specific conventions
-
-Some variables are specified to be at surface level in the variable names (i.e., showing `SFC`; ECCC `IP1=12000`) even though the variables are indeed at higher levels. Those variables are:
-* variables related with wind (`UU`, `VV`, `UV`, `WD`, `UUC`, `VVC`, `UVC`, `WDC`) are at 10m rather than `SFC`
-* variable temperature (`TT`) is at 1.5m rather than `SFC`
-* variable dew point (`TD`) is at 1.5m rather than `SFC`
+## Conventions spécifiques
+Certaines variables sont spécifiées pour être au niveau de la surface dans les noms de variables (c'est-à-dire, montrant `SFC`; ECCC `IP1=12000`) même si les variables sont en effet à des niveaux plus élevés. Ces variables sont :
+* les variables liées au vent (`UU`, `VV`, `UV`, `WD`, `UUC`, `VVC`, `UVC`, `WDC`) sont à 10m plutôt que `SFC`
+* la température variable ('TT') est à 1,5 m plutôt que 'SFC'
+* le point de rosée variable (`TD`) est à 1,5 m plutôt que `SFC`
