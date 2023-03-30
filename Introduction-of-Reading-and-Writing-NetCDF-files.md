@@ -10,13 +10,13 @@ Tools to visualize NetCDF files are, for example, [Panoply](https://www.giss.nas
 For more helpful scripts on NetCDF and shape files also check out the [Candex](https://github.com/ShervanGharari/candex) library developed by <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a> (U of Sask).
 
 Structure of this article:
-1. [Scripts used for examples](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#scripts-used-for-examples)
-2. [Example](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#example)
-3. [Write NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
-4. [Write NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
-5. [Read NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
-6. [Read NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
-7. [Read NetCDF files in R](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
+1. [Scripts used for examples](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#scripts-used-for-examples)
+2. [Example](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#example)
+3. [Write NetCDF files in Matlab or Octave](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
+4. [Write NetCDF files in Python](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
+5. [Read NetCDF files in Matlab or Octave](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
+6. [Read NetCDF files in Python](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
+7. [Read NetCDF files in R](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
 8. [Check NetCDF file against CF-Convention](https://github.com/kckornelsen/CaSPAr_Public/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
 
 
@@ -216,7 +216,7 @@ netcdf.reDef(ncid);
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'Conventions','CF-1.6');
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'License',    'The data were written by me. They are under GPL.');
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'history',    ['Created ',datestr(datetime('now'))]);
-netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'source',     'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).');
+netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'source',     'Written by CaSPAr test script (https://github.com/julemai/CaSPAr).');
 netcdf.endDef(ncid);
 ```
 
@@ -276,7 +276,7 @@ dimid_T = ncid.createDimension('time',None)
 ```
 
 ## Create time variable and its attributes
-Some details on time variables in NetCDF is given in the [Matlab section](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes).
+Some details on time variables in NetCDF is given in the [Matlab section](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes).
 
 The code for setting the time variable in Python is:
 ```python
@@ -295,7 +295,7 @@ time_varid[:] = T_data
 ```
 
 ## Create spatial variables and their attributes
-Details on the spatial variables can be found in the [Matlab section](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes). Just be aware that changes in the setup below (even changing lower to upper case) might lead to the situation that your NetCDF files are not supported by other applications anymore.
+Details on the spatial variables can be found in the [Matlab section](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes). Just be aware that changes in the setup below (even changing lower to upper case) might lead to the situation that your NetCDF files are not supported by other applications anymore.
 
 ```python
 # Variables
@@ -347,7 +347,7 @@ Finally we set some global attributes for the NetCDF file.
 ncid.Conventions = 'CF-1.6'
 ncid.License     = 'The data were written by me. They are under GPL.'
 ncid.history     = 'Created ' + time.ctime(time.time())
-ncid.source      = 'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).'
+ncid.source      = 'Written by CaSPAr test script (https://github.com/julemai/CaSPAr).'
 ```
 
 ## Close NetCDF file
@@ -372,7 +372,7 @@ Global Attributes:
            Conventions = 'CF-1.6'
            License     = 'The data were written by me. They are under GPL.'
            history     = 'Created 24-Oct-2018 10:09:06'
-           source      = 'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).'
+           source      = 'Written by CaSPAr test script (https://github.com/julemai/CaSPAr).'
 Dimensions:
            nlon = 2
            nlat = 4
@@ -506,7 +506,7 @@ root group (NETCDF4 data model, file format HDF5):
     Conventions: CF-1.6
     License: The data were written by me. They are under GPL.
     history: Created Wed Oct 24 13:21:50 2018
-    source: Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).
+    source: Written by CaSPAr test script (https://github.com/julemai/CaSPAr).
     dimensions(sizes): nlon(2), nlat(4), time(3)
     variables(dimensions): int32 time(time), float64 lat(nlon,nlat), float64 lon(nlon,nlat), float64 pre(time,nlon,nlat), float64 grid_ID(nlon,nlat)
     groups:
@@ -598,7 +598,7 @@ File NetCDF_R.nc (NC_FORMAT_NETCDF4):
         Conventions: CF-1.6
         License: The data were written by me. They are under GPL.
         history: Created Fri Jun 21 15:10:36 2019
-        source: Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).
+        source: Written by CaSPAr test script (https://github.com/julemai/CaSPAr).
 ```
 To access the attributes of a variable we can use:
 ```R
