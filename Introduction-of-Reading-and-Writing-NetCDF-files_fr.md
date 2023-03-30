@@ -3,39 +3,40 @@ Veuillez trouver la version anglaise de cette page [ici](https://github.com/jule
 
 
 
-This is an introduction to create NetCDF files with Matlab, Octave, and Python. The emphasize here is on setting dimensions, variables, and attributes such that they fulfil the NetCDF standard called CF convention. Files following this convention are supported by most tools to visualize and perturb NetCDF files.
+Il s'agit d'une introduction à la création de fichiers NetCDF avec Matlab, Octave et Python. L'accent est mis ici sur la définition des dimensions, des variables et des attributs de manière à ce qu'ils respectent la norme NetCDF appelée convention CF. Les fichiers suivant cette convention sont pris en charge par la plupart des outils pour visualiser et perturber les fichiers NetCDF.
 
-Tools to visualize NetCDF files are, for example, [Panoply](https://www.giss.nasa.gov/tools/panoply/) (all OS), [NcView](http://meteora.ucsd.edu/~pierce/ncview_home_page.html) (only UNIX), [QGIS](https://www.qgis.org/en/site/) (all OS), ArcGIS (only Windows). Possibilities to read, write and perturb NetCDF files are Matlab, Octave, Python, Fortran, C, etc. There are also helpful command line toolboxes that allow to change NetCDF files such as CDO and NCO.
+Les outils pour visualiser les fichiers NetCDF sont, par exemple, [Panoply](https://www.giss.nasa.gov/tools/panoply/) (tous les OS), [NcView](http://meteora.ucsd.edu/ ~pierce/ncview_home_page.html) (uniquement UNIX), [QGIS](https://www.qgis.org/en/site/) (tous les systèmes d'exploitation), ArcGIS (uniquement Windows). Les possibilités de lire, d'écrire et de perturber les fichiers NetCDF sont Matlab, Octave, Python, Fortran, C, etc. Il existe également des boîtes à outils de ligne de commande utiles qui permettent de modifier les fichiers NetCDF tels que CDO et NCO.
 
-For more helpful scripts on NetCDF and shape files also check out the [Candex](https://github.com/ShervanGharari/candex) library developed by <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a> (U of Sask).
+Pour des scripts plus utiles sur NetCDF et des fichiers de forme, consultez également la bibliothèque [Candex](https://github.com/ShervanGharari/candex) développée par <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari </a> (Université de Saskatchewan).
 
-Structure of this article:
-1. [Scripts used for examples](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#scripts-used-for-examples)
-2. [Example](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#example)
-3. [Write NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
-4. [Write NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
-5. [Read NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
-6. [Read NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
-7. [Read NetCDF files in R](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
-8. [Check NetCDF file against CF-Convention](https://github.com/kckornelsen/CaSPAr_Public/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
+Structure de cet article :
+1. [Scripts utilisés pour les exemples](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#scripts-used-for-examples)
+2. [Exemple](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#example)
+3. [Écrire des fichiers NetCDF dans Matlab ou Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or- octave)
+4. [Écrire des fichiers NetCDF en Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
+5. [Lire les fichiers NetCDF dans Matlab ou Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or- octave)
+6. [Lire les fichiers NetCDF en Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
+7. [Lire les fichiers NetCDF dans R](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
+8. [Vérifiez le fichier NetCDF par rapport à la convention CF](https://github.com/kckornelsen/CaSPAr_Public/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
 
 
 
-# Scripts used for examples
+# Scripts utilisés pour les exemples
 
-All the scripts that will be used for the examples below are available in the [utility scripts](https://github.com/kckornelsen/CaSPAr_Public/tree/master/utility_scripts). The following sections will explain them step-by-step.
+Tous les scripts qui seront utilisés pour les exemples ci-dessous sont disponibles dans les [scripts utilitaires](https://github.com/kckornelsen/CaSPAr_Public/tree/master/utility_scripts). Les sections suivantes les expliqueront étape par étape.
 
-* write with:
-  * Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>)
-  * Python ([link](https://github.com/kckornelsen/CaSPAr_Public/utility_scripts/write_netcdf/write_python.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>)
-* read with:
-  * Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>)
-  * Python ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>)
-  * R ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>)
+* écrire avec:
+  * Matlab ([lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) ou <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public /master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">télécharger</a>)
+  * Python ([lien](https://github.com/kckornelsen/CaSPAr_Public/utility_scripts/write_netcdf/write_python.m) ou <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts /write_netcdf/write_python.py" download="write_python.py">télécharger</a>)
+* lire avec :
+  * Matlab ([lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) ou <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public /master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">télécharger</a>)
+  * Python ([lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) ou <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public /master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">télécharger</a>)
+  * R ([lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) ou <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public /master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">télécharger</a>)
 
-# Example
 
-Let's assume a field of precipitation data called `pre`. Our domain is `X=4` (columns) by `Y=2` (rows) representing 8 grid cells. The precipitation time series contains `T=3` time points:
+# Exemple
+
+Supposons un champ de données de précipitations appelé `pre`. Notre domaine est `X=4` (colonnes) par `Y=2` (lignes) représentant 8 cellules de grille. La série chronologique des précipitations contient `T=3` points temporels:
 ```
     pre = [ % timestep t=1:  2018-01-01 00:00:00
             [ [ -9999.0, 1.0,     2.0, 1.0 ],
@@ -49,29 +50,29 @@ Let's assume a field of precipitation data called `pre`. Our domain is `X=4` (co
             [ [ -9999.0, 4.0,     4.0, 1.0 ],
               [     1.0, 1.0, -9999.0, 0.0 ] ] ]
 ```
-Apart from the data, in our case `pre`, other related variables can be defined in a NetCDF. As an example, the latitude and longitude of the domains for `pre` can be specified as:
+Outre les données, dans notre cas `pre`, d'autres variables connexes peuvent être définies dans un NetCDF. Par exemple, la latitude et la longitude des domaines pour "pre" peuvent être spécifiées comme suit:
 ```
     lat = [ [ 50.0, 50.0, 50.0, 50.0 ],
             [ 49.0, 49.0, 49.0, 49.0 ] ]
     lon = [ [ -110.0, -109.0, -108.0, -107.0 ],
             [ -110.0, -109.0, -108.0, -107.0 ] ]
 ```
-The latitude and longitude values are not necessarily needed to be in regular format as this example provides.
-Other variable related to cells such as `grid_ID` can be specify in the NetCDF file.
+Les valeurs de latitude et de longitude n'ont pas nécessairement besoin d'être au format normal comme le montre cet exemple.
+D'autres variables liées aux cellules telles que `grid_ID` peuvent être spécifiées dans le fichier NetCDF.
 ```
    grid_ID = [ [ 120.0, 121.0, 125.0, 130.0 ],
                [ 122.0, 124.0, 140.0, 131.0 ] ]
 ```
 
-# Write NetCDF files in Matlab or Octave
-Here we provide a simple script for writing a NetCDF with above mentioned examples. Readers can just copy past the scripts part by part into Matlab Workspace and follow the progress.
+# Écrire des fichiers NetCDF dans Matlab ou Octave
+Ici, nous fournissons un script simple pour écrire un NetCDF avec les exemples mentionnés ci-dessus. Les lecteurs peuvent simplement copier les scripts partie par partie dans Matlab Workspace et suivre la progression.
 
-The commands are all for Matlab but can be used in Octave as well. In Octave you have to replace all `netcdf.<function>` commands to `netcdf_<function>`.
+Les commandes sont toutes pour Matlab mais peuvent également être utilisées dans Octave. Dans Octave, vous devez remplacer toutes les commandes `netcdf.<fonction>` par `netcdf_<fonction>`.
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>. We will now go step-by-step through that script.
+Le script complet est disponible sous [lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) ou <a href="https://raw.githubusercontent.com/ kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">télécharger</a>. Nous allons maintenant parcourir ce script étape par étape.
 
-## Getting started
-First, we need to load some modules and initialize the variables in Matlab/Octave.
+## Commencer
+Tout d'abord, nous devons charger certains modules et initialiser les variables dans Matlab/Octave.
 
 ```Matlab
 close all;
@@ -102,56 +103,56 @@ grid_ID     = [ 120.0, 121.0, 125.0, 130.0 ;
                 122.0, 124.0, 140.0, 131.0 ];
 ```
 
-## Create NetCDF file
-Now we need to create a new NetCDF file:
+## Créer un fichier NetCDF
+Nous devons maintenant créer un nouveau fichier NetCDF :
 ```Matlab
 ncid = netcdf.create('NetCDF_Matlab.nc','NETCDF4');   % Matlab
 ncid = netcdf_create('NetCDF_Octave.nc','NETCDF4');   % Octave
 ```
 
-## Create dimensions
-The next step is to create dimensions which specify the number, and the size of the time variables, spatial variables and all the other variables. In our example, the dimensions are `X=2`, `Y=4`, and `T=3`. Be aware that you have to replace `netcdf.defDim` by `netcdf_defDim` if you use Octave.
+## Créer des cotes
+L'étape suivante consiste à créer des dimensions qui spécifient le nombre et la taille des variables temporelles, des variables spatiales et de toutes les autres variables. Dans notre exemple, les dimensions sont `X=2`, `Y=4` et `T=3`. Sachez que vous devez remplacer `netcdf.defDim` par `netcdf_defDim` si vous utilisez Octave.
 ```Matlab
 dimid_X = netcdf.defDim(ncid,'nlon',2);
 dimid_Y = netcdf.defDim(ncid,'nlat',4);
 dimid_T = netcdf.defDim(ncid,'time',3);
 ```
-Usually the time dimension is set as `unlimited` such that it is easier to append additional data later. An unlimited dimension is created like this (instead of the command above):
+Habituellement, la dimension temporelle est définie sur "illimité", de sorte qu'il est plus facile d'ajouter des données supplémentaires ultérieurement. Une dimension illimitée est créée comme ceci (au lieu de la commande ci-dessus) :
 ```Matlab
 dimid_T = netcdf.defDim(ncid,'time', netcdf.getConstant('NC_UNLIMITED'));
 ```
 
-## Create time variable and its attributes
-The time variable is expressed as a time steps since a starting point of the time. The reference date is specified in the `units` attribute for time following the standard pattern `[seconds/hours/days] since YYYY-MM-DD HH:MM:SS`. There is zero flexibility in setting the units of the time variable. If you make changes in there or decide not to follow this standard, you will have problems to use this NetCDF file in applications. In our example, the time steps are the following:
+## Créer une variable de temps et ses attributs
+La variable de temps est exprimée en pas de temps depuis un point de départ du temps. La date de référence est spécifiée dans l'attribut `units` pour le temps suivant le modèle standard `[secondes/heures/jours] depuis AAAA-MM-JJ HH:MM:SS`. Il n'y a aucune flexibilité dans la définition des unités de la variable de temps. Si vous y apportez des modifications ou décidez de ne pas suivre cette norme, vous aurez des problèmes pour utiliser ce fichier NetCDF dans les applications. Dans notre exemple, les pas de temps sont les suivants :
 ```
 % timestep t=1:  2018-01-01 00:00:00
 % timestep t=2:  2018-01-01 06:00:00
 % timestep t=3:  2018-01-01 18:00:00
 ```
 
-There is an unlimited amount of possibilities to set the time. The following examples are all giving the same results:
+Il existe un nombre illimité de possibilités pour régler l'heure. Les exemples suivants donnent tous les mêmes résultats :
 ```
 hours since 2018-01-01 00:00:00   --> T_data = [    0;      6;     18]
 days  since 2018-01-01 00:00:00   --> T_data = [  0.0;   0.25;   0.75]
 days  since 2017-01-01 00:00:00   --> T_data = [365.0; 365.25; 365.75]
 ```
 
-A good rule otherwise thumb is set the unit such that the time variable will contain only integers. Hence, personally I would prefer the first option but it is up to you.
+Une bonne règle sinon le pouce est réglé sur l'unité de sorte que la variable de temps ne contienne que des entiers. Par conséquent, personnellement, je préférerais la première option, mais c'est à vous de décider.
 
-The code for setting the time variable is:
+Le code pour définir la variable de temps est :
 ```Matlab
-% Variables
+% variables
 time_varid = netcdf.defVar(ncid,'time','NC_INT', dimid_T);
 T_data     = [    0;      6;     18];
 
-% Attributes
+% Les attributs
 netcdf.putAtt(ncid,time_varid ,'long_name','time');
 netcdf.putAtt(ncid,time_varid ,'units','hours since 2018-01-01 00:00:00');
 netcdf.putAtt(ncid,time_varid ,'calendar','gregorian');
 netcdf.putAtt(ncid,time_varid ,'standard_name','time');
 netcdf.putAtt(ncid,time_varid ,'axis','T');
 
-% Write data
+% Écrire des données
 netcdf.endDef(ncid);
 % if dimid_T = netcdf.defDim(ncid,'time',3); is used
 netcdf.putVar(ncid,time_varid,T_data)
@@ -160,14 +161,14 @@ netcdf.putVar(ncid,time_varid,[0],[3],T_data)
 ```
 
 ## Create spatial variables and their attributes
-Here we work on variables which identify the spatial extent of the data. It is good practice to add spatial information to every data you have. Even , for example, streamflow data show be georeferenced since the streamflow garage has a spatial location. In our example the data are for specific latitude and longitude values. The way to encode spatial information in NetCDF is well described in the standard. Similar to time it is highly recommended to use the below described attributes. You are theoretically allowed to set the attributes as you want but it is very likely that these NetCDFs are not supported by various software and programs. The `long_name` attribute is where you can put whatever you want and add all information necessary. You can also add additional attributes if necessary.
+Ici, nous travaillons sur des variables qui identifient l'étendue spatiale des données. Il est recommandé d'ajouter des informations spatiales à toutes les données dont vous disposez. Même , par exemple, les données de débit montrent être géoréférencées puisque le garage de débit a une localisation spatiale. Dans notre exemple, les données correspondent à des valeurs de latitude et de longitude spécifiques. La manière d'encoder les informations spatiales dans NetCDF est bien décrite dans la norme. Comme pour le temps, il est fortement recommandé d'utiliser les attributs décrits ci-dessous. Vous êtes théoriquement autorisé à définir les attributs comme vous le souhaitez, mais il est très probable que ces NetCDF ne soient pas pris en charge par divers logiciels et programmes. L'attribut `long_name` est l'endroit où vous pouvez mettre ce que vous voulez et ajouter toutes les informations nécessaires. Vous pouvez également ajouter des attributs supplémentaires si nécessaire.
 ```Matlab
-% Variables
+% variables
 netcdf.reDef(ncid);
 lat_varid = netcdf.defVar(ncid,'lat','NC_DOUBLE',[dimid_X dimid_Y]);
 lon_varid = netcdf.defVar(ncid,'lon','NC_DOUBLE',[dimid_X dimid_Y]);
 
-% Attributes
+% Les attributs
 netcdf.putAtt(ncid,lat_varid,'long_name',    'latitude');
 netcdf.putAtt(ncid,lon_varid,'long_name',    'longitude');
 netcdf.putAtt(ncid,lat_varid,'units',        'degrees_north');
@@ -175,27 +176,28 @@ netcdf.putAtt(ncid,lon_varid,'units',        'degrees_east');
 netcdf.putAtt(ncid,lat_varid,'standard_name','latitude');
 netcdf.putAtt(ncid,lon_varid,'standard_name','longitude');
 
-% Write data
+% Écrire des données
 netcdf.endDef(ncid);
 netcdf.putVar(ncid,lat_varid,lat_data)
 netcdf.putVar(ncid,lon_varid,lon_data)
 ```
 
-## Create all other variables
-The next step is to form the variables one by one using all the dimensions specified in previous step. Creating variables consists of three steps:
-1. create the variable structure with dimensions,
-2. set attributes and metadata for a variable (good practice is to set at least the attributes `long_name` and `units`), and
-3. set actual variable values.
+## Créer toutes les autres variables
+L'étape suivante consiste à former les variables une par une en utilisant toutes les dimensions spécifiées à l'étape précédente. La création de variables comprend trois étapes :
+1. créer la structure variable avec des dimensions,
+2. définir les attributs et les métadonnées d'une variable (la bonne pratique consiste à définir au moins les attributs `long_name` et `units`), et
+3. définir les valeurs réelles des variables.
 
-For our case we have only have the two variable `pre(x,y,t)` and `grid_ID(x,y)`.
+Pour notre cas, nous n'avons que les deux variables `pre(x,y,t)` et
+`grid_ID(x,y)`.
 
 ```Matlab
-% Variable
+% variables
 netcdf.reDef(ncid);
 pre_varid     = netcdf.defVar(ncid,'pre',    'NC_DOUBLE',[dimid_X dimid_Y dimid_T]);
 grid_ID_varid = netcdf.defVar(ncid,'grid_ID','NC_DOUBLE',[dimid_X dimid_Y]);
 
-% Attributes
+% Les attributs
 netcdf.putAtt(ncid,pre_varid,      'long_name',  'Precipitation');
 netcdf.putAtt(ncid,grid_ID_varid,  'long_name',  'Grid ID (numbering grid cells from 1 to N)');
 netcdf.putAtt(ncid,pre_varid,      'units',      'mm');
@@ -203,14 +205,14 @@ netcdf.putAtt(ncid,grid_ID_varid,  'units',      '1');
 netcdf.putAtt(ncid,pre_varid,      'coordinates','lon lat');
 netcdf.putAtt(ncid,grid_ID_varid,  'coordinates','lon lat');
 
-% Write data
+% Écrire des données
 netcdf.endDef(ncid);
 netcdf.putVar(ncid,pre_varid,    pre)
 netcdf.putVar(ncid,grid_ID_varid,grid_ID)
 ```
 
-## Set global attributes
-Finally we set some global attributes for the NetCDF file.
+## Définir les attributs globaux
+Enfin, nous définissons des attributs globaux pour le fichier NetCDF.
 ```Matlab
 netcdf.reDef(ncid);
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'Conventions','CF-1.6');
@@ -220,24 +222,24 @@ netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'source',     'Written by CaS
 netcdf.endDef(ncid);
 ```
 
-## Close NetCDF file
-To make sure that all the changes are properly saved into the NetCDF file one can close writing the files:
+## Fermer le fichier NetCDF
+Pour vous assurer que toutes les modifications sont correctement enregistrées dans le fichier NetCDF, vous pouvez fermer l'écriture des fichiers :
 ```Matlab
 netcdf.close(ncid)
 ```
 
-# Write NetCDF files in Python
+# Écrire des fichiers NetCDF en Python
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>. We will now go step-by-step through that script.
+Le script complet est disponible sous [lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_python.py) ou <a href="https://raw.githubusercontent.com/ kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">télécharger</a>. Nous allons maintenant parcourir ce script étape par étape.
 
-## Getting started
-Load the needed packages first:
+## Commencer
+Chargez d'abord les packages nécessaires :
 ```python
 import netCDF4 as nc4            # to work with netCDFs
 import numpy   as np             # to perform numerics
 import time
 ```
-We then prepare the data. The defined values are just for the purpose of demonstration. You might get them as model output or read them from another file:
+Nous préparons ensuite les données. Les valeurs définies sont juste à des fins de démonstration. Vous pouvez les obtenir en sortie de modèle ou les lire à partir d'un autre fichier :
 ```python
 pre      = np.array([ [ [ -9999.0, 1.0,     2.0, 1.0 ],
                         [     1.0, 1.0,     0.0, 0.0 ] ],
@@ -256,53 +258,52 @@ grid_ID  = np.array(  [ [ 120.0, 121.0, 125.0, 130.0 ],
 
 T_data  = np.array(     [ 0,6,18 ])
 ```
-## Create NetCDF file
-Now we need to create a new NetCDF file:
+## Créer un fichier NetCDF
+Nous devons maintenant créer un nouveau fichier NetCDF :
 ```python
 ncid = nc4.Dataset("NetCDF_Python.nc", "w", format="NETCDF4")
 ```
 
-## Create dimensions
-The next step is to create dimensions which specify the number, and the size of the time variables, spatial variables and all the other variables. In our example, the dimensions are `X=2`, `Y=4`, and `T=3`.
+## Créer des cotes
+L'étape suivante consiste à créer des dimensions qui spécifient le nombre et la taille des variables temporelles, des variables spatiales et de toutes les autres variables. Dans notre exemple, les dimensions sont `X=2`, `Y=4` et `T=3`.
 ```python
 dimid_X = ncid.createDimension('nlon',2)
 dimid_Y = ncid.createDimension('nlat',4)
 dimid_T = ncid.createDimension('time',3)
 ```
 
-Usually the time dimension is set as `unlimited` such that it is easier to append additional data later. An unlimited dimension is created like this (instead of the command above):
+Habituellement, la dimension temporelle est définie sur "illimité", de sorte qu'il est plus facile d'ajouter des données supplémentaires ultérieurement. Une dimension illimitée est créée comme ceci (au lieu de la commande ci-dessus) :
 ```python
 dimid_T = ncid.createDimension('time',None)
 ```
 
-## Create time variable and its attributes
-Some details on time variables in NetCDF is given in the [Matlab section](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes).
+## Créer une variable de temps et ses attributs
+Quelques détails sur les variables de temps dans NetCDF sont donnés dans la [section Matlab](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and- ses-attributs).
 
-The code for setting the time variable in Python is:
+Le code pour définir la variable de temps en Python est :
 ```python
-# Variables
+# variables
 time_varid = ncid.createVariable('time','i4',('time',),zlib=True)
 
-# Attributes
+# Les attributs
 time_varid.long_name     = 'time'
 time_varid.units         = 'hours since 2018-01-01 00:00:00'
 time_varid.calendar      = 'gregorian'
 time_varid.standard_name = 'time'
 time_varid.axis          = 'T'
 
-# Write data
+# Écrire des données
 time_varid[:] = T_data
 ```
 
-## Create spatial variables and their attributes
-Details on the spatial variables can be found in the [Matlab section](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes). Just be aware that changes in the setup below (even changing lower to upper case) might lead to the situation that your NetCDF files are not supported by other applications anymore.
-
+## Créer des variables spatiales et leurs attributs
+Des détails sur les variables spatiales peuvent être trouvés dans la [section Matlab](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its -les attributs). Sachez simplement que les modifications apportées à la configuration ci-dessous (même le changement des minuscules aux majuscules) peuvent entraîner la situation dans laquelle vos fichiers NetCDF ne sont plus pris en charge par d'autres applications.
 ```python
-# Variables
+# variables
 lat_varid = ncid.createVariable('lat','f8',('nlon','nlat',),zlib=True)
 lon_varid = ncid.createVariable('lon','f8',('nlon','nlat',),zlib=True)
 
-# Attributes
+# Les attributs
 lat_varid.long_name      = 'latitude'
 lon_varid.long_name      = 'longitude'
 lat_varid.units          = 'degrees_north'
@@ -310,25 +311,25 @@ lon_varid.units          = 'degrees_east'
 lat_varid.standard_name  = 'latitude'
 lon_varid.standard_name  = 'longitude'
 
-# Write data
+# Écrire des données
 lat_varid[:] = lat_data
 lon_varid[:] = lon_data
 ```
 
-## Create all other variables
-Finally, we can create the other variables (here `grid_ID(x,y)` and `pre(time,x,y)`). Creating variables consists of three steps:
-1. create the variable structure with dimensions,
-2. set attributes and metadata for a variable (good practice is to set at least the attributes `long_name` and `units`), and
-3. set actual variable values.
+## Créer toutes les autres variables
+Enfin, nous pouvons créer les autres variables (ici `grid_ID(x,y)` et `pre(time,x,y)`). La création de variables comprend trois étapes :
+1. créer la structure variable avec des dimensions,
+2. définir les attributs et les métadonnées d'une variable (la bonne pratique consiste à définir au moins les attributs `long_name` et `units`), et
+3. définir les valeurs réelles des variables.
 
-The `zlib` attribute turns on the NetCDF internal file compression and results in much smaller files than without the attribute. `netcdf.defVarDeflate` is similar to `zlib` in Matlab.
+L'attribut `zlib` active la compression de fichier interne NetCDF et produit des fichiers beaucoup plus petits que sans l'attribut. `netcdf.defVarDeflate` est similaire à `zlib` dans Matlab.
 
 ```python
-# Variable
+# variable
 pre_varid     = ncid.createVariable('pre',    'f8',('time','nlon','nlat',),zlib=True)
 grid_ID_varid = ncid.createVariable('grid_ID','f8',(       'nlon','nlat',),zlib=True)
 
-# Attributes
+# Les attributs
 pre_varid.long_name       = 'Precipitation'
 grid_ID_varid.long_name   = 'Grid ID (numbering grid cells from 1 to N)'
 pre_varid.units           = 'mm'
@@ -336,13 +337,13 @@ grid_ID_varid.units       = '1'
 pre_varid.coordinates     = 'lon lat'
 grid_ID_varid.coordinates = 'lon lat'
 
-# Write data
+# Écrire des données
 pre_varid[:]     = pre
 grid_ID_varid[:] = grid_ID
 ```
 
-## Set global attributes
-Finally we set some global attributes for the NetCDF file.
+## Définir les attributs globaux
+Enfin, nous définissons des attributs globaux pour le fichier NetCDF.
 ```Python
 ncid.Conventions = 'CF-1.6'
 ncid.License     = 'The data were written by me. They are under GPL.'
@@ -350,21 +351,21 @@ ncid.history     = 'Created ' + time.ctime(time.time())
 ncid.source      = 'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).'
 ```
 
-## Close NetCDF file
+## Fermer le fichier NetCDF
 ```python
 ncid.close()
 ```
 
-# Read NetCDF files in Matlab or Octave
+# Lire les fichiers NetCDF dans Matlab ou Octave
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>. We will now go step-by-step through that script.
+Le script complet est disponible sous [lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) ou <a href="https://raw.githubusercontent.com/ kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">télécharger</a>. Nous allons maintenant parcourir ce script étape par étape.
 
-## Read variables
-To read a NetCDF file in Matlab or Octave, firstly, we should find out the NetCDF variables and their attribute. To do so we can use the command `ncdisp` for the NetCDF file that we created (it can be any NetCDF file):
+## Lire les variables
+Pour lire un fichier NetCDF dans Matlab ou Octave, il faut d'abord connaître les variables NetCDF et leur attribut. Pour ce faire, nous pouvons utiliser la commande `ncdisp` pour le fichier NetCDF que nous avons créé (il peut s'agir de n'importe quel fichier NetCDF) :
 ```matlab
 ncdisp('NetCDF_Matlab.nc'); % in Matlab and Octave
 ```
-The function returns the global attributes, dimensions, variables, and their attributes as follow:
+La fonction renvoie les attributs globaux, les dimensions, les variables et leurs attributs comme suit :
 ```
 Format:
            netcdf4
@@ -421,23 +422,23 @@ Variables:
                        units       = '1'
                        coordinates = 'lon lat'
 ```
-As you can see this NetCDF has four varibales `pre`, `lat`, `lon` and `grid_ID` which are defined in the beginign of the example described in the beginning of this page.
-To read one of the varibale we use `ncread`:
+Comme vous pouvez le voir, ce NetCDF a quatre variables `pre`, `lat`, `lon` et `grid_ID` qui sont définies au début de l'exemple décrit au début de cette page.
+Pour lire l'une des variables, nous utilisons `ncread` :
 ```matlab
 lat = ncread('NetCDF_Matlab.nc','lat') % in Matlab and Octave
 ```
-This should return:
+Cela devrait retourner :
 ```
 lat =
 
     50    50    50    50
     49    49    49    49
 ```
-The NetCDF format allows the user to read a particular part of the NetCDF file without reading the entire variable. As an example lets say we would like to have the variable `pre` for the `lat=50.0` and `lon=-108.0` for all the time steps. Firstly, we should find the location of the desired `lat` and `lon`. This location in Matlab is `[1 3]`. To read the variable then we can use the `ncread`:
+Le format NetCDF permet à l'utilisateur de lire une partie particulière du fichier NetCDF sans lire la variable entière. Par exemple, disons que nous aimerions avoir la variable `pre` pour le `lat=50.0` et `lon=-108.0` pour tous les pas de temps. Tout d'abord, nous devons trouver l'emplacement des `lat` et `lon` souhaités. Cet emplacement dans Matlab est `[1 3]`. Pour lire la variable, nous pouvons utiliser le `ncread` :
 ```matlab
 pre_lat_lon = ncread('NetCDF_Matlab.nc','pre',[1 3 1],[1 1 3]);
 ```
-in which `[1 3 1]` is the index where `ncread` start reading and `[1 1 3]` is the steps of the reading meaning that the the function will read one step in `lat` (the same `lat`), one `lon` (the same `lon`) and three steps in `time`. This result in:
+dans lequel `[1 3 1]` est l'index où `ncread` commence la lecture et `[1 1 3]` est les étapes de la lecture, ce qui signifie que la fonction lira une étape dans `lat` (le même `lat `), un `lon` (le même `lon`) et trois étapes en `temps`. Cela se traduit par :
 ```
 pre_lat_lon(:,:,1) =
 
@@ -453,11 +454,11 @@ pre_lat_lon(:,:,3) =
 
      4
 ```
-which can be converted into an array by the `squeeze` function:
+qui peut être converti en tableau par la fonction `squeeze` :
 ```
 pre_lat_lon_time_series = squeeze (pre_lat_lon)
 ```
-which results in:
+qui se traduit par :
 ```
 pre_lat_lon_time_series =
 
@@ -465,19 +466,19 @@ pre_lat_lon_time_series =
      0
      4
 ```
-## Read time
-In Matlab time is read similar to other variables described above. To read the time we can use:
+## Temps de lecture
+Dans Matlab, le temps est lu de la même manière que les autres variables décrites ci-dessus. Pour lire l'heure on peut utiliser :
 ```matlab
 time = ncread('NetCDF_Matlab.nc','time');
 ```
-This function give back the minutes, hours, days from the start of the time described in the NetCDF file. Once can find the start of the time in the NetCDF file by looking into the `time` variable attributes. In our example the time increments are in hours and the hour `0` is defined as `2018-01-01 00:00:00`. To have all the time steps in a vector format one can write the following:
+Cette fonction restitue les minutes, heures, jours depuis le début du temps décrit dans le fichier NetCDF. Once peut trouver le début de l'heure dans le fichier NetCDF en examinant les attributs de la variable `time`. Dans notre exemple, les incréments de temps sont en heures et l'heure "0" est définie comme "2018-01-01 00:00:00". Pour avoir tous les pas de temps dans un format vectoriel on peut écrire :
 ```matlab
 start_time = [2018 1 1 0 0 0]; % defining [year month day hour minute second]
 date_num = datenum(start_time); % changing the start_time to days from [1 1 1 0 0 0]
 date_all_num = date_num + double(time)./24; % hours to days
 date_all_vec = datevec (date_all_num)
 ```
-this should result in:
+cela devrait se traduire par :
 ```
 date_all_vec =
 
@@ -486,12 +487,12 @@ date_all_vec =
         2018           1           1          18           0           0
 ```
 
-# Read NetCDF files in Python
+# Lire les fichiers NetCDF en Python
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>. We will now go step-by-step through that script.
+Le script complet est disponible sous [lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) ou <a href="https://raw.githubusercontent.com/ kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">télécharger</a>. Nous allons maintenant parcourir ce script étape par étape.
 
-## Read variables
-To read a NetCDF file in Python we can use the following commands (we make sure that the necessary packages are loaded):
+## Lire les variables
+Pour lire un fichier NetCDF en Python, nous pouvons utiliser les commandes suivantes (nous nous assurons que les packages nécessaires sont chargés) :
 ```python
 import netCDF4 as nc4            # to work with netCDFs
 import numpy   as np             # to perform numerics
@@ -499,7 +500,7 @@ import time
 ncid = nc4.Dataset('NetCDF_Python.nc', 'r')
 print(ncid)
 ```
-the command return back the general attributes plus the general information on the variables.
+la commande renvoie les attributs généraux ainsi que les informations générales sur les variables.
 ```
 <class 'netCDF4._netCDF4.Dataset'>
 root group (NETCDF4 data model, file format HDF5):
@@ -511,11 +512,11 @@ root group (NETCDF4 data model, file format HDF5):
     variables(dimensions): int32 time(time), float64 lat(nlon,nlat), float64 lon(nlon,nlat), float64 pre(time,nlon,nlat), float64 grid_ID(nlon,nlat)
     groups:
 ```
-To access the attributes of a variable we can use:
+Pour accéder aux attributs d'une variable nous pouvons utiliser :
 ```python
 print(ncid.variables['lat'])
 ```
-which returns:
+qui renvoie :
 ```
 <class 'netCDF4._netCDF4.Variable'>
 float64 lat(nlon, nlat)
@@ -526,43 +527,43 @@ unlimited dimensions:
 current shape = (2, 4)
 filling on, default _FillValue of 9.969209968386869e+36 used
 ```
-To read the variable `lat` we can add a `[:]` to the end of the above mentioned command:
+Pour lire la variable `lat`, nous pouvons ajouter un `[:]` à la fin de la commande mentionnée ci-dessus :
 ```python
 lat = ncid.variables['lat'][:]
 print(lat)
 ```
-which returns
+qui revient
 ```
 [[50. 50. 50. 50.]
  [49. 49. 49. 49.]]
 ```
-As the NetCDF format allows the user to read a particular part of the NetCDF file without reading the entire variable and similar to the above mentioned example for Matlab, here we read the vairbale `pre` for the `lat=50.0` and `lon=-108.0` for all the time steps. Firstly, we should find the location of the desired `lat` and `lon`. This location in Python is `[0 2]`. Please notice that the indexing for Python start from `0` on contrary to Matlab which starts from `1`. To read the variable then we can use the `ncid.variables[]`:
+Comme le format NetCDF permet à l'utilisateur de lire une partie particulière du fichier NetCDF sans lire la variable entière et similaire à l'exemple mentionné ci-dessus pour Matlab, nous lisons ici le vairbale `pre` pour le `lat=50.0` et `lon= -108.0` pour tous les pas de temps. Tout d'abord, nous devons trouver l'emplacement des `lat` et `lon` souhaités. Cet emplacement dans Python est `[0 2]`. Veuillez noter que l'indexation pour Python commence à partir de `0` contrairement à Matlab qui commence à partir de `1`. Pour lire la variable, nous pouvons utiliser le `ncid.variables[]` :
 ```python
 pre_lat_lon = ncid.variables['pre'][:, 0, 2]
 print(pre_lat_lon)
 ```
-which returns:
+qui renvoie :
 ```
 [2. 0. 4.]
 ```
-The colon `:` in the first dimension of `[:, 0, 2]` indicates that we want to read the entire time steps. `0` is the index for the `lat` and `2` is the index of the `lon`.
+Les deux-points `:` dans la première dimension de `[:, 0, 2]` indiquent que nous voulons lire les pas de temps entiers. '0' est l'index du 'lat' et '2' est l'index du 'lon'.
 
 
 
 
 
-# Read NetCDF files in R
+# Lire les fichiers NetCDF dans R
 
-The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>. We will now go step-by-step through that script.
+Le script complet est disponible sous [lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) ou <a href="https://raw.githubusercontent.com/ kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">télécharger</a>. Nous allons maintenant parcourir ce script étape par étape.
 
-## Read variables
-To read a NetCDF file in R we can use the following commands (we make sure that the necessary packages are loaded):
+## Lire les variables
+Pour lire un fichier NetCDF dans R, nous pouvons utiliser les commandes suivantes (nous nous assurons que les packages nécessaires sont chargés) :
 ```R
 library(ncdf4)                   # to work with netCDFs
 ncin <- nc_open("NetCDF_R.nc")   # open file
 ncid                             # view header (no data!)
 ```
-the command return back the general attributes plus the general information on the variables.
+la commande renvoie les attributs généraux ainsi que les informations générales sur les variables.
 ```R
 File NetCDF_R.nc (NC_FORMAT_NETCDF4):
 
@@ -600,11 +601,11 @@ File NetCDF_R.nc (NC_FORMAT_NETCDF4):
         history: Created Fri Jun 21 15:10:36 2019
         source: Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).
 ```
-To access the attributes of a variable we can use:
+Pour accéder aux attributs d'une variable nous pouvons utiliser :
 ```R
 ncatt_get(ncin,"lat")
 ```
-which returns:
+qui renvoie :
 ```R
 $long_name
 [1] "latitude"
@@ -615,12 +616,12 @@ $units
 $standard_name
 [1] "latitude"
 ```
-To read the variable `lat` we can use the command:
+Pour lire la variable `lat` nous pouvons utiliser la commande :
 ```R
 lat = ncvar_get(ncin,"lat")
 lat
 ```
-which returns
+qui renvoie :
 ```R
      [,1] [,2]
 [1,]   50   49
@@ -628,16 +629,16 @@ which returns
 [3,]   50   49
 [4,]   50   49
 ```
-As the NetCDF format allows the user to read a particular part of the NetCDF file without reading the entire variable and similar to the above mentioned example for Matlab, here we read the variable `pre` for the `lat=50.0` and `lon=-108.0` for all the time steps. Firstly, we should find the location of the desired `lat` and `lon`. This location in Python is `[3,1]`. Please notice that the indexing for R start from 1 on contrary to Python which starts from 0. To read the variable then we can use the `ncvar_get()`:
+Comme le format NetCDF permet à l'utilisateur de lire une partie particulière du fichier NetCDF sans lire la variable entière et similaire à l'exemple mentionné ci-dessus pour Matlab, nous lisons ici la variable `pre` pour le `lat=50.0` et `lon= -108.0` pour tous les pas de temps. Tout d'abord, nous devons trouver l'emplacement des `lat` et `lon` souhaités. Cet emplacement en Python est `[3,1]`. Veuillez noter que l'indexation pour R commence à partir de 1 contrairement à Python qui commence à partir de 0. Pour lire la variable, nous pouvons utiliser le `ncvar_get()` :
 ```R
 pre_lat_lon = ncvar_get(ncin,"pre")[3, 1, ]
 pre_lat_lon
 ```
-which returns:
+qui renvoie :
 ```R
 [1] 2 0 4
 ```
-The blank in the third dimension of `[3, 1, ]` indicates that we want to read the entire time steps. `1` is the index for the `lat` and `3` is the index of the `lon`.
+Le blanc dans la troisième dimension de `[3, 1, ]` indique que nous voulons lire les pas de temps entiers. '1' est l'index du 'lat' et '3' est l'index du 'lon'.
 
-# Check NetCDF file against CF-Convention
-To check whether or not a written NetCDF file follows the Climate and Forecasts (CF) Metadata Convention, one can go to this [website](http://puma.nerc.ac.uk/cgi-bin/cf-checker.pl) upload the NetCDF file and check the errors and warnings.
+# Vérifiez le fichier NetCDF par rapport à la convention CF
+Pour vérifier si un fichier NetCDF écrit respecte ou non la convention de métadonnées sur le climat et les prévisions (CF), vous pouvez consulter ce [site Web] (http://puma.nerc.ac.uk/cgi-bin/cf-checker.pl ) téléchargez le fichier NetCDF et vérifiez les erreurs et les avertissements.
