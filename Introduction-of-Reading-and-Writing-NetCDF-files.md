@@ -1,5 +1,5 @@
-Please find the French version of this page [here](Introduction-of-Reading-and-Writing-NetCDF-files_fr.md). <br>
-Veuillez trouver la version française de cette page [ici](Introduction-of-Reading-and-Writing-NetCDF-files_fr.md).
+Please find the French version of this page [here](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr). <br>
+Veuillez trouver la version française de cette page [ici](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files_fr).
 
 
 

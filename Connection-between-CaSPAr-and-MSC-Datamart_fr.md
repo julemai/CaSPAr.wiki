@@ -1,5 +1,5 @@
-Please find the English version of this page [here](Connection-between-CaSPAr-and-MSC-Datamart.md). <br>
-Veuillez trouver la version anglaise de cette page [ici](Connection-between-CaSPAr-and-MSC-Datamart.md).
+Please find the English version of this page [here](https://github.com/julemai/CaSPAr/wiki/Connection-between-CaSPAr-and-MSC-Datamart). <br>
+Veuillez trouver la version anglaise de cette page [ici](https://github.com/julemai/CaSPAr/wiki/Connection-between-CaSPAr-and-MSC-Datamart).
 
 
 

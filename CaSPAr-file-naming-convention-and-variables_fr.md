@@ -1,5 +1,5 @@
-Please find the English version of this page [here](CaSPAr-file-naming-convention-and-variables.md). <br>
-Veuillez trouver la version anglaise de cette page [ici](CaSPAr-file-naming-convention-and-variables.md).
+Please find the English version of this page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables). <br>
+Veuillez trouver la version anglaise de cette page [ici](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
 
 # File naming convention
 Each file downloaded has a common file naming convention for convenience.

@@ -1,5 +1,5 @@
-Please find the French version of this page [here](Connection-between-CaSPAr-and-MSC-Datamart_fr.md). <br>
-Veuillez trouver la version française de cette page [ici](Connection-between-CaSPAr-and-MSC-Datamart_fr.md).
+Please find the French version of this page [here](https://github.com/julemai/CaSPAr/wiki/Connection-between-CaSPAr-and-MSC-Datamart_fr). <br>
+Veuillez trouver la version française de cette page [ici](https://github.com/julemai/CaSPAr/wiki/Connection-between-CaSPAr-and-MSC-Datamart_fr).
 
 
 While CaSPAr archives forecasts issued 7 days or longer ago, the operational forecasts are distributed through [MSC Datamart](https://eccc-msc.github.io/open-data/msc-datamart/readme_en/) as flat files (no temporal or spatial cropping).

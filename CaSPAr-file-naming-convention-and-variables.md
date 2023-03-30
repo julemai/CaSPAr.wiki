@@ -1,5 +1,5 @@
-Please find the French version of this page [here](CaSPAr-file-naming-convention-and-variables_fr.md). <br>
-Veuillez trouver la version française de cette page [ici](CaSPAr-file-naming-convention-and-variables_fr.md).
+Please find the French version of this page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables_fr). <br>
+Veuillez trouver la version française de cette page [ici](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables_fr).
 
 
 # File naming convention

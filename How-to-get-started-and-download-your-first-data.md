@@ -1,5 +1,5 @@
-Please find the French version of this page [here](How-to-get-started-and-download-your-first-data_fr.md). <br>
-Veuillez trouver la version française de cette page [ici](How-to-get-started-and-download-your-first-data_fr.md).
+Please find the French version of this page [here](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data_fr). <br>
+Veuillez trouver la version française de cette page [ici](https://github.com/julemai/CaSPAr/wiki/How-to-get-started-and-download-your-first-data_fr).
 
 
 

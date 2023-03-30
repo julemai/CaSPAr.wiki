@@ -1,5 +1,5 @@
-Please find the French version of this page [here](Available-products_fr.md). <br>
-Veuillez trouver la version française de cette page [ici](Available-products_fr.md).
+Please find the French version of this page [here](https://github.com/julemai/CaSPAr/wiki/Available-products_fr). <br>
+Veuillez trouver la version française de cette page [ici](https://github.com/julemai/CaSPAr/wiki/Available-products_fr).
 
 ## Available products: The spatial coverage and what the abbreviations mean
 
