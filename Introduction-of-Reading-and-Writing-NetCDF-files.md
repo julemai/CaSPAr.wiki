@@ -10,15 +10,14 @@ Tools to visualize NetCDF files are, for example, [Panoply](https://www.giss.nas
 For more helpful scripts on NetCDF and shape files also check out the [Candex](https://github.com/ShervanGharari/candex) library developed by <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a> (U of Sask).
 
 Structure of this article:
-1. [Scripts used for examples](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#scripts-used-for-examples)
-2. [Example](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#example)
-3. [Write NetCDF files in Matlab or Octave](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
-4. [Write NetCDF files in Python](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
-5. [Read NetCDF files in Matlab or Octave](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
-6. [Read NetCDF files in Python](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
-7. [Read NetCDF files in R](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
+1. [Scripts used for examples](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#scripts-used-for-examples)
+2. [Example](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#example)
+3. [Write NetCDF files in Matlab or Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
+4. [Write NetCDF files in Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#write-netcdf-files-in-python)
+5. [Read NetCDF files in Matlab or Octave](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
+6. [Read NetCDF files in Python](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#read-netcdf-files-in-python)
+7. [Read NetCDF files in R](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#read-netcdf-files-in-R)
 8. [Check NetCDF file against CF-Convention](https://github.com/julemai/CaSPAr/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
-
 
 
 # Scripts used for examples
@@ -276,7 +275,7 @@ dimid_T = ncid.createDimension('time',None)
 ```
 
 ## Create time variable and its attributes
-Some details on time variables in NetCDF is given in the [Matlab section](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes).
+Some details on time variables in NetCDF is given in the [Matlab section](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#create-time-variable-and-its-attributes).
 
 The code for setting the time variable in Python is:
 ```python
@@ -295,7 +294,7 @@ time_varid[:] = T_data
 ```
 
 ## Create spatial variables and their attributes
-Details on the spatial variables can be found in the [Matlab section](https://github.com/julemai/CaSPAr/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes). Just be aware that changes in the setup below (even changing lower to upper case) might lead to the situation that your NetCDF files are not supported by other applications anymore.
+Details on the spatial variables can be found in the [Matlab section](https://github.com/julemai/CaSPAr/wiki/Introduction-of-Reading-and-Writing-NetCDF-files#create-time-variable-and-its-attributes). Just be aware that changes in the setup below (even changing lower to upper case) might lead to the situation that your NetCDF files are not supported by other applications anymore.
 
 ```python
 # Variables
