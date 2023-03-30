@@ -5,16 +5,16 @@ Veuillez trouver la version anglaise de cette page [ici](https://github.com/jule
 
 Il s'agit d'une introduction à la création de fichiers NetCDF avec Matlab, Octave et Python. L'accent est mis ici sur la définition des dimensions, des variables et des attributs de manière à ce qu'ils respectent la norme NetCDF appelée convention CF. Les fichiers suivant cette convention sont pris en charge par la plupart des outils pour visualiser et perturber les fichiers NetCDF.
 
-Les outils pour visualiser les fichiers NetCDF sont, par exemple, [Panoply](https://www.giss.nasa.gov/tools/panoply/) (tous les OS), [NcView](http://meteora.ucsd.edu/ ~pierce/ncview_home_page.html) (uniquement UNIX), [QGIS](https://www.qgis.org/en/site/) (tous les systèmes d'exploitation), ArcGIS (uniquement Windows). Les possibilités de lire, d'écrire et de perturber les fichiers NetCDF sont Matlab, Octave, Python, Fortran, C, etc. Il existe également des boîtes à outils de ligne de commande utiles qui permettent de modifier les fichiers NetCDF tels que CDO et NCO.
+Les outils pour visualiser les fichiers NetCDF sont, par exemple, [Panoply](https://www.giss.nasa.gov/tools/panoply/) (tous les OS), [NcView](http://meteora.ucsd.edu/~pierce/ncview_home_page.html) (uniquement UNIX), [QGIS](https://www.qgis.org/en/site/) (tous les systèmes d'exploitation), ArcGIS (uniquement Windows). Les possibilités de lire, d'écrire et de perturber les fichiers NetCDF sont Matlab, Octave, Python, Fortran, C, etc. Il existe également des boîtes à outils de ligne de commande utiles qui permettent de modifier les fichiers NetCDF tels que CDO et NCO.
 
 Pour des scripts plus utiles sur NetCDF et des fichiers de forme, consultez également la bibliothèque [Candex](https://github.com/ShervanGharari/candex) développée par <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari </a> (Université de Saskatchewan).
 
 Structure de cet article :
 1. [Scripts utilisés pour les exemples](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#scripts-used-for-examples)
 2. [Exemple](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#example)
-3. [Écrire des fichiers NetCDF dans Matlab ou Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or- octave)
+3. [Écrire des fichiers NetCDF dans Matlab ou Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
 4. [Écrire des fichiers NetCDF en Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
-5. [Lire les fichiers NetCDF dans Matlab ou Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or- octave)
+5. [Lire les fichiers NetCDF dans Matlab ou Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
 6. [Lire les fichiers NetCDF en Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
 7. [Lire les fichiers NetCDF dans R](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
 8. [Vérifiez le fichier NetCDF par rapport à la convention CF](https://github.com/kckornelsen/CaSPAr_Public/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
@@ -278,7 +278,7 @@ dimid_T = ncid.createDimension('time',None)
 ```
 
 ## Créer une variable de temps et ses attributs
-Quelques détails sur les variables de temps dans NetCDF sont donnés dans la [section Matlab](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and- ses-attributs).
+Quelques détails sur les variables de temps dans NetCDF sont donnés dans la [section Matlab](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributs).
 
 Le code pour définir la variable de temps en Python est :
 ```python
@@ -297,7 +297,7 @@ time_varid[:] = T_data
 ```
 
 ## Créer des variables spatiales et leurs attributs
-Des détails sur les variables spatiales peuvent être trouvés dans la [section Matlab](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its -les attributs). Sachez simplement que les modifications apportées à la configuration ci-dessous (même le changement des minuscules aux majuscules) peuvent entraîner la situation dans laquelle vos fichiers NetCDF ne sont plus pris en charge par d'autres applications.
+Des détails sur les variables spatiales peuvent être trouvés dans la [section Matlab](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributs). Sachez simplement que les modifications apportées à la configuration ci-dessous (même le changement des minuscules aux majuscules) peuvent entraîner la situation dans laquelle vos fichiers NetCDF ne sont plus pris en charge par d'autres applications.
 ```python
 # variables
 lat_varid = ncid.createVariable('lat','f8',('nlon','nlat',),zlib=True)
@@ -358,7 +358,7 @@ ncid.close()
 
 # Lire les fichiers NetCDF dans Matlab ou Octave
 
-Le script complet est disponible sous [lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) ou <a href="https://raw.githubusercontent.com/ kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">télécharger</a>. Nous allons maintenant parcourir ce script étape par étape.
+Le script complet est disponible sous [lien](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) ou <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">télécharger</a>. Nous allons maintenant parcourir ce script étape par étape.
 
 ## Lire les variables
 Pour lire un fichier NetCDF dans Matlab ou Octave, il faut d'abord connaître les variables NetCDF et leur attribut. Pour ce faire, nous pouvons utiliser la commande `ncdisp` pour le fichier NetCDF que nous avons créé (il peut s'agir de n'importe quel fichier NetCDF) :
