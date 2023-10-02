@@ -16,6 +16,9 @@ The naming convention for ensemble products is the same except all ensembles are
 ## General information
 
 ### Time step availability
+
+All dates and times are in UTC.
+
 Each CaSPAr data product can have several variables associated with it. Each of these variables are used in the ECCC modelling process and are sometimes only available during specific forecast horizons. Most variables are available at all forecast horizons. Some variables are used to initialize the forecast and are only available at the very first time step, usually `T=0`. In other cases a variable may only be available at specific forecast horizons such as every 4 or every 6 hours.
 
 A netCDF file will have data stored in a `(lat,lon,time)` array where time is the forecast horizon. Unfortunately, the axis variables in the netCDF file must have consistent dimensions. If a variable is requested that is not available at all horizons a missing value will automatically be inserted. The details are somewhat irrelevant for our purposes here, but the netCDF API efficiently replaces and compresses the missing values so the difference in file size is negligible.
