@@ -15,6 +15,9 @@ La convention de dénomination des produits d'ensemble est la même, sauf que to
 ## Informations générales
 
 ### Disponibilité des pas de temps
+
+Toutes les dates et heures sont en UTC.
+
 Chaque produit de données CaSPAr peut être associé à plusieurs variables. Chacune de ces variables est utilisée dans le processus de modélisation d'ECCC et n'est parfois disponible que pendant des horizons de prévision spécifiques. La plupart des variables sont disponibles à tous les horizons de prévision. Certaines variables sont utilisées pour initialiser la prévision et ne sont disponibles qu'au tout premier pas de temps, généralement `T=0`. Dans d'autres cas, une variable peut n'être disponible qu'à des horizons de prévision spécifiques, par exemple toutes les 4 ou toutes les 6 heures.
 
 Un fichier netCDF contiendra des données stockées dans un tableau `(lat, lon, time)` où le temps est l'horizon de prévision. Malheureusement, les variables d'axe dans le fichier netCDF doivent avoir des dimensions cohérentes. Si une variable demandée n'est pas disponible à tous les horizons, une valeur manquante sera automatiquement insérée. Les détails sont quelque peu hors de propos pour nos besoins ici, mais l'API netCDF remplace et compresse efficacement les valeurs manquantes, de sorte que la différence de taille de fichier est négligeable.
