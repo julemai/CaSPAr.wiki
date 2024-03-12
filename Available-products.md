@@ -31,7 +31,7 @@ HRDPS                                 | CaLDAS
 :-----------------------------------: | :-----------------------------------:
 [[images/test_hrdps_domain_ECCC.png]] | [[images/test_caldas_domain_ECCC.png]]
 
-10.  Canadian Precipitation Analysis- coarse resolution experimental (CaPA_coarse_exp; archived Jan 1, 2002 to Jun 30, 2012)
+10. Canadian Precipitation Analysis- coarse resolution experimental (CaPA_coarse_exp; archived Jan 1, 2002 to Jun 30, 2012)
 11. Canadian Precipitation Analysis- coarse resolution operational (CaPA_coarse; archived since 09/2012)
 12. Canadian Precipitation Analysis- fine resolution experimental (CaPA_fine_exp; archived June 1, 2017 to March 2, 2018)
 13. Canadian Precipitation Analysis- fine resolution operational (CaPA_fine; archived since March 3, 2018)
@@ -39,6 +39,10 @@ HRDPS                                 | CaLDAS
 CaPA_coarse_exp                            | CaPA_coarse                                | CaPA_fine_exp                              | CaPA_fine
 :----------------------------------------: | :----------------------------------------: | :----------------------------------------: | :-----------------------------------:
 [[images/test_capacoarseexp_domain_ECCC.png]] |  [[images/test_capacoarse_domain_ECCC.png]]  | [[images/test_capafine_domain_ECCC.png]] |  [[images/test_capafine_domain_ECCC.png]]
+
+14. National Surface and River Prediction System: High Resolution Ensemble Precipitation Analysis (NSRPS-HREPA; archive will start soon)
+15. National Surface and River Prediction System: Canadian Land Data Assimilation System (NSRPS-CaLDAS; archive will start soon)
+16. National Surface and River Prediction System: High Resolution Deterministic Land Surface Prediction System  (NSRPS-HRDLPS; archive will start soon)
 
 ## Available products: A table with specifics
 
@@ -60,6 +64,9 @@ The details of the archived products are given in the table below. Please be awa
    | CaPA_coarse<sup>3)</sup>     | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdpa/changelog_rdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdpa/readme_rdpa_en/">docu</a> | 2012-09-17 | today      | N/A               | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
    | CaPA_fine_exp<sup>3)</sup>   | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/changelog_hrdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/readme_hrdpa_en/">docu</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 |
    | CaPA_fine<sup>3)</sup>       | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/changelog_hrdpa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdpa/readme_hrdpa_en/">docu</a>  | 2018-02-02 | today      | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 |
+   | NSRPS-HREPA       | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrepa/changelog_hrepa_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrepa/readme_hrepa_en/">docu</a>  | soon | today      | N/A               | 4/day  | tbd             | 2                   | ~2.5km     | tbd                 |
+   | NSRPS-CaLDAS       | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_caldas-nsrps/changelog_caldas-nsrps_en/">changelog</a>/<br><a href="ttps://eccc-msc.github.io/open-data/msc-data/nwp_caldas-nsrps/readme_caldas-nsrps_en/">docu</a>  | soon | today      | N/A               | 8/day  | tbd             | 10                   | ~2.5km     | tbd                 |
+   | NSRPS-HRDLPS       | <a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdlps/changelog_hrdlps_en/">changelog</a>/<br><a href="https://eccc-msc.github.io/open-data/msc-data/nwp_hrdlps/readme_hrdlps_en/">docu</a>  | soon | today      | N/A               | 2/day  | 1             | 18                   | ~2.5km     | tbd                 |
 
 <sup>1)</sup> The <i>GEPS_NA</i> product is exactly the same as GEPS (variables, resolution, horizons, etc); it is only cropped to the domain of North America for the purpose of saving storage. <br>
 <sup>2)</sup> There is a discontinuity at the very south of the domain (see [here](https://github.com/julemai/CaSPAr/wiki/images/RDRS_issue_discontinuity.png)). This is due to differences in the domains of the system components (CaLDAS, RDPS and CaPA ) used to produce RDRS. To avoid this discontinuity, you should disregard the 30-40 most southern rows of grid cells available in the reanalysis products. The problem exists in RDRS_v1, RDRS_v2 and RDRS_v2.1 but will be resolved in later versions. <br>
