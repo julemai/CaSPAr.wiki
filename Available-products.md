@@ -142,3 +142,48 @@ RDRS_v2_P_GZ_09944  <br> RDRS_v2.1_P_GZ_09944 | Geopotential height             
 
 
 **Remarks:** Variable names are following the convention `<Product>_<Type:A=Analysis,P=Prediction>_<ECCC name>_<Level/Tile/Category>`. Variables with level `10000` are at surface level. The height [m] of variables with level `0XXXX` needs to be inferred using the corresponding fields of geopotential height (`GZ_0XXXX - GZ_10000`). The variables UUC, VVC, UVC, and WDC are not modelled but inferred from UU and VV for convenience of the users.
+
+### List of available variables in NSRPS products
+
+The variables available in the various NSRPS datasets are listed in the following table. You can find some more useful information about specific variables on another CaSPAr wiki page [here](https://github.com/julemai/CaSPAr/wiki/CaSPAr-file-naming-convention-and-variables).
+
+Variable                                      | Variable long name                                              | Unit              | Level
+:-------------------------------------------- | :-------------------------------------------------------------- | :---------------- | :---
+NSRPS_HRDLPS_P_ACWF_SFC                  | Forecast: Accumulation of land surface evaporation amount   | [kg/m<sup>2</sup>]            | SFC
+NSRPS_HRDLPS_P_ALAT_0-2m                 | Forecast: Accumulation of lateral sub-surface runoff amount | [kg/m<sup>2</sup>]  	       | 0-2m
+NSRPS_HRDLPS_P_MF_SFC                    | Forecast: Model orography                                   | [m]       		       | SFC
+NSRPS_HRDLPS_P_O1_2m                     | Forecast: Drainage amount through base of soil model        | [kg/m<sup>2</sup>]  	       | 2m
+NSRPS_HRDLPS_P_TDK_1.5m                  | Forecast: 1.5-m dew point temperature                       | [K]       		       | 1.5m
+NSRPS_HRDLPS_P_TG_SFC                    | Forecast: Aggregate surface radiative temperature           | [K]       		       | SFC
+NSRPS_HRDLPS_P_TJ_1.5m                   | Forecast: 1.5-m air temperature                             | [K]          		       | 1.5m
+NSRPS_HRDLPS_P_TRAF_Aggregated           | Forecast: Accumulation of surface runoff amount             | [kg/m<sup>2</sup>]            | Aggregated
+NSRPS_HRDLPS_P_TRAF_Glacier              | Forecast: Accumulation of surface runoff amount             | [kg/m<sup>2</sup>]            | Glacier
+NSRPS_HRDLPS_P_TRAF_LandSurface          | Forecast: Accumulation of surface runoff amount             | [kg/m<sup>2</sup>]            | LandSurface
+NSRPS_HRDLPS_P_TRAF_SeaIce               | Forecast: Accumulation of surface runoff amount             | [kg/m<sup>2</sup>]            | SeaIce
+NSRPS_HRDLPS_P_TRAF_Water                | Forecast: Accumulation of surface runoff amount             | [kg/m<sup>2</sup>]            | Water
+NSRPS_HRDLPS_P_WSOL_0-5cm                | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 0-5cm
+NSRPS_HRDLPS_P_WSOL_5-10cm               | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 5-10cm
+NSRPS_HRDLPS_P_WSOL_10-20cm              | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 10-20cm   
+NSRPS_HRDLPS_P_WSOL_20-40cm              | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 20-40cm   
+NSRPS_HRDLPS_P_WSOL_40-100cm             | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 40-100cm  
+NSRPS_HRDLPS_P_WSOL_100-200cm            | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 100-200cm 
+NSRPS_HRDLPS_P_WSOL_200-300cm            | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 200-300cm 
+NSRPS_HRDLPS_P_WT_AllSurfaceTypes        | Forecast: Surface area fraction                             | [1]          		       | AllSurfaceTypes
+NSRPS_HRDLPS_P_WT_Glacier                | Forecast: Surface area fraction                             | [1]          		       | Glacier
+NSRPS_HRDLPS_P_WT_SeaIce                 | Forecast: Surface area fraction                             | [1]          		       | SeaIce
+NSRPS_HRDLPS_P_WT_Soil                   | Forecast: Surface area fraction                             | [1]          		       | Soil
+NSRPS_HRDLPS_P_WT_Water                  | Forecast: Surface area fraction                             | [1]        		       | Water
+NSRPS_HREPA_A_CFIA_SFC                   | Analysis: Confidence Index of Analysis CAPA                 | [1]			       | SFC
+NSRPS_HREPA_A_PR_SFC                     | Analysis: Quantity of precipitation                         | [m]			       | SFC
+NSRPS_CaLDAS_A_SD_Land                   | Analysis: Snow depth                                        | [cm]                          | Land
+NSRPS_CaLDAS_A_SWE_Land                  | Analysis: Snow water equivalent                             | [kg/m<sup>2</sup>]            | Land
+NSRPS_CaLDAS_A_TD_1.5m                   | Analysis: Dew point temperature                             | [°C]               	       | 1.5m
+NSRPS_CaLDAS_A_TT_1.5m                   | Analysis: Air temperature                                   | [°C]      		       | 1.5m
+NSRPS_CaLDAS_A_WSOL_0-5cm                | Analysis: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 0-5cm     
+NSRPS_CaLDAS_A_WSOL_5-10cm               | Analysis: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 5-10cm    
+NSRPS_CaLDAS_A_WSOL_10-20cm              | Analysis: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 10-20cm   
+NSRPS_CaLDAS_A_WSOL_20-40cm              | Analysis: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 20-40cm   
+NSRPS_CaLDAS_P_WSOL_40-100cm             | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 40-100cm  
+NSRPS_CaLDAS_P_WSOL_100-200cm            | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 100-200cm 
+NSRPS_CaLDAS_P_WSOL_200-300cm            | Forecast: Volumetric water content of soil                  | [m<sup>3</sup>/m<sup>3</sup>] | 200-300cm 
+NSRPS_CaLDAS_P_TG_SFC                    | Forecast: Aggregate surface radiative temperature           | [K]       		       | SFC
